@@ -255,17 +255,15 @@ function SurajReading({ volume, label, data }) {
 
   return (
     <>
-      {data.sources && (
-        <div className="gurbani-reader-actions" role="group" aria-label="Published translations and explanations">
-          <a className="btn btn-ghost btn-sm" href={data.sources.en.url} title={data.sources.en.label}
-            target="_blank" rel="noreferrer">Published English translation</a>
+      {data.sources?.pa && (
+        <div className="gurbani-reader-actions">
           <a className="btn btn-ghost btn-sm" href={data.sources.pa.url} title={data.sources.pa.label}
             target="_blank" rel="noreferrer">Punjabi explanations</a>
         </div>
       )}
       {SURAJ_TRANSLATION_LANGUAGES.filter((language) => languages.includes(language)).map((language) => (
         <SurajTranslation key={language} volume={volume} panna={data.panna} language={language} onEntries={addEntries}
-          showSource={!data.sources} />
+          showSource={language === 'pa' && !data.sources?.pa} />
       ))}
       <ReadingLines label={label} lines={data.lines} translations={translations} />
     </>
