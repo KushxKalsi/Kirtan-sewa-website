@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import Anthropic from '@anthropic-ai/sdk';
 import { GURBANI_DISPLAY } from '../shared/gurbani.js';
+import { SURAJ_PARKASH_VOLUMES } from '../shared/surajParkash.js';
 import { kv } from './db.js';
 
 const opening = JSON.parse(readFileSync(new URL('./gurbani-data/suraj-opening-translation.json', import.meta.url), 'utf8'));
@@ -26,12 +27,16 @@ export function surajPublishedTranslation(volume, chapter, language) {
   if (raas === 1 || (raas >= 4 && raas <= 8)) {
     return {
       url: `https://sikhitihas.org/granths/suraj-granth/raas-${raas}/ansu-${String(chapter).padStart(2, '0')}/`,
-      label: 'Punjabi commentary on Sikhitihas',
+      label: 'Bhai Vir Singh’s Punjabi notes on Sikhitihas',
     };
   }
-  const nanak = volume === 'purbaradh' || volume === 'uttararadh';
+  // SearchGurbani numbers the Raas, Rut and Ayan from 1 after the two Nanak Parkash volumes.
+  const index = SURAJ_PARKASH_VOLUMES.findIndex(({ id }) => id === volume);
+  const url = index < 2
+    ? 'https://www.searchgurbani.com/sri-nanak-prakash'
+    : `https://www.searchgurbani.com/sri-gur-pratap-suraj-granth/chapters/${index - 1}/Sri-Gur-Pratap-Suraj-${SURAJ_PARKASH_VOLUMES[index].title.replaceAll(' ', '-')}`;
   return {
-    url: nanak ? 'https://www.searchgurbani.com/sri-nanak-prakash' : 'https://www.searchgurbani.com/sri-gur-pratap-suraj-granth/volumes',
+    url,
     label: 'Punjabi commentary on SearchGurbani',
   };
 }

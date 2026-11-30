@@ -968,8 +968,16 @@ app.get('/api/gurbani/suraj-parkash/:volume/:panna', async (req, res) => {
   if (!/^[1-9][0-9]{0,3}$/.test(panna)) fail(404, 'Panna not found.');
   const data = await gurbani.surajPanna(volume, Number(panna));
   if (!data) fail(404, 'Suraj Parkash volume or panna not found.');
-  res.set('Cache-Control', 'public, max-age=86400').json(data);
+  const chapter = surajChapterNumber(data);
+  const sources = Object.fromEntries(SURAJ_TRANSLATION_LANGUAGES.map((language) => [
+    language, surajPublishedTranslation(volume, chapter, language),
+  ]));
+  res.set('Cache-Control', 'public, max-age=86400').json({ ...data, sources });
 });
+
+function surajChapterNumber({ panna, chapters }) {
+  return chapters.findLastIndex(({ ang }) => ang <= panna) + 1;
+}
 
 async function sendSurajTranslation(req, res) {
   const { volume, panna, language } = req.params;
@@ -978,7 +986,7 @@ async function sendSurajTranslation(req, res) {
   const page = await gurbani.surajPanna(volume, Number(panna));
   if (!page) fail(404, 'Suraj Parkash volume or panna not found.');
   const translation = await surajTranslation({ volume, panna: page.panna, language, lines: page.lines, create: req.method === 'POST' });
-  const chapter = page.chapters.findLastIndex(({ ang }) => ang <= page.panna) + 1;
+  const chapter = surajChapterNumber(page);
   const source = surajPublishedTranslation(volume, chapter, language);
   res.set('Cache-Control', 'no-store').json({ ...translation, source });
 }

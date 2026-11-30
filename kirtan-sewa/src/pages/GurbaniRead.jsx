@@ -215,7 +215,7 @@ export function GurbaniSurajVolume() {
   );
 }
 
-function SurajTranslation({ volume, panna, language, onEntries }) {
+function SurajTranslation({ volume, panna, language, onEntries, showSource }) {
   const [create, setCreate] = useState(false);
   const load = useCallback((signal) => api.surajTranslation(volume, panna, language, { create, signal }),
     [volume, panna, language, create]);
@@ -239,7 +239,7 @@ function SurajTranslation({ volume, panna, language, onEntries }) {
         </>
       )}
       {data && !data.entries && !data.canGenerate && <span>{name} inline translation is unavailable for this panna. </span>}
-      {data?.source && (
+      {showSource && data?.source && (
         <a className="gurbani-text-button" href={data.source.url} target="_blank" rel="noreferrer">{data.source.label}</a>
       )}
     </div>
@@ -255,8 +255,17 @@ function SurajReading({ volume, label, data }) {
 
   return (
     <>
+      {data.sources && (
+        <div className="gurbani-reader-actions" role="group" aria-label="Published translations and explanations">
+          <a className="btn btn-ghost btn-sm" href={data.sources.en.url} title={data.sources.en.label}
+            target="_blank" rel="noreferrer">Published English translation</a>
+          <a className="btn btn-ghost btn-sm" href={data.sources.pa.url} title={data.sources.pa.label}
+            target="_blank" rel="noreferrer">Punjabi explanations</a>
+        </div>
+      )}
       {SURAJ_TRANSLATION_LANGUAGES.filter((language) => languages.includes(language)).map((language) => (
-        <SurajTranslation key={language} volume={volume} panna={data.panna} language={language} onEntries={addEntries} />
+        <SurajTranslation key={language} volume={volume} panna={data.panna} language={language} onEntries={addEntries}
+          showSource={!data.sources} />
       ))}
       <ReadingLines label={label} lines={data.lines} translations={translations} />
     </>
