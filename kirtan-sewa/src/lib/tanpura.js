@@ -36,8 +36,14 @@ export const OCTAVES = {
   4: 'High',
 };
 
+export const TEMPOS = {
+  slow: { label: 'Slow', cycle: 5.5, rate: 0.8 },
+  normal: { label: 'Normal', cycle: 4.4, rate: 1 },
+  fast: { label: 'Fast', cycle: 3.5, rate: 1.25 },
+};
+
 // sound: 'real' plays a looped recording of a real tanpura when one fits the scale; 'synth' always synthesises.
-export const DEFAULTS = { scale: 1, octave: 3, first: 'pa', cycle: 4.4, volume: 0.8, fine: 0, sound: 'real' };
+export const DEFAULTS = { scale: 1, octave: 3, first: 'pa', tempo: 'normal', cycle: TEMPOS.normal.cycle, volume: 0.8, fine: 0, sound: 'real' };
 
 // Where each of the four plucks falls in one cycle — the low Sa is followed by a short rest.
 const GAPS = [0.23, 0.21, 0.23, 0.33];
@@ -49,9 +55,15 @@ const CACHE_LIMIT = 12;
 const saFrequency = (scale, octave) => 440 * 2 ** ((scale - 9) / 12 + (octave - 4));
 const LOOP_FADE = 0.35; // seconds of recording crossfaded at each loop join
 
-/** The real recording that will play for these settings ({ rec, shift, rate }), or null when it will be synthesised. */
+/** The real recording and tempo variant, or null when it will be synthesised. */
 export function recordingFor(settings) {
-  return settings.sound === 'synth' ? null : pickRecording(saFrequency(settings.scale, settings.octave), settings.first);
+  if (settings.sound === 'synth') return null;
+  const pick = pickRecording(saFrequency(settings.scale, settings.octave), settings.first);
+  if (!pick) return null;
+  const tempo = Object.hasOwn(TEMPOS, settings.tempo) ? settings.tempo : DEFAULTS.tempo;
+  const tempoRate = TEMPOS[tempo].rate;
+  const file = tempoRate === 1 ? pick.rec.file : pick.rec.file.replace(/\.mp3$/, `-${tempo}.mp3`);
+  return { ...pick, file, tempoRate };
 }
 
 function fadeCurve(up) {
@@ -165,7 +177,7 @@ export class Tanpura {
   /** Get the four strings for these settings ready (in the background). Resolves when they are. */
   prepare(settings = this.settings) {
     const pick = recordingFor(settings);
-    if (pick) return this.fetchRecording(pick.rec.file);
+    if (pick) return this.fetchRecording(pick.file);
     const freqs = stringFrequencies(settings);
     return Promise.all(freqs.map((freq, i) => this.renderer.render(freq, i, freqs[1])));
   }
@@ -256,10 +268,12 @@ export class Tanpura {
     const pick = recordingFor(settings);
     if (pick) {
       try {
-        const buffer = await this.decodeRecording(pick.rec.file);
+        const buffer = await this.decodeRecording(pick.file);
         if (token !== this.tuning || !this.ctx) return;
         this.mode = 'real';
-        this.loop = { ...pick, buffer };
+        const start = pick.rec.start / pick.tempoRate;
+        const end = pick.rec.end / pick.tempoRate;
+        this.loop = { ...pick, buffer, start, end, crossfade: LOOP_FADE / pick.tempoRate };
         this.realBus.gain.setValueAtTime(10 ** (pick.rec.gainDb / 20), this.ctx.currentTime);
         this.ready = true;
         this.loopNextAt = this.ctx.currentTime + 0.08;
@@ -327,7 +341,9 @@ export class Tanpura {
   update(next) {
     const before = this.settings;
     this.settings = { ...before, ...next };
-    const retuned = ['scale', 'octave', 'first', 'sound'].some((k) => next[k] !== undefined && next[k] !== before[k]);
+    const newSound = ['scale', 'octave', 'first', 'sound'].some((k) => next[k] !== undefined && next[k] !== before[k]);
+    const newRecordingTempo = next.tempo !== undefined && next.tempo !== before.tempo && Boolean(recordingFor(this.settings));
+    const retuned = newSound || newRecordingTempo;
     if (!this.ctx || !this.playing) {
       if (retuned) this.prepare().catch(() => {}); // get it ready before Play is pressed
       return;
@@ -338,7 +354,7 @@ export class Tanpura {
       for (const voice of this.voices) voice.source.detune.setTargetAtTime(this.settings.fine + voice.cents, now, 0.05);
     }
     if (retuned) {
-      // Let the old strings fall quiet and start the cycle again in the new scale.
+      // Fade out the previous sound as the new scale or recording tempo starts.
       this.silence(0.35);
       this.tune();
     }
@@ -366,11 +382,11 @@ export class Tanpura {
     // Hidden tabs only run timers about once a second, so plan further ahead then.
     const ahead = document.visibilityState === 'hidden' ? 2.5 : 0.35;
     if (this.mode === 'real') {
-      const { rec, rate } = this.loop;
-      while (this.loopNextAt < ctx.currentTime + ahead + LOOP_FADE / rate) {
+      const { start, end, crossfade, rate } = this.loop;
+      while (this.loopNextAt < ctx.currentTime + ahead + crossfade / rate) {
         this.playLoop(this.loopNextAt, this.loopFirst);
         this.loopFirst = false;
-        this.loopNextAt += (rec.end - rec.start) / rate;
+        this.loopNextAt += (end - start) / rate;
       }
       return;
     }
@@ -388,8 +404,8 @@ export class Tanpura {
   /** One pass of the recorded loop, starting (its first pluck) at `at`, crossfaded with the passes either side. */
   playLoop(at, first) {
     const ctx = this.ctx;
-    const { rec, rate, buffer } = this.loop;
-    const fade = LOOP_FADE / rate;
+    const { rec, rate, tempoRate, buffer, start, end, crossfade } = this.loop;
+    const fade = crossfade / rate;
     const source = ctx.createBufferSource();
     source.buffer = buffer;
     source.playbackRate.value = rate;
@@ -402,14 +418,14 @@ export class Tanpura {
     if (first) {
       gain.gain.setValueAtTime(0, at);
       gain.gain.linearRampToValueAtTime(1, at + 0.03);
-      source.start(at, rec.start);
+      source.start(at, start);
     } else {
       begins = at - fade;
       gain.gain.setValueAtTime(0, begins);
       gain.gain.setValueCurveAtTime(FADE_IN, begins, fade);
-      source.start(begins, rec.start - LOOP_FADE);
+      source.start(begins, start - crossfade);
     }
-    const fadeOutAt = at + (rec.end - rec.start - LOOP_FADE) / rate;
+    const fadeOutAt = at + (end - start - crossfade) / rate;
     gain.gain.setValueCurveAtTime(FADE_OUT, fadeOutAt, fade);
     source.stop(fadeOutAt + fade + 0.05);
 
@@ -420,7 +436,7 @@ export class Tanpura {
       kill.disconnect();
     };
     for (const [t, index] of rec.plucks) {
-      const delay = at + t / rate - ctx.currentTime;
+      const delay = at + t / (tempoRate * rate) - ctx.currentTime;
       this.listeners.forEach((fn) => fn(index, delay));
     }
   }

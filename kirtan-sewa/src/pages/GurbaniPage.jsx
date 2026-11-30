@@ -41,7 +41,7 @@ function GurbaniNavigation({ onNavigate }) {
   );
 }
 
-export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustableText = false, children }) {
+export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustableText = false, credit, children }) {
   const [sizeIndex, setSizeIndex] = useState(() => Math.max(0, TEXT_SIZES.indexOf(readStore(TEXT_SIZE_KEY, 100))));
   const textSize = TEXT_SIZES[sizeIndex];
   const drawer = useRef(null);
@@ -84,7 +84,7 @@ export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustabl
             </div>
           )}
           {children}
-          <p className="gurbani-credit">Gurbani and reading editions from <a href="https://github.com/shabados/database/releases/tag/4.8.7">Shabad OS</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+          <p className="gurbani-credit">{credit ?? <>Gurbani and reading editions from <a href="https://github.com/shabados/database/releases/tag/4.8.7">Shabad OS</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></>}</p>
         </div>
       </div>
     </main>

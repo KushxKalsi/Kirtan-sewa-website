@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, BookOpen, Loader2, Minus, Play, Plus, Search, Square, Star } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { GURBANI_BOOKS } from '../../shared/gurbani';
 import { api } from '../lib/api';
 import { readStore, writeStore } from '../lib/storage';
 import { rememberGurbaniSearch, toggleGurbaniFavourite, useGurbaniLibrary } from '../lib/gurbaniLibrary';
-import { DEFAULTS, FIRST_STRING, OCTAVES, SCALES, Tanpura, recordingFor } from '../lib/tanpura';
+import { DEFAULTS, FIRST_STRING, OCTAVES, SCALES, TEMPOS, Tanpura, recordingFor } from '../lib/tanpura';
 import { RECORDING_CREDIT } from '../lib/tanpuraRecordings';
 import { registerTanpuraControls, setTanpuraPlayer, stopTanpura, useTanpuraPlayer } from '../lib/tanpuraPlayer';
 import { GurbaniLanguageButton, GurbaniLanguageProvider, GurbaniReadingDisplay, GurbaniReadingExtras } from './GurbaniDisplay';
@@ -16,6 +17,7 @@ const SETTINGS_KEY = 'sewa.tanpura';
 const TEXT_SIZE_KEY = 'sewa.gurbani.textSize'; // shared with the Gurbani pages
 const TEXT_SIZES = [100, 115, 130, 145, 160];
 const LIVE_MIN_LENGTH = 3;
+const SHABAD_PREVIEW_LIMIT = 3;
 
 function savedSettings() {
   const saved = readStore(SETTINGS_KEY, {});
@@ -24,6 +26,7 @@ function savedSettings() {
   if (OCTAVES[saved.octave]) s.octave = saved.octave;
   if (FIRST_STRING[saved.first]) s.first = saved.first;
   if (saved.sound === 'real' || saved.sound === 'synth') s.sound = saved.sound;
+  if (Object.hasOwn(TEMPOS, saved.tempo)) s.tempo = saved.tempo;
   for (const [key, min, max] of [['cycle', 2.6, 7], ['volume', 0, 1], ['fine', -50, 50]]) {
     if (typeof saved[key] === 'number' && saved[key] >= min && saved[key] <= max) s[key] = saved[key];
   }
@@ -39,9 +42,10 @@ function Strings({ engine, playing, first }) {
   useEffect(() => {
     const timers = new Set();
     const off = engine.onPluck((index, delay) => {
+      const tuning = engine.tuning;
       const t = setTimeout(() => {
         timers.delete(t);
-        setHits((h) => h.map((n, i) => (i === index ? n + 1 : n)));
+        if (engine.tuning === tuning) setHits((h) => h.map((n, i) => (i === index ? n + 1 : n)));
       }, delay * 1000);
       timers.add(t);
     });
@@ -141,16 +145,34 @@ function TanpuraPanel({ engine, settings, change, playing, toggle, busy }) {
         </div>
       </div>
 
+      <div className="tanpura-group tanpura-tempo">
+        <span className="tanpura-label" id="tanpura-tempo">Tempo</span>
+        <div className="tanpura-seg" role="group" aria-labelledby="tanpura-tempo">
+          {Object.entries(TEMPOS).map(([id, { label, cycle }]) => {
+            const selected = recording ? settings.tempo === id : settings.cycle === cycle;
+            return (
+              <button key={id} type="button" aria-pressed={selected} className={selected ? 'active' : ''}
+                onClick={() => change({ tempo: id, cycle })}>
+                {label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       <div className="tanpura-sliders">
         <label>
           <span>Volume <em>{Math.round(settings.volume * 100)}%</em></span>
           <input type="range" min="0" max="1" step="0.01" value={settings.volume} onChange={(e) => change({ volume: Number(e.target.value) })} />
         </label>
-        <label className={recording ? 'tanpura-disabled' : undefined}>
-          <span>Speed <em>{recording ? 'follows the recording' : `${settings.cycle.toFixed(1)} s / round`}</em></span>
-          <input type="range" min="2.6" max="7" step="0.1" value={9.6 - settings.cycle} disabled={!!recording}
-            onChange={(e) => change({ cycle: Math.round((9.6 - Number(e.target.value)) * 10) / 10 })} />
-        </label>
+        {!recording && (
+          <label>
+            <span>Custom speed <em>{settings.cycle.toFixed(1)} s / round</em></span>
+            <input type="range" min="2.6" max="7" step="0.1" value={9.6 - settings.cycle}
+              aria-valuetext={`${settings.cycle.toFixed(1)} seconds per round`}
+              onChange={(e) => change({ cycle: Math.round((9.6 - Number(e.target.value)) * 10) / 10 })} />
+          </label>
+        )}
         <label>
           <span>
             Fine tune <em>{settings.fine > 0 ? '+' : ''}{settings.fine} cents</em>
@@ -174,10 +196,11 @@ function TanpuraPanel({ engine, settings, change, playing, toggle, busy }) {
 /* ---------------- Shabad reader ---------------- */
 
 function ShabadList({ lines, onOpen }) {
+  const visible = lines.slice(0, SHABAD_PREVIEW_LIMIT);
   return (
-    <GurbaniReadingDisplay ids={lines.map(({ id }) => id)} hasRoman>
+    <GurbaniReadingDisplay ids={visible.map(({ id }) => id)} hasRoman>
       <ul className="gurbani-result-list tanpura-results">
-        {lines.map((line) => (
+        {visible.map((line) => (
           <li key={line.shabadId + line.id}>
             <button type="button" className="gurbani-result" onClick={() => onOpen(line)}>
               <span className="gurbani-result-ang">{line.book === 'dasam' ? 'Sri Dasam Granth · Panna' : 'Ang'} {line.ang}</span>
@@ -195,18 +218,17 @@ function ShabadList({ lines, onOpen }) {
 function ShabadSearch({ onOpen }) {
   const { favourites, history } = useGurbaniLibrary();
   const [query, setQuery] = useState('');
-  const [page, setPage] = useState(1);
   const [response, setResponse] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const typed = query.trim();
   const ready = (typed.match(/[\p{L}\p{M}]/gu)?.length || 0) >= LIVE_MIN_LENGTH;
-  const key = `${typed}:${page}:${attempt}`;
+  const key = `${typed}:${attempt}`;
 
   useEffect(() => {
     if (!ready) return;
     const controller = new AbortController();
     const timer = setTimeout(() => {
-      api.searchGurbani(typed, page, controller.signal).then(
+      api.searchGurbani(typed, 1, controller.signal).then(
         (data) => { if (!controller.signal.aborted) setResponse({ key, data }); },
         (error) => { if (!controller.signal.aborted) setResponse({ key, error: error.message }); },
       );
@@ -215,7 +237,7 @@ function ShabadSearch({ onOpen }) {
       clearTimeout(timer);
       controller.abort();
     };
-  }, [key, ready, typed, page]);
+  }, [key, ready, typed]);
 
   const current = response?.key === key ? response : null;
   const results = current?.data?.results;
@@ -228,7 +250,7 @@ function ShabadSearch({ onOpen }) {
     <>
       <form className="tanpura-search" role="search" aria-label="Find a shabad" onSubmit={(e) => e.preventDefault()}>
         <Search size={18} aria-hidden="true" />
-        <input type="search" value={query} onChange={(e) => { setQuery(e.target.value); setPage(1); }} maxLength={160}
+        <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={160}
           placeholder="ਤੇਰਾ ਕੀਤਾ  ·  tera kita  ·  first letters" aria-label="Search a shabad in Gurmukhi or Romanized Punjabi"
           enterKeyHint="search" autoComplete="off" autoCapitalize="off" spellCheck={false} />
       </form>
@@ -239,12 +261,9 @@ function ShabadSearch({ onOpen }) {
           {current?.error && <p role="alert">{current.error} <button type="button" className="gurbani-text-button" onClick={() => setAttempt((n) => n + 1)}>Try again</button></p>}
           {results?.length === 0 && <p role="status" className="muted">No shabads found for “{typed}”. Try fewer words or a different spelling.</p>}
           {results?.length > 0 && <ShabadList lines={results} onOpen={open} />}
-          {results && (page > 1 || current.data.hasMore) && (
-            <nav className="gurbani-pagination" aria-label="Search result pages">
-              <button className="btn btn-ghost btn-sm" type="button" disabled={page === 1} onClick={() => setPage(page - 1)}>Previous</button>
-              <span>Page {page}</span>
-              <button className="btn btn-ghost btn-sm" type="button" disabled={!current.data.hasMore} onClick={() => setPage(page + 1)}>Next</button>
-            </nav>
+          {results && (results.length > SHABAD_PREVIEW_LIMIT || current.data.hasMore) && (
+            <Link className="btn btn-ghost btn-sm tanpura-all-matches"
+              to={{ pathname: '/gurbani/search', search: new URLSearchParams({ q: typed }).toString() }}>See all matches</Link>
           )}
         </div>
       ) : (
@@ -259,7 +278,7 @@ function ShabadSearch({ onOpen }) {
           {history.length > 0 && (
             <div className="tanpura-saved">
               <h4><BookOpen size={15} /> Recently opened</h4>
-              <ShabadList lines={history.slice(0, 6)} onOpen={onOpen} />
+              <ShabadList lines={history} onOpen={onOpen} />
             </div>
           )}
         </>

@@ -212,7 +212,8 @@
 
 .tanpura-sliders {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
   gap: 16px;
   margin-top: 18px;
 }
@@ -246,8 +247,11 @@
   font-size: 12.5px;
   color: var(--muted);
 }
-.tanpura-disabled {
-  opacity: 0.55;
+.tanpura-tempo {
+  margin-top: 16px;
+}
+.tanpura-tempo button {
+  min-height: 44px;
 }
 .tanpura-credit {
   margin: 16px 0 0;
@@ -262,6 +266,10 @@
 .tanpura-sliders input[type='range'] {
   width: 100%;
   accent-color: var(--gold);
+}
+
+.tanpura-all-matches {
+  margin-top: 12px;
 }
 
 /* the reader */
@@ -423,6 +431,9 @@
   .tanpura-row,
   .tanpura-sliders {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .tanpura-sliders {
+    grid-auto-flow: row;
   }
   .tanpura-mini-name {
     font-size: 12.5px;

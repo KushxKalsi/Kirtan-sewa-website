@@ -10,6 +10,42 @@ import GurbaniPage from './GurbaniPage';
 import { SaveAngButton } from './GurbaniPlaylists';
 
 const READ_BACK = { to: '/gurbani/read', label: 'Back to Read' };
+const SURAJ_PARKASH_TITLE = 'Suraj Parkash Granth';
+const SURAJ_PARKASH_GURMUKHI = 'ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ';
+const SURAJ_PARKASH_PATH = '/gurbani/read/suraj-parkash';
+const ARCHIVE_ORIGIN = 'https://archive.org';
+const SURAJ_PARKASH_SECTIONS = [
+  {
+    title: 'Sri Nanak Parkash',
+    gurmukhi: 'ਸ੍ਰੀ ਨਾਨਕ ਪ੍ਰਕਾਸ਼',
+    volumes: [
+      { id: 'purbaradh', title: 'Purbaradh', archiveId: 'SriNanakParkash-Part1Poorabaradh' },
+      { id: 'uttararadh', title: 'Uttararadh', archiveId: 'SriNanakParkash-Part2Utraradh' },
+    ],
+  },
+  ...[
+    { title: 'Raas', gurmukhi: 'ਰਾਸਿ', archiveName: 'Raas', count: 12 },
+    { title: 'Rut', gurmukhi: 'ਰੁਤ', archiveName: 'Rutt', count: 6 },
+    { title: 'Ayan', gurmukhi: 'ਅਯਨ', archiveName: 'Ayan', count: 2 },
+  ].map(({ title, gurmukhi, archiveName, count }) => ({
+    title,
+    gurmukhi,
+    volumes: Array.from({ length: count }, (_, index) => {
+      const number = index + 1;
+      const archiveNumber = archiveName === 'Raas' ? String(number).padStart(2, '0') : number;
+      return {
+        id: `${title.toLowerCase()}-${number}`,
+        title: `${title} ${number}`,
+        archiveId: `SriGurPartapSurajGranth-${archiveName}${archiveNumber}`,
+      };
+    }),
+  })),
+];
+const SURAJ_PARKASH_VOLUMES = SURAJ_PARKASH_SECTIONS.flatMap(({ volumes }) => volumes);
+
+function SurajParkashCredit() {
+  return <>Gurmukhi scans from <a href="https://archive.org/details/discoversikhism">Discover Sikhism on the Internet Archive</a></>;
+}
 
 function useReading(load) {
   const [response, setResponse] = useState(null);
@@ -119,6 +155,14 @@ export function GurbaniRead() {
             <span><strong>{title}</strong><span className="gurmukhi" lang="pa-Guru">{gurmukhi}</span><span>Read all {lastAng.toLocaleString('en-IN')} {pageLabel.toLowerCase()}s</span></span>
           </Link>
         ))}
+        <Link className="gurbani-read-feature" to={SURAJ_PARKASH_PATH}>
+          <BookOpen size={24} aria-hidden="true" />
+          <span>
+            <strong>{SURAJ_PARKASH_TITLE}</strong>
+            <span className="gurmukhi" lang="pa-Guru">{SURAJ_PARKASH_GURMUKHI}</span>
+            <span>Read all {SURAJ_PARKASH_VOLUMES.length} volumes in Gurmukhi</span>
+          </span>
+        </Link>
       </div>
       <section className="gurbani-read-library" aria-labelledby="gurbani-paaths-title">
         <h2 id="gurbani-paaths-title">Paaths</h2>
@@ -136,6 +180,57 @@ export function GurbaniRead() {
           </ul>
         )}
       </section>
+    </GurbaniPage>
+  );
+}
+
+export function GurbaniSurajParkash() {
+  return (
+    <GurbaniPage title={SURAJ_PARKASH_TITLE} gurmukhi={SURAJ_PARKASH_GURMUKHI}
+      subtitle="By Kavi Santokh Singh" back={READ_BACK} credit={<SurajParkashCredit />}>
+      {SURAJ_PARKASH_SECTIONS.map(({ title, gurmukhi, volumes }) => (
+        <section key={title} className="gurbani-read-library" aria-label={title}>
+          <h2>{title} <span className="gurmukhi" lang="pa-Guru">{gurmukhi}</span></h2>
+          <ul className="gurbani-paath-list">
+            {volumes.map(({ id, title }) => (
+              <li key={id}><Link className="gurbani-result" to={id}>{title}</Link></li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </GurbaniPage>
+  );
+}
+
+export function GurbaniSurajVolume() {
+  const { volume } = useParams();
+  const index = SURAJ_PARKASH_VOLUMES.findIndex(({ id }) => id === volume);
+  const selected = SURAJ_PARKASH_VOLUMES[index];
+  const back = { to: SURAJ_PARKASH_PATH, label: 'All Suraj Parkash volumes' };
+  if (!selected) {
+    return (
+      <GurbaniPage title={SURAJ_PARKASH_TITLE} back={back} credit={<SurajParkashCredit />}>
+        <p role="alert">Volume not found.</p>
+      </GurbaniPage>
+    );
+  }
+
+  const previous = SURAJ_PARKASH_VOLUMES[index - 1];
+  const next = SURAJ_PARKASH_VOLUMES[index + 1];
+  const title = `${SURAJ_PARKASH_TITLE} · ${selected.title}`;
+  return (
+    <GurbaniPage title={SURAJ_PARKASH_TITLE} gurmukhi={SURAJ_PARKASH_GURMUKHI}
+      subtitle={selected.title} back={back} credit={<SurajParkashCredit />}>
+      <div className="gurbani-reader-actions">
+        <a className="btn btn-ghost btn-sm" href={`${ARCHIVE_ORIGIN}/details/${selected.archiveId}`}
+          target="_blank" rel="noopener noreferrer">Open on Internet Archive</a>
+      </div>
+      <iframe key={selected.id} className="gurbani-volume-reader" title={title}
+        src={`${ARCHIVE_ORIGIN}/embed/${selected.archiveId}`} allowFullScreen />
+      <nav className="gurbani-pagination gurbani-ang-navigation" aria-label="Volume navigation">
+        {previous && <Link className="btn btn-ghost btn-sm" to={`${SURAJ_PARKASH_PATH}/${previous.id}`}>Previous · {previous.title}</Link>}
+        {next && <Link className="btn btn-ghost btn-sm gurbani-next-ang" to={`${SURAJ_PARKASH_PATH}/${next.id}`}>Next · {next.title}</Link>}
+      </nav>
     </GurbaniPage>
   );
 }

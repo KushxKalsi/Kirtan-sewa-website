@@ -1,7 +1,11 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { motion } from 'framer-motion';
 import { MoreHorizontal } from 'lucide-react';
+import { platform } from '../lib/native';
 import Modal from './Modal';
+
+const TEXT_INPUT = 'textarea, [contenteditable="true"], input:is(:not([type]), [type="text"], [type="search"], [type="tel"], [type="email"], [type="url"], [type="password"], [type="number"])';
 
 function TabButton({ t, active, onClick, layoutId }) {
   return (
@@ -20,10 +24,65 @@ function TabButton({ t, active, onClick, layoutId }) {
  */
 export default function DashShell({ tabs, tab, onTab, name, primary = 4, children }) {
   const [more, setMore] = useState(false);
+  const bottomNav = useRef(null);
   const main = tabs.slice(0, primary);
   const rest = tabs.length > primary + 1 ? tabs.slice(primary) : [];
   const shown = rest.length ? main : tabs;
   const inRest = rest.some((t) => t.id === tab);
+
+  useLayoutEffect(() => {
+    const nav = bottomNav.current;
+    const viewport = window.visualViewport;
+    const nativeIOS = platform === 'ios';
+    if (!viewport || (!nativeIOS && !CSS.supports('-webkit-touch-callout', 'none'))) return;
+
+    let frame;
+    let nativeKeyboardOpen = false;
+    function positionNav() {
+      const atDefaultZoom = Math.abs(viewport.scale - 1) < 0.01;
+      const hiddenHeight = document.documentElement.clientHeight - viewport.height;
+      const keyboardOpen = nativeIOS
+        ? nativeKeyboardOpen
+        : atDefaultZoom && hiddenHeight > 130 && document.activeElement?.matches(TEXT_INPUT) === true;
+      // WebKit can pan the visual viewport while leaving fixed elements anchored to the layout viewport.
+      const bottom = atDefaultZoom ? hiddenHeight - viewport.offsetTop : 0;
+      nav.style.setProperty('--dash-bottom-offset', `${Math.round(bottom)}px`);
+      nav.toggleAttribute('data-keyboard-open', keyboardOpen);
+    }
+
+    function update() {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(positionNav);
+    }
+
+    function showKeyboard(event) {
+      nativeKeyboardOpen = event.keyboardHeight > 0;
+      update();
+    }
+
+    function hideKeyboard() {
+      nativeKeyboardOpen = false;
+      update();
+    }
+
+    const listeners = new AbortController();
+    const options = { passive: true, signal: listeners.signal };
+    viewport.addEventListener('resize', update, options);
+    viewport.addEventListener('scroll', update, options);
+    window.addEventListener('resize', update, options);
+    document.addEventListener('focusin', update, options);
+    document.addEventListener('focusout', update, options);
+    if (nativeIOS) {
+      window.addEventListener('keyboardWillShow', showKeyboard, options);
+      window.addEventListener('keyboardDidHide', hideKeyboard, options);
+    }
+    positionNav();
+    return () => {
+      listeners.abort();
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+
   const choose = (id) => {
     onTab(id);
     setMore(false);
@@ -38,14 +97,14 @@ export default function DashShell({ tabs, tab, onTab, name, primary = 4, childre
         ))}
       </nav>
       <div className="dash-content">{children}</div>
-      <nav className="dash-bottom" role="tablist" aria-label="Sections">
+      {createPortal(<nav ref={bottomNav} className="dash-bottom" role="tablist" aria-label="Sections">
         {shown.map((t) => (
           <TabButton key={t.id} t={t} active={tab === t.id} onClick={() => choose(t.id)} layoutId={`${name}-bottom`} />
         ))}
         {rest.length > 0 && (
           <TabButton t={{ id: 'more', label: 'More', icon: MoreHorizontal, badge: rest.some((t) => t.badge) ? '!' : null }} active={inRest} onClick={() => setMore(true)} layoutId={`${name}-bottom`} />
         )}
-      </nav>
+      </nav>, document.body)}
       <Modal open={more} onClose={() => setMore(false)} title="More">
         <div className="dash-more">
           {rest.map((t) => (

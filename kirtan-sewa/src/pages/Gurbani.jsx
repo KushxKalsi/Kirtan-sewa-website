@@ -1,7 +1,6 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { flushSync } from 'react-dom';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link, Navigate, Route, Routes, useLocation, useParams, useSearchParams } from 'react-router-dom';
-import { BookOpen, Delete, Folder, Keyboard, Search, Star } from 'lucide-react';
+import { BookOpen, ChevronDown, Delete, Folder, Keyboard, Search, Star } from 'lucide-react';
 import { GURBANI_BOOKS } from '../../shared/gurbani';
 import { api } from '../lib/api';
 import { clearGurbaniHistory, rememberGurbaniSearch, toggleGurbaniFavourite, useGurbaniLibrary } from '../lib/gurbaniLibrary';
@@ -10,7 +9,7 @@ import GurbaniText from '../components/GurbaniText';
 import { GurbaniLanguageProvider, GurbaniReadingDisplay, GurbaniReadingExtras } from '../components/GurbaniDisplay';
 import GurbaniPage from './GurbaniPage';
 import { GurbaniPlaylistProvider, GurbaniPlaylists, SaveShabadButton } from './GurbaniPlaylists';
-import { GurbaniAng, GurbaniPaath, GurbaniRead } from './GurbaniRead';
+import { GurbaniAng, GurbaniPaath, GurbaniRead, GurbaniSurajParkash, GurbaniSurajVolume } from './GurbaniRead';
 import '../styles/gurbani.css';
 
 const MAX_QUERY_LENGTH = 160;
@@ -30,12 +29,12 @@ const SYMBOL_KEYS = [
   'ਏ ਐ ਓ ਔ',
 ].join(' ').split(' ');
 
-function GurmukhiKeyboard({ onKey, onPhoneKeyboard, canSearch }) {
+function GurmukhiKeyboard({ keyboardRef, onKey, onDismiss, canSearch }) {
   const [symbols, setSymbols] = useState(false);
   const keepCaret = (event) => event.preventDefault();
 
   return (
-    <div className="gurbani-keyboard" id="gurmukhi-keys" role="group" aria-label="Punjabi keyboard keys">
+    <div ref={keyboardRef} className="gurbani-keyboard" role="group" aria-label="Punjabi keyboard keys">
       <div className="gurbani-key-grid">
         {(symbols ? SYMBOL_KEYS : LETTER_KEYS).map((key) => (
           <button key={key} type="button" className="gurmukhi" lang="pa-Guru" onMouseDown={keepCaret} onClick={(event) => onKey(key, event.detail > 0)}>
@@ -50,11 +49,11 @@ function GurmukhiKeyboard({ onKey, onPhoneKeyboard, canSearch }) {
         <button type="button" aria-label={symbols ? 'Show Punjabi letters' : 'Show numbers and symbols'} onMouseDown={keepCaret} onClick={() => setSymbols((shown) => !shown)}>
           {symbols ? <span className="gurmukhi" lang="pa-Guru">ੳਅੲ</span> : '123'}
         </button>
-        <button type="button" aria-label="English / phone keyboard" onMouseDown={keepCaret} onClick={onPhoneKeyboard}>
-          <Keyboard size={17} aria-hidden="true" />
-        </button>
         <button type="button" onMouseDown={keepCaret} onClick={(event) => onKey(' ', event.detail > 0)}>Space</button>
         <button type="submit" disabled={!canSearch} onMouseDown={keepCaret}>Search</button>
+        <button type="button" aria-label="Hide Punjabi keyboard" onMouseDown={keepCaret} onClick={onDismiss}>
+          <ChevronDown size={19} aria-hidden="true" />
+        </button>
       </div>
     </div>
   );
@@ -70,7 +69,7 @@ function GurbaniDashboard() {
         <Link className="gurbani-choice" to="/gurbani/read">
           <BookOpen size={25} aria-hidden="true" />
           <strong>Read</strong>
-          <span>Open a paath or read Sri Guru Granth Sahib Ji and Sri Dasam Granth.</span>
+          <span>Open a paath or read Sri Guru Granth Sahib Ji, Sri Dasam Granth, or Suraj Parkash Granth.</span>
         </Link>
         <Link className="gurbani-choice" to="/gurbani/search">
           <Search size={25} aria-hidden="true" />
@@ -148,14 +147,16 @@ function GurbaniSearch() {
   const page = /^[1-9][0-9]{0,2}$/.test(rawPage) ? Number(rawPage) : 1;
   const [draft, setDraft] = useState(query);
   const [phoneKeyboard, setPhoneKeyboard] = useState(false);
-  const [showKeys, setShowKeys] = useState(!query);
+  const [keyboardOpen, setKeyboardOpen] = useState(false);
   const [composing, setComposing] = useState(false);
   const [response, setResponse] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const input = useRef(null);
+  const keyboard = useRef(null);
+  const searchForm = useRef(null);
   const resultsHeading = useRef(null);
-  const resultsList = useRef(null);
   const pendingCaret = useRef(null);
+  const showKeys = keyboardOpen && !phoneKeyboard && view === 'search';
   const typed = draft.trim();
   const editing = typed !== query;
   const previewing = view === 'search' && editing && !composing && (typed.match(/[\p{L}\p{M}]/gu)?.length || 0) >= LIVE_MIN_LENGTH;
@@ -166,6 +167,59 @@ function GurbaniSearch() {
   const currentResponse = response?.key === responseKey ? response : null;
 
   useEffect(() => setDraft(query), [query]);
+
+  const dismissKeyboard = useCallback(() => {
+    const active = document.activeElement;
+    if (active && (active === input.current || keyboard.current?.contains(active))) active.blur();
+    setKeyboardOpen(false);
+  }, []);
+
+  useLayoutEffect(() => {
+    if (!keyboardOpen || view !== 'search') return;
+    const controller = new AbortController();
+    const options = { capture: true, passive: true, signal: controller.signal };
+    let touchStartY = null;
+    let keyboardResize;
+
+    window.addEventListener('wheel', (event) => {
+      if (event.deltaY && !event.ctrlKey) dismissKeyboard();
+    }, options);
+    window.addEventListener('touchstart', (event) => {
+      touchStartY = event.touches.length === 1 ? event.touches[0].clientY : null;
+    }, options);
+    window.addEventListener('touchmove', (event) => {
+      if (touchStartY !== null && event.touches.length === 1 && Math.abs(event.touches[0].clientY - touchStartY) > 8) {
+        dismissKeyboard();
+      }
+    }, options);
+    // Keep the field above the custom keyboard. The native keyboard positions it itself.
+    if (showKeys && keyboard.current) {
+      let scrollY = window.scrollY;
+      function keepInputVisible() {
+        if (!input.current || !keyboard.current) return;
+        const keyboardTop = window.innerHeight - keyboard.current.offsetHeight;
+        const overlap = input.current.getBoundingClientRect().bottom + 12 - keyboardTop;
+        if (overlap > 0) window.scrollBy({ top: overlap, behavior: 'instant' });
+        scrollY = window.scrollY;
+      }
+      keepInputVisible();
+      keyboardResize = new ResizeObserver(keepInputVisible);
+      keyboardResize.observe(keyboard.current);
+      window.addEventListener('scroll', (event) => {
+        if (event.target !== document || window.scrollY !== scrollY) dismissKeyboard();
+      }, options);
+    }
+    window.addEventListener('click', (event) => {
+      if (!searchForm.current?.contains(event.target)) dismissKeyboard();
+    }, options);
+    window.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') dismissKeyboard();
+    }, options);
+    return () => {
+      keyboardResize?.disconnect();
+      controller.abort();
+    };
+  }, [dismissKeyboard, keyboardOpen, showKeys, view]);
 
   useEffect(() => {
     if (!activeQuery) return;
@@ -190,21 +244,6 @@ function GurbaniSearch() {
     pendingCaret.current = null;
   }, [draft]);
 
-  function setKeyboard(usePhone) {
-    if (usePhone) {
-      input.current.blur();
-      flushSync(() => {
-        setPhoneKeyboard(true);
-        setShowKeys(false);
-      });
-      input.current.focus({ preventScroll: true });
-    } else {
-      input.current.blur();
-      setPhoneKeyboard(false);
-      setShowKeys(true);
-    }
-  }
-
   function editWithKey(key, focusInput) {
     const field = input.current;
     const end = field.selectionEnd ?? draft.length;
@@ -223,19 +262,18 @@ function GurbaniSearch() {
   }
 
   function submit(text) {
+    dismissKeyboard();
     const value = text.trim().slice(0, MAX_QUERY_LENGTH);
     if (!value) return;
-    input.current?.blur();
-    setShowKeys(false);
     setDraft(value);
     if (value !== query || page !== 1 || view !== 'search') setParams({ q: value });
     else if (currentResponse?.error) setAttempt((count) => count + 1);
   }
 
   function changePage(nextPage) {
+    dismissKeyboard();
     setParams(nextPage === 1 ? { q: activeQuery } : { q: activeQuery, page: nextPage });
-    resultsHeading.current?.focus({ preventScroll: showKeys });
-    if (resultsList.current) resultsList.current.scrollTop = 0;
+    resultsHeading.current?.focus();
   }
 
   const results = currentResponse?.data?.results;
@@ -256,15 +294,15 @@ function GurbaniSearch() {
   }
 
   const resultsPanel = activeQuery && (
-    <section className={`gurbani-results${showKeys ? ' gurbani-results-with-keys' : ''}`} aria-labelledby="gurbani-results-title">
-      <h2 id="gurbani-results-title" tabIndex={-1} ref={resultsHeading}>{showKeys ? 'Matching shabads' : 'Search results'}</h2>
-      <div className={showKeys ? 'gurbani-suggestions-with-keys' : undefined} data-lenis-prevent={showKeys ? '' : undefined} ref={resultsList}>
+    <section className="gurbani-results" aria-labelledby="gurbani-results-title">
+      <h2 id="gurbani-results-title" tabIndex={-1} ref={resultsHeading}>{previewing ? 'Matching shabads' : 'Search results'}</h2>
+      <div>
         {!currentResponse && <p role="status">Searching…</p>}
         {currentResponse?.error && <p role="alert">{currentResponse.error} <button className="gurbani-text-button" type="button" onClick={() => setAttempt((count) => count + 1)}>Try again</button></p>}
         {results?.length === 0 && <p role="status">No shabads found for “{activeQuery}”. Try fewer words or a different spelling.</p>}
         {results?.length > 0 && (
           <ShabadResults lines={results} favourites={favourites} recordHistory context={{ q: activeQuery, page: activePage }}
-            previewScript={showKeys ? previewScript : undefined} liveQuery={previewing ? activeQuery : undefined} />
+            previewScript={previewing ? previewScript : undefined} liveQuery={previewing ? activeQuery : undefined} />
         )}
       </div>
       {results && (activePage > 1 || currentResponse.data.hasMore) && (
@@ -279,28 +317,28 @@ function GurbaniSearch() {
 
   return (
     <GurbaniPage title="Gurbani search" back={DASHBOARD_BACK} adjustableText>
-      <form className="gurbani-form" role="search" aria-label="Gurbani" onSubmit={(event) => { event.preventDefault(); submit(draft); }}>
+      <form className="gurbani-form" ref={searchForm} role="search" aria-label="Gurbani"
+        onBlur={(event) => {
+          if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) dismissKeyboard();
+        }} onSubmit={(event) => { event.preventDefault(); submit(draft); }}>
         <label htmlFor="gurbani-query">Enter any part of a line or the initials of consecutive words</label>
         <div className="gurbani-search-field">
           <input id="gurbani-query" ref={input} type="search" value={draft} maxLength={MAX_QUERY_LENGTH}
             inputMode={phoneKeyboard ? 'text' : 'none'} enterKeyHint="search" autoComplete="off" autoCapitalize="off" spellCheck={false}
             placeholder={phoneKeyboard ? 'Type in Romanized Punjabi' : 'ਤੇਰਾ ਕੀਤਾ'}
-            onFocus={() => { if (!phoneKeyboard) setShowKeys(true); }} onChange={(event) => setDraft(event.target.value)}
+            onClick={() => setKeyboardOpen(true)} onChange={(event) => setDraft(event.target.value)}
             onCompositionStart={() => setComposing(true)} onCompositionEnd={() => setComposing(false)} />
           <button className="btn btn-primary" type="submit" disabled={!draft.trim()}><Search size={18} aria-hidden="true" /> Search</button>
         </div>
-        {!showKeys && (
-          <div className="gurbani-keyboard-options" role="group" aria-label="Keyboard choice">
-            <button className="btn btn-ghost btn-sm" type="button" onClick={() => setKeyboard(false)}>
-              <Keyboard size={17} aria-hidden="true" /> Punjabi keyboard
-            </button>
-            <button className="btn btn-ghost btn-sm" type="button" aria-label="English / phone keyboard" aria-pressed={phoneKeyboard} onClick={() => setKeyboard(true)}>
-              English / phone
-            </button>
-          </div>
-        )}
+        <button className="btn btn-ghost btn-sm gurbani-keyboard-mode" type="button"
+          onClick={() => {
+            dismissKeyboard();
+            setPhoneKeyboard((current) => !current);
+          }}>
+          <Keyboard size={17} aria-hidden="true" /> {phoneKeyboard ? 'Use Punjabi keyboard' : 'Use phone keyboard'}
+        </button>
         {!activeQuery && (
-          <div className={`gurbani-suggestions${showKeys ? ' gurbani-suggestions-with-keys' : ''}`} data-lenis-prevent>
+          <div className="gurbani-suggestions">
             <p className="gurbani-examples">
               Type {LIVE_MIN_LENGTH} characters to see matches. {!typed && <>Try{' '}
                 <button type="button" className="gurmukhi" lang="pa-Guru" onClick={() => submit('ਤੇਰਾ ਕੀਤਾ')}>ਤੇਰਾ ਕੀਤਾ</button> or{' '}
@@ -308,10 +346,9 @@ function GurbaniSearch() {
             </p>
           </div>
         )}
-        {showKeys && resultsPanel}
-        {showKeys && <GurmukhiKeyboard onKey={editWithKey} onPhoneKeyboard={() => setKeyboard(true)} canSearch={Boolean(typed)} />}
+        {showKeys && <GurmukhiKeyboard keyboardRef={keyboard} onKey={editWithKey} onDismiss={dismissKeyboard} canSearch={Boolean(typed)} />}
       </form>
-      {!showKeys && resultsPanel}
+      {resultsPanel}
     </GurbaniPage>
   );
 }
@@ -391,6 +428,8 @@ export default function Gurbani() {
           <Route path="read/paath/:id" element={<GurbaniPaath />} />
           <Route path="read/ang/:ang" element={<GurbaniAng book="sggs" />} />
           <Route path="read/dasam/:ang" element={<GurbaniAng book="dasam" />} />
+          <Route path="read/suraj-parkash" element={<GurbaniSurajParkash />} />
+          <Route path="read/suraj-parkash/:volume" element={<GurbaniSurajVolume />} />
           <Route path="search" element={<GurbaniSearch />} />
           <Route path="shabad/:id" element={<GurbaniShabad />} />
           <Route path="playlists" element={<GurbaniPlaylists />} />

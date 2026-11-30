@@ -1,6 +1,7 @@
 // Real tanpura recordings, looped. Each file in /public/tanpura is a steady stretch of an acoustic tanpura being
 // played, cut so it loops without a seam (the join is a short crossfade on the ringing just before a pluck),
-// with 0.5 s to spare at each end for that crossfade.
+// with room for the crossfade. The -slow and -fast files use FFmpeg atempo (0.8 and 1.25) on the
+// original loops to change their duration while preserving their pitch.
 //
 // Recordings by “sankalp” on Freesound, CC BY 4.0 — trimmed, looped and re-pitched here.
 // The credit is shown under the tanpura in the app, as the licence asks.
@@ -58,7 +59,7 @@ export const RECORDING_CREDIT = {
   authorUrl: 'https://freesound.org/people/sankalp/',
   licence: 'CC BY 4.0',
   licenceUrl: 'https://creativecommons.org/licenses/by/4.0/',
-  changes: 'trimmed, looped and re-pitched',
+  changes: 'trimmed, looped, re-pitched and tempo-adjusted',
 };
 
 // Re-pitching a recording also speeds it up or slows it down, so only use one within this many semitones.

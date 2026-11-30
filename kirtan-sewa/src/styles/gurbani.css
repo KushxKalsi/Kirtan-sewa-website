@@ -254,6 +254,15 @@
   margin-top: 26px;
 }
 
+.gurbani-volume-reader {
+  display: block;
+  width: 100%;
+  height: max(24rem, 72dvh);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-2);
+}
+
 .gurbani-paath-list {
   list-style: none;
   padding: 0;
@@ -389,32 +398,13 @@ body:has(.install-app) .gurbani-reader-footer {
   padding: 0 14px;
 }
 
-.gurbani-keyboard-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
+.gurbani-keyboard-mode {
   margin-top: 12px;
-}
-
-.gurbani-keyboard-options .btn {
   padding: 0 10px;
-}
-
-.gurbani-keyboard-options button[aria-pressed='true'] {
-  border-color: var(--gold);
-  background: var(--tint);
-  color: var(--gold-2);
 }
 
 .gurbani-suggestions {
   margin-top: 10px;
-}
-
-.gurbani-suggestions-with-keys {
-  height: 138px;
-  padding: 0 4px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
 }
 
 .gurbani-suggestions p {
@@ -423,7 +413,7 @@ body:has(.install-app) .gurbani-reader-footer {
   font-size: 0.875rem;
 }
 
-.gurbani-results-with-keys .gurbani-compact-results {
+.gurbani-compact-results {
   gap: 4px;
 }
 
@@ -466,12 +456,30 @@ body:has(.install-app) .gurbani-reader-footer {
 
 .gurbani-keyboard {
   display: grid;
+  position: fixed;
+  z-index: 110;
+  inset: auto 0 0;
+  max-width: 42rem;
+  margin-inline: auto;
   gap: 5px;
-  margin-top: 12px;
-  padding: clamp(5px, 1.6vw, 12px);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
+  padding: 8px max(6px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left));
+  border: 1px solid var(--border-strong);
+  border-bottom: 0;
+  border-radius: var(--radius) var(--radius) 0 0;
   background: var(--bg-2);
+  box-shadow: 0 -8px 25px rgb(0 0 0 / .18);
+  animation: gurbani-keyboard-in 160ms ease-out both;
+}
+
+@keyframes gurbani-keyboard-in {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gurbani-keyboard {
+    animation: none;
+  }
 }
 
 .gurbani-key-grid,
@@ -489,12 +497,12 @@ body:has(.install-app) .gurbani-reader-footer {
 }
 
 .gurbani-key-controls {
-  grid-template-columns: minmax(42px, 1fr) minmax(42px, 1fr) minmax(56px, 4fr) minmax(64px, 1.5fr);
+  grid-template-columns: minmax(42px, 1fr) minmax(56px, 4fr) minmax(64px, 1.5fr) minmax(42px, 1fr);
 }
 
 .gurbani-keyboard button {
   display: grid;
-  min-height: 42px;
+  min-height: clamp(26px, 7dvh, 44px);
   place-items: center;
   border: 1px solid var(--border);
   border-radius: 6px;
@@ -538,19 +546,6 @@ body:has(.install-app) .gurbani-reader-footer {
   margin: 0;
   font: 700 2rem / 1.2 var(--font-display);
   scroll-margin-top: calc(var(--nav-h) + 14px);
-}
-
-.gurbani-results.gurbani-results-with-keys {
-  margin-top: 12px;
-}
-
-.gurbani-results-with-keys h2 {
-  margin-bottom: 4px;
-  font: 700 0.875rem / 1.5 var(--font-body);
-}
-
-.gurbani-results-with-keys .gurbani-pagination {
-  margin-top: 6px;
 }
 
 .gurbani-results p {
