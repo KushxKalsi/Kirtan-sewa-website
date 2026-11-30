@@ -4,6 +4,7 @@ import { createInterface } from 'node:readline';
 import { pipeline } from 'node:stream/promises';
 import { promisify } from 'node:util';
 import { createGunzip, gunzip } from 'node:zlib';
+import { SURAJ_PARKASH_VOLUMES } from '../shared/surajParkash.js';
 
 const CORPORA = { sggs: 'shabados-4.8.7-sggs', dasam: 'shabados-4.8.7-dasam' };
 const versions = Object.values(CORPORA);
@@ -177,6 +178,7 @@ async function postgresSearch(pool, query, page, sourceVersions) {
 export function createGurbaniStore(pool) {
   let ready;
   let readingDisplay;
+  let surajParkash;
   function prepare() {
     ready ||= Promise.all([
       pool ? seedPostgres(pool) : Promise.all(Object.keys(CORPORA).map(readCorpus)),
@@ -191,6 +193,24 @@ export function createGurbaniStore(pool) {
 
   return {
     prepare,
+    async surajPanna(volume, panna) {
+      const index = SURAJ_PARKASH_VOLUMES.findIndex(({ id }) => id === volume);
+      if (index < 0) return null;
+      surajParkash ||= readSeed('suraj-parkash').catch((error) => {
+        surajParkash = undefined;
+        throw error;
+      });
+      const books = await surajParkash;
+      const { pages, chapters } = books[volume];
+      const lines = pages[panna - 1];
+      if (!lines) return null;
+
+      const previousVolume = SURAJ_PARKASH_VOLUMES[index - 1];
+      return {
+        lines, chapters, panna, lastPanna: pages.length,
+        previousVolumeLastPanna: previousVolume && books[previousVolume.id].pages.length,
+      };
+    },
     async search(query, page, book = 'sggs') {
       const local = await prepare();
       const sourceVersions = book === 'all' ? versions : [CORPORA[book]];

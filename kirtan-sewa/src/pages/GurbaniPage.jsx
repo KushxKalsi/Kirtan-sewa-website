@@ -7,7 +7,7 @@ import { readStore, writeStore } from '../lib/storage';
 const TEXT_SIZE_KEY = 'sewa.gurbani.textSize';
 const TEXT_SIZES = [100, 115, 130, 145, 160];
 
-function GurbaniNavigation({ onNavigate }) {
+function GurbaniNavigation({ onNavigate, showLanguages }) {
   const { pathname, search } = useLocation();
   const params = new URLSearchParams(search);
   const searchPage = pathname === '/gurbani/search';
@@ -36,12 +36,12 @@ function GurbaniNavigation({ onNavigate }) {
           <Icon size={18} aria-hidden="true" /> {label}
         </Link>
       ))}
-      <GurbaniLanguageButton sidebar onOpen={onNavigate} />
+      {showLanguages && <GurbaniLanguageButton sidebar onOpen={onNavigate} />}
     </nav>
   );
 }
 
-export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustableText = false, credit, children }) {
+export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustableText = false, showLanguages = true, credit, children }) {
   const [sizeIndex, setSizeIndex] = useState(() => Math.max(0, TEXT_SIZES.indexOf(readStore(TEXT_SIZE_KEY, 100))));
   const textSize = TEXT_SIZES[sizeIndex];
   const drawer = useRef(null);
@@ -55,11 +55,11 @@ export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustabl
   return (
     <main className="page gurbani-page" style={adjustableText ? { '--gurbani-text-scale': textSize / 100 } : undefined}>
       <div className="container gurbani-layout">
-        <aside className="gurbani-sidebar"><GurbaniNavigation /></aside>
+        <aside className="gurbani-sidebar"><GurbaniNavigation showLanguages={showLanguages} /></aside>
         <dialog ref={drawer} className="gurbani-drawer" aria-label="Gurbani library" onClick={(event) => { if (event.target === event.currentTarget) closeDrawer(); }}>
           <div className="gurbani-drawer-inner">
             <header><strong>Gurbani</strong><button type="button" className="icon-btn" aria-label="Close Gurbani sidebar" onClick={closeDrawer}><X size={20} aria-hidden="true" /></button></header>
-            <GurbaniNavigation onNavigate={closeDrawer} />
+            <GurbaniNavigation onNavigate={closeDrawer} showLanguages={showLanguages} />
           </div>
         </dialog>
         <div className="gurbani-container">
@@ -68,7 +68,7 @@ export default function GurbaniPage({ title, gurmukhi, subtitle, back, adjustabl
               <Menu size={20} aria-hidden="true" />
             </button>
             {back && <Link className="gurbani-back" to={back.to}>{back.label}</Link>}
-            <GurbaniLanguageButton />
+            {showLanguages && <GurbaniLanguageButton />}
           </div>
           <header className="gurbani-header">
             {gurmukhi && <p className="gurmukhi" lang="pa-Guru">{gurmukhi}</p>}

@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
-import { BookOpen, List } from 'lucide-react';
+import { BookOpen, ChevronDown, List } from 'lucide-react';
 import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS, gurbaniAngPath, isGurbaniAng } from '../../shared/gurbani';
+import { SURAJ_PARKASH_VOLUMES, surajParkashPath } from '../../shared/surajParkash';
 import { api } from '../lib/api';
 import { GurbaniReadingDisplay, GurbaniReadingExtras } from '../components/GurbaniDisplay';
 import GurbaniText from '../components/GurbaniText';
@@ -12,40 +13,6 @@ import { SaveAngButton } from './GurbaniPlaylists';
 const READ_BACK = { to: '/gurbani/read', label: 'Back to Read' };
 const SURAJ_PARKASH_TITLE = 'Suraj Parkash Granth';
 const SURAJ_PARKASH_GURMUKHI = 'ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ';
-const SURAJ_PARKASH_PATH = '/gurbani/read/suraj-parkash';
-const ARCHIVE_ORIGIN = 'https://archive.org';
-const SURAJ_PARKASH_SECTIONS = [
-  {
-    title: 'Sri Nanak Parkash',
-    gurmukhi: 'ਸ੍ਰੀ ਨਾਨਕ ਪ੍ਰਕਾਸ਼',
-    volumes: [
-      { id: 'purbaradh', title: 'Purbaradh', archiveId: 'SriNanakParkash-Part1Poorabaradh' },
-      { id: 'uttararadh', title: 'Uttararadh', archiveId: 'SriNanakParkash-Part2Utraradh' },
-    ],
-  },
-  ...[
-    { title: 'Raas', gurmukhi: 'ਰਾਸਿ', archiveName: 'Raas', count: 12 },
-    { title: 'Rut', gurmukhi: 'ਰੁਤ', archiveName: 'Rutt', count: 6 },
-    { title: 'Ayan', gurmukhi: 'ਅਯਨ', archiveName: 'Ayan', count: 2 },
-  ].map(({ title, gurmukhi, archiveName, count }) => ({
-    title,
-    gurmukhi,
-    volumes: Array.from({ length: count }, (_, index) => {
-      const number = index + 1;
-      const archiveNumber = archiveName === 'Raas' ? String(number).padStart(2, '0') : number;
-      return {
-        id: `${title.toLowerCase()}-${number}`,
-        title: `${title} ${number}`,
-        archiveId: `SriGurPartapSurajGranth-${archiveName}${archiveNumber}`,
-      };
-    }),
-  })),
-];
-const SURAJ_PARKASH_VOLUMES = SURAJ_PARKASH_SECTIONS.flatMap(({ volumes }) => volumes);
-
-function SurajParkashCredit() {
-  return <>Gurmukhi scans from <a href="https://archive.org/details/discoversikhism">Discover Sikhism on the Internet Archive</a></>;
-}
 
 function useReading(load) {
   const [response, setResponse] = useState(null);
@@ -75,7 +42,7 @@ function ReadingStatus({ response, retry, message }) {
   return <p role="alert">{response.error} {!response.missing && <button className="gurbani-text-button" type="button" onClick={retry}>Try again</button>}</p>;
 }
 
-function ReadingLines({ label, lines, lineIds }) {
+function ReadingLines({ label, lines, lineIds, literal = false }) {
   const { hash, key } = useLocation();
   useEffect(() => {
     if (!/^#gurbani-line-\d+$/.test(hash)) return;
@@ -92,7 +59,7 @@ function ReadingLines({ label, lines, lineIds }) {
       <article className="gurbani-shabad" aria-label={label}>
         {lines.map((line, index) => (
           <div key={index} id={`gurbani-line-${index}`} tabIndex={-1} className="gurbani-reading-line">
-            <p lang="pa-Guru" className="gurmukhi gurbani-verse"><GurbaniText text={line} /></p>
+            <p lang="pa-Guru" className="gurmukhi gurbani-verse">{literal ? line : <GurbaniText text={line} />}</p>
             <GurbaniReadingExtras id={lineIds?.[index]} />
           </div>
         ))}
@@ -155,7 +122,7 @@ export function GurbaniRead() {
             <span><strong>{title}</strong><span className="gurmukhi" lang="pa-Guru">{gurmukhi}</span><span>Read all {lastAng.toLocaleString('en-IN')} {pageLabel.toLowerCase()}s</span></span>
           </Link>
         ))}
-        <Link className="gurbani-read-feature" to={SURAJ_PARKASH_PATH}>
+        <Link className="gurbani-read-feature" to={surajParkashPath('raas-1')}>
           <BookOpen size={24} aria-hidden="true" />
           <span>
             <strong>{SURAJ_PARKASH_TITLE}</strong>
@@ -184,53 +151,65 @@ export function GurbaniRead() {
   );
 }
 
-export function GurbaniSurajParkash() {
-  return (
-    <GurbaniPage title={SURAJ_PARKASH_TITLE} gurmukhi={SURAJ_PARKASH_GURMUKHI}
-      subtitle="By Kavi Santokh Singh" back={READ_BACK} credit={<SurajParkashCredit />}>
-      {SURAJ_PARKASH_SECTIONS.map(({ title, gurmukhi, volumes }) => (
-        <section key={title} className="gurbani-read-library" aria-label={title}>
-          <h2>{title} <span className="gurmukhi" lang="pa-Guru">{gurmukhi}</span></h2>
-          <ul className="gurbani-paath-list">
-            {volumes.map(({ id, title }) => (
-              <li key={id}><Link className="gurbani-result" to={id}>{title}</Link></li>
-            ))}
-          </ul>
-        </section>
-      ))}
-    </GurbaniPage>
-  );
-}
-
 export function GurbaniSurajVolume() {
-  const { volume } = useParams();
+  const { volume, panna = '1' } = useParams();
+  const navigate = useNavigate();
   const index = SURAJ_PARKASH_VOLUMES.findIndex(({ id }) => id === volume);
   const selected = SURAJ_PARKASH_VOLUMES[index];
-  const back = { to: SURAJ_PARKASH_PATH, label: 'All Suraj Parkash volumes' };
-  if (!selected) {
-    return (
-      <GurbaniPage title={SURAJ_PARKASH_TITLE} back={back} credit={<SurajParkashCredit />}>
-        <p role="alert">Volume not found.</p>
-      </GurbaniPage>
-    );
+  const load = useCallback((signal) => api.surajPanna(volume, panna, signal), [volume, panna]);
+  const { response, retry } = useReading(load);
+  const data = response?.data;
+  const previousVolume = SURAJ_PARKASH_VOLUMES[index - 1];
+  const nextVolume = SURAJ_PARKASH_VOLUMES[index + 1];
+  const previous = data?.panna > 1 ? surajParkashPath(volume, data.panna - 1)
+    : previousVolume && surajParkashPath(previousVolume.id, data?.previousVolumeLastPanna);
+  const next = data?.panna < data?.lastPanna ? surajParkashPath(volume, data.panna + 1)
+    : nextVolume && surajParkashPath(nextVolume.id);
+
+  function jumpToPanna(event) {
+    event.preventDefault();
+    const chosenPanna = Number(new FormData(event.currentTarget).get('panna'));
+    if (Number.isInteger(chosenPanna) && chosenPanna >= 1 && chosenPanna <= data.lastPanna) {
+      navigate(surajParkashPath(volume, chosenPanna));
+    }
   }
 
-  const previous = SURAJ_PARKASH_VOLUMES[index - 1];
-  const next = SURAJ_PARKASH_VOLUMES[index + 1];
-  const title = `${SURAJ_PARKASH_TITLE} · ${selected.title}`;
   return (
     <GurbaniPage title={SURAJ_PARKASH_TITLE} gurmukhi={SURAJ_PARKASH_GURMUKHI}
-      subtitle={selected.title} back={back} credit={<SurajParkashCredit />}>
+      subtitle={data ? `${selected.title} · Panna ${data.panna} of ${data.lastPanna}` : selected?.title} back={READ_BACK} adjustableText
+      showLanguages={false}
+      credit={<>Original verse by Kavi Santokh Singh from the <a href="https://www.sonapreet.net/library/Suraj%20Parkash%20By%20Santokh%20Singh%20Ji/">Bhai Baljinder Singh editions</a>.
+        Panna numbers apply to this reader.</>}>
       <div className="gurbani-reader-actions">
-        <a className="btn btn-ghost btn-sm" href={`${ARCHIVE_ORIGIN}/details/${selected.archiveId}`}
-          target="_blank" rel="noopener noreferrer">Open on Internet Archive</a>
+        <div className="gurbani-ang-form">
+          <label htmlFor="suraj-volume">Volume</label>
+          <span className="gurbani-volume-select">
+            <select id="suraj-volume" value={selected?.id ?? ''} onChange={(event) => navigate(surajParkashPath(event.target.value))}>
+              {!selected && <option value="" disabled>Choose a volume</option>}
+              {SURAJ_PARKASH_VOLUMES.map(({ id, title }) => <option value={id} key={id}>{title}</option>)}
+            </select>
+            <ChevronDown size={16} aria-hidden="true" />
+          </span>
+        </div>
+        {data && (
+          <form className="gurbani-ang-form" onSubmit={jumpToPanna}>
+            <label htmlFor="suraj-panna">Go to Panna</label>
+            <input key={panna} id="suraj-panna" name="panna" type="number" min="1" max={data.lastPanna} defaultValue={data.panna} required />
+            <button type="submit" className="btn btn-primary btn-sm">Go</button>
+          </form>
+        )}
       </div>
-      <iframe key={selected.id} className="gurbani-volume-reader" title={title}
-        src={`${ARCHIVE_ORIGIN}/embed/${selected.archiveId}`} allowFullScreen />
-      <nav className="gurbani-pagination gurbani-ang-navigation" aria-label="Volume navigation">
-        {previous && <Link className="btn btn-ghost btn-sm" to={`${SURAJ_PARKASH_PATH}/${previous.id}`}>Previous · {previous.title}</Link>}
-        {next && <Link className="btn btn-ghost btn-sm gurbani-next-ang" to={`${SURAJ_PARKASH_PATH}/${next.id}`}>Next · {next.title}</Link>}
-      </nav>
+      <ReadingStatus response={response} retry={retry} message="Loading Panna…" />
+      {data && (
+        <>
+          <PageNavigation previous={previous} next={next} pageLabel="Panna" label="Page navigation above reading">
+            <ChapterPicker chapters={data.chapters} pageLabel="Panna"
+              onSelect={({ ang, line }) => navigate({ pathname: surajParkashPath(volume, ang), hash: chapterHash(line) })} />
+          </PageNavigation>
+          <ReadingLines label={`${selected.title} · Panna ${data.panna}`} lines={data.lines} literal />
+          <PageNavigation previous={previous} next={next} pageLabel="Panna" label="Page navigation below reading" footer />
+        </>
+      )}
     </GurbaniPage>
   );
 }
@@ -257,15 +236,20 @@ export function GurbaniPaath() {
   );
 }
 
-function AngNavigation({ book, ang, label, footer = false, children }) {
-  const { lastAng, pageLabel } = GURBANI_BOOKS[book];
+function PageNavigation({ previous, next, pageLabel, label, footer = false, children }) {
   return (
     <nav className={`gurbani-pagination gurbani-ang-navigation${footer ? ' gurbani-reader-footer' : ''}`} aria-label={label}>
-      {ang > 1 && <Link className="btn btn-ghost btn-sm" to={gurbaniAngPath(book, ang - 1)}>Previous {pageLabel}</Link>}
+      {previous && <Link className="btn btn-ghost btn-sm" to={previous}>Previous {pageLabel}</Link>}
       {children}
-      {ang < lastAng && <Link className="btn btn-ghost btn-sm gurbani-next-ang" to={gurbaniAngPath(book, ang + 1)}>Next {pageLabel}</Link>}
+      {next && <Link className="btn btn-ghost btn-sm gurbani-next-ang" to={next}>Next {pageLabel}</Link>}
     </nav>
   );
+}
+
+function AngNavigation({ book, ang, ...props }) {
+  const { lastAng, pageLabel } = GURBANI_BOOKS[book];
+  return <PageNavigation previous={ang > 1 && gurbaniAngPath(book, ang - 1)}
+    next={ang < lastAng && gurbaniAngPath(book, ang + 1)} pageLabel={pageLabel} {...props} />;
 }
 
 export function GurbaniAng({ book }) {

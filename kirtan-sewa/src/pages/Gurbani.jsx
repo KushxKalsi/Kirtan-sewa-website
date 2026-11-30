@@ -9,7 +9,7 @@ import GurbaniText from '../components/GurbaniText';
 import { GurbaniLanguageProvider, GurbaniReadingDisplay, GurbaniReadingExtras } from '../components/GurbaniDisplay';
 import GurbaniPage from './GurbaniPage';
 import { GurbaniPlaylistProvider, GurbaniPlaylists, SaveShabadButton } from './GurbaniPlaylists';
-import { GurbaniAng, GurbaniPaath, GurbaniRead, GurbaniSurajParkash, GurbaniSurajVolume } from './GurbaniRead';
+import { GurbaniAng, GurbaniPaath, GurbaniRead, GurbaniSurajVolume } from './GurbaniRead';
 import '../styles/gurbani.css';
 
 const MAX_QUERY_LENGTH = 160;
@@ -428,8 +428,8 @@ export default function Gurbani() {
           <Route path="read/paath/:id" element={<GurbaniPaath />} />
           <Route path="read/ang/:ang" element={<GurbaniAng book="sggs" />} />
           <Route path="read/dasam/:ang" element={<GurbaniAng book="dasam" />} />
-          <Route path="read/suraj-parkash" element={<GurbaniSurajParkash />} />
-          <Route path="read/suraj-parkash/:volume" element={<GurbaniSurajVolume />} />
+          <Route path="read/suraj-parkash" element={<Navigate to="raas-1/1" replace />} />
+          <Route path="read/suraj-parkash/:volume/:panna?" element={<GurbaniSurajVolume />} />
           <Route path="search" element={<GurbaniSearch />} />
           <Route path="shabad/:id" element={<GurbaniShabad />} />
           <Route path="playlists" element={<GurbaniPlaylists />} />

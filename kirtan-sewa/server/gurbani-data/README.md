@@ -19,3 +19,15 @@ node server/gurbani-data/build-seed.mjs /path/to/database.sqlite /path/to/node_m
 ```
 
 When `DATABASE_URL` is set, the server imports the bundled corpus and paaths into dedicated Postgres tables on first use or startup. For local development without Postgres, the server reads the same bundled data directly. Reading and search requests use the bundled data without an external Gurbani service.
+
+## Suraj Parkash Granth
+
+`suraj-parkash.json.gz` contains the original Gurmukhi verse by Kavi Santokh Singh. It covers the two parts of Sri Nanak Parkash, the twelve Raas, six Rut and two Ayan. The reader loads it directly from the server seed. Each volume has its own panna numbers. Every chapter starts on a new panna, with up to 40 lines per panna.
+
+The export uses the [Bhai Baljinder Singh editions of Sri Gur Pratap Suraj Granth](https://www.sonapreet.net/library/Suraj%20Parkash%20By%20Santokh%20Singh%20Ji/) and the corresponding editions of [Sri Nanak Parkash Purbaradh](https://library.gurmat.info/download/sri-nanak-parkash-vol-1-bhai-santokh-singh_pa.pdf) and [Uttararadh](https://library.gurmat.info/download/sri-nanak-parkash-vol-2-bhai-santokh-singh_pa.pdf). It uses the page layout and font metadata to select verse, metre labels and chapter headings, then converts the SriAngad and Isher font encodings to Unicode. The converted text follows these editions and can retain transcription and typography variations.
+
+To regenerate it, install Python 3 with `lxml` and Poppler's `pdftohtml`. Place the editions in one directory as `nanak-1.pdf`, `nanak-2.pdf`, `raas-1.pdf` through `raas-12.pdf`, `rut-1.pdf` through `rut-6.pdf`, and `ayan-1.pdf` and `ayan-2.pdf`.
+
+```bash
+python3 server/gurbani-data/build-suraj-parkash.py /path/to/editions server/gurbani-data/suraj-parkash.json.gz
+```

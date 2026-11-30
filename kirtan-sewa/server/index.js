@@ -961,6 +961,14 @@ app.get('/api/gurbani/books/:book/chapters', async (req, res) => {
   res.set('Cache-Control', 'public, max-age=86400').json({ chapters });
 });
 
+app.get('/api/gurbani/suraj-parkash/:volume/:panna', async (req, res) => {
+  const { volume, panna } = req.params;
+  if (!/^[1-9][0-9]{0,3}$/.test(panna)) fail(404, 'Panna not found.');
+  const data = await gurbani.surajPanna(volume, Number(panna));
+  if (!data) fail(404, 'Suraj Parkash volume or panna not found.');
+  res.set('Cache-Control', 'public, max-age=86400').json(data);
+});
+
 // Customers can only ask to cancel; the admin approves or rejects the request.
 app.post('/api/bookings/cancel-request', requireUser, async (req, res) => {
   const booking = findOwnBooking(req);

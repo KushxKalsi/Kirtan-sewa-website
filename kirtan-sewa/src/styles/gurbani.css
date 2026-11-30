@@ -254,15 +254,6 @@
   margin-top: 26px;
 }
 
-.gurbani-volume-reader {
-  display: block;
-  width: 100%;
-  height: max(24rem, 72dvh);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
-  background: var(--bg-2);
-}
-
 .gurbani-paath-list {
   list-style: none;
   padding: 0;
@@ -280,13 +271,36 @@
   gap: 8px;
 }
 
-.gurbani-ang-form input {
-  width: 5.75rem;
+.gurbani-ang-form :is(input, select) {
   height: 40px;
   padding: 0 8px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--bg-2);
+}
+
+.gurbani-ang-form input {
+  width: 5.75rem;
+}
+
+.gurbani-volume-select {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.gurbani-volume-select select {
+  appearance: none;
+  max-width: 100%;
+  padding-inline-end: 2rem;
+}
+
+.gurbani-volume-select svg {
+  position: absolute;
+  inset-inline-end: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
 }
 
 .gurbani-ang-navigation {
