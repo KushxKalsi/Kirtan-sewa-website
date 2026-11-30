@@ -20,6 +20,16 @@ node server/gurbani-data/build-seed.mjs /path/to/database.sqlite /path/to/node_m
 
 When `DATABASE_URL` is set, the server imports the bundled corpus and paaths into dedicated Postgres tables on first use or startup. For local development without Postgres, the server reads the same bundled data directly. Reading and search requests use the bundled data without an external Gurbani service.
 
+## Sri Sarab Loh Granth
+
+`sarbloh.json.gz` contains the original Gurmukhi verse and five chapter starts from Jasvant Singh’s critical edition, [Sri Sarbloh Granth Shudh Paath](https://archive.org/details/sarbloh_critical_edition). The archive marks the edition as public domain. The export uses the original Gurbani Lipi and Asees glyphs on the verse pages and leaves out the editor’s manuscript variants, superscripts and apparatus. The 357 pannas follow the order of the edition’s verse pages, starting at Panna 1 in the app. The reader serves the bundled Unicode text directly.
+
+To regenerate it, install Python 3.10 or newer with `pypdf`, download `sarbloh_critical_edition.pdf` from the archive entry above, and run:
+
+```bash
+python3 server/gurbani-data/build-sarbloh.py /path/to/sarbloh_critical_edition.pdf server/gurbani-data/sarbloh.json.gz
+```
+
 ## Suraj Parkash Granth
 
 `suraj-parkash.json.gz` contains the original Gurmukhi verse by Kavi Santokh Singh. It covers the two parts of Sri Nanak Parkash, the twelve Raas, six Rut and two Ayan. The reader loads it directly from the server seed. Each volume has its own panna numbers. Every chapter starts on a new panna, with up to 40 lines per panna.

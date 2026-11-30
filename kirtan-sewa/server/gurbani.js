@@ -178,7 +178,17 @@ async function postgresSearch(pool, query, page, sourceVersions) {
 export function createGurbaniStore(pool) {
   let ready;
   let readingDisplay;
+  let sarbloh;
   let surajParkash;
+
+  function loadSarbloh() {
+    sarbloh ||= readSeed('sarbloh').catch((error) => {
+      sarbloh = undefined;
+      throw error;
+    });
+    return sarbloh;
+  }
+
   function prepare() {
     ready ||= Promise.all([
       pool ? seedPostgres(pool) : Promise.all(Object.keys(CORPORA).map(readCorpus)),
@@ -252,9 +262,14 @@ export function createGurbaniStore(pool) {
       };
     },
     async chapters(book) {
+      if (book === 'sarbloh') return (await loadSarbloh()).chapters;
       return (await prepare()).chapters.books[book];
     },
     async ang(ang, book = 'sggs') {
+      if (book === 'sarbloh') {
+        const lines = (await loadSarbloh()).pages[ang - 1];
+        return lines?.map((text) => ({ text })) ?? [];
+      }
       const local = await prepare();
       const version = CORPORA[book];
       const lines = pool

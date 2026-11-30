@@ -65,6 +65,7 @@ export function useGurbaniLanguages() {
 
 export function GurbaniLanguageButton({ sidebar = false, onOpen, availableLanguages }) {
   const { openLanguages } = useContext(LanguageContext);
+  if (availableLanguages?.length === 0) return null;
   return (
     <button type="button" className={sidebar ? 'gurbani-sidebar-language' : 'btn btn-ghost btn-sm gurbani-language-button'}
       aria-label="Reading languages" aria-haspopup="dialog" onClick={() => { onOpen?.(); openLanguages(availableLanguages); }}>

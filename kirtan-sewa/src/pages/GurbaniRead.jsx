@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { BookOpen, ChevronDown, List } from 'lucide-react';
-import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS, GURBANI_DISPLAY, gurbaniAngPath, isGurbaniAng } from '../../shared/gurbani';
+import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, gurbaniAngPath, isGurbaniReadingPage } from '../../shared/gurbani';
 import { SURAJ_PARKASH_VOLUMES, SURAJ_TRANSLATION_LANGUAGES, surajParkashPath } from '../../shared/surajParkash';
 import { api } from '../lib/api';
 import { GurbaniReadingDisplay, GurbaniReadingExtras, useGurbaniLanguages } from '../components/GurbaniDisplay';
@@ -21,14 +21,14 @@ function useReading(load) {
   useEffect(() => {
     const controller = new AbortController();
     load(controller.signal).then(
-      (data) => { if (!controller.signal.aborted) setResponse({ data }); },
-      (error) => { if (!controller.signal.aborted) setResponse({ error: error.message, missing: error.status === 404 }); },
+      (data) => { if (!controller.signal.aborted) setResponse({ load, data }); },
+      (error) => { if (!controller.signal.aborted) setResponse({ load, error: error.message, missing: error.status === 404 }); },
     );
     return () => controller.abort();
   }, [load, attempt]);
 
   return {
-    response,
+    response: response?.load === load ? response : null,
     retry() {
       setResponse(null);
       setAttempt((count) => count + 1);
@@ -117,7 +117,7 @@ export function GurbaniRead() {
   return (
     <GurbaniPage title="Read Gurbani" back={{ to: '/gurbani', label: 'Back to Gurbani' }}>
       <div className="gurbani-books">
-        {Object.entries(GURBANI_BOOKS).map(([book, { title, gurmukhi, lastAng, pageLabel }]) => (
+        {Object.entries(GURBANI_READING_BOOKS).map(([book, { title, gurmukhi, lastAng, pageLabel }]) => (
           <Link key={book} className="gurbani-read-feature" to={gurbaniAngPath(book, 1)}>
             <BookOpen size={24} aria-hidden="true" />
             <span><strong>{title}</strong><span className="gurmukhi" lang="pa-Guru">{gurmukhi}</span><span>Read all {lastAng.toLocaleString('en-IN')} {pageLabel.toLowerCase()}s</span></span>
@@ -303,14 +303,15 @@ function PageNavigation({ previous, next, pageLabel, label, footer = false, chil
 }
 
 function AngNavigation({ book, ang, ...props }) {
-  const { lastAng, pageLabel } = GURBANI_BOOKS[book];
+  const { lastAng, pageLabel } = GURBANI_READING_BOOKS[book];
   return <PageNavigation previous={ang > 1 && gurbaniAngPath(book, ang - 1)}
     next={ang < lastAng && gurbaniAngPath(book, ang + 1)} pageLabel={pageLabel} {...props} />;
 }
 
 export function GurbaniAng({ book }) {
   const { ang } = useParams();
-  const { title, gurmukhi, lastAng, pageLabel } = GURBANI_BOOKS[book];
+  const { title, gurmukhi, lastAng, pageLabel, source } = GURBANI_READING_BOOKS[book];
+  const indexed = Object.hasOwn(GURBANI_BOOKS, book);
   const navigate = useNavigate();
   const load = useCallback((signal) => api.gurbaniAng(ang, book, signal), [ang, book]);
   const { response, retry } = useReading(load);
@@ -321,21 +322,23 @@ export function GurbaniAng({ book }) {
   function jumpToAng(event) {
     event.preventDefault();
     const chosenAng = Number(new FormData(event.currentTarget).get('ang'));
-    if (isGurbaniAng(book, chosenAng)) navigate(gurbaniAngPath(book, chosenAng));
+    if (isGurbaniReadingPage(book, chosenAng)) navigate(gurbaniAngPath(book, chosenAng));
   }
 
   return (
-    <GurbaniPage title={title} gurmukhi={gurmukhi} subtitle={data && `${pageLabel} ${data.ang} of ${lastAng}`} back={READ_BACK} adjustableText>
+    <GurbaniPage title={title} gurmukhi={gurmukhi} subtitle={data && `${pageLabel} ${data.ang} of ${lastAng}`} back={READ_BACK} adjustableText
+      availableLanguages={indexed ? undefined : []}
+      credit={source && <>Gurmukhi text from <a href={source}>Sri Sarbloh Granth Shudh Paath</a>, edited by Jasvant Singh. Panna numbers follow this reader.</>}>
       <form className="gurbani-ang-form" onSubmit={jumpToAng}>
         <label htmlFor="gurbani-ang">Go to {pageLabel}</label>
-        <input id="gurbani-ang" name="ang" type="number" min="1" max={lastAng} defaultValue={isGurbaniAng(book, Number(ang)) ? ang : 1} required />
+        <input key={ang} id="gurbani-ang" name="ang" type="number" min="1" max={lastAng} defaultValue={isGurbaniReadingPage(book, Number(ang)) ? ang : 1} required />
         <button type="submit" className="btn btn-primary btn-sm">Go</button>
       </form>
       <ReadingStatus response={response} retry={retry} message={`Loading ${pageLabel}…`} />
       {data && (
         <>
           <AngNavigation book={book} ang={data.ang} label="Page navigation above reading">
-            <SaveAngButton book={book} ang={data.ang} />
+            {indexed && <SaveAngButton book={book} ang={data.ang} />}
           </AngNavigation>
           <ReadingLines label={`${pageLabel} ${data.ang}`} lines={data.lines} lineIds={data.lineIds} />
           <AngNavigation book={book} ang={data.ang} label="Page navigation below reading" footer>

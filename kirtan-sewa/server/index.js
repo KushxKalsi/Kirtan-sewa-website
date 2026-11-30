@@ -8,7 +8,7 @@ import { db, gurbani, save, uid, makeRef, slugify, DATA_DIR, initDb, kv } from '
 import { gurbaniQuery } from './gurbani.js';
 import { surajPublishedTranslation, surajTranslation } from './surajTranslation.js';
 import { SURAJ_TRANSLATION_LANGUAGES } from '../shared/surajParkash.js';
-import { GURBANI_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, isGurbaniAng, isGurbaniShabadLine } from '../shared/gurbani.js';
+import { GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, isGurbaniAng, isGurbaniReadingPage, isGurbaniShabadLine } from '../shared/gurbani.js';
 import { initPush, pushPublicKey, addSubscription, notifyPhone, addAdminSubscription, removeAdminSubscription, adminDeviceCount, notifyAdmins, addPublicSubscription, notifyEveryone, everyoneCount } from './push.js';
 import { GURPURAB_KINDS, isMonthly, topUpMonthlyDays } from './gurpurabs.js';
 import { applyJantriDates, editJantriDay, refreshJantri } from './jantri.js';
@@ -938,12 +938,12 @@ app.get('/api/gurbani/paaths/:id', async (req, res) => {
 app.get('/api/gurbani/angs/:ang', async (req, res) => {
   const { book = 'sggs' } = req.query;
   const ang = /^[1-9]\d{0,3}$/.test(req.params.ang) ? Number(req.params.ang) : NaN;
-  if (!isGurbaniAng(book, ang)) fail(404, 'Ang not found.');
+  if (!isGurbaniReadingPage(book, ang)) fail(404, book === 'sarbloh' ? 'Panna not found.' : 'Ang not found.');
   const lines = await gurbani.ang(ang, book);
   if (!lines.length) fail(404, 'Ang not found.');
   res.set('Cache-Control', 'public, max-age=86400').json({
     ang, lines: lines.map(({ text }) => text),
-    ...(req.query.reading === '1' && { lineIds: lines.map(({ id }) => id) }),
+    ...(req.query.reading === '1' && Object.hasOwn(GURBANI_BOOKS, book) && { lineIds: lines.map(({ id }) => id) }),
   });
 });
 
@@ -958,7 +958,7 @@ app.post('/api/gurbani/reading-display', async (req, res) => {
 
 app.get('/api/gurbani/books/:book/chapters', async (req, res) => {
   const { book } = req.params;
-  if (!Object.hasOwn(GURBANI_BOOKS, book)) fail(404, 'Book not found.');
+  if (!Object.hasOwn(GURBANI_READING_BOOKS, book)) fail(404, 'Book not found.');
   const chapters = await gurbani.chapters(book);
   res.set('Cache-Control', 'public, max-age=86400').json({ chapters });
 });

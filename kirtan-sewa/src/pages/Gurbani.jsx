@@ -428,6 +428,8 @@ export default function Gurbani() {
           <Route path="read/paath/:id" element={<GurbaniPaath />} />
           <Route path="read/ang/:ang" element={<GurbaniAng book="sggs" />} />
           <Route path="read/dasam/:ang" element={<GurbaniAng book="dasam" />} />
+          <Route path="read/sarbloh" element={<Navigate to="1" replace />} />
+          <Route path="read/sarbloh/:ang" element={<GurbaniAng book="sarbloh" />} />
           <Route path="read/suraj-parkash" element={<Navigate to="raas-1/1" replace />} />
           <Route path="read/suraj-parkash/:volume/:panna?" element={<GurbaniSurajVolume />} />
           <Route path="search" element={<GurbaniSearch />} />

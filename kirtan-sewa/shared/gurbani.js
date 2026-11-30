@@ -3,6 +3,18 @@ export const GURBANI_BOOKS = {
   dasam: { title: 'Sri Dasam Granth', gurmukhi: 'ਸ੍ਰੀ ਦਸਮ ਗ੍ਰੰਥ', pageLabel: 'Panna', lastAng: 1428, route: 'dasam' },
 };
 
+export const GURBANI_READING_BOOKS = {
+  ...GURBANI_BOOKS,
+  sarbloh: {
+    title: 'Sri Sarab Loh Granth',
+    gurmukhi: 'ਸ੍ਰੀ ਸਰਬਲੋਹ ਗ੍ਰੰਥ',
+    pageLabel: 'Panna',
+    lastAng: 357,
+    route: 'sarbloh',
+    source: 'https://archive.org/details/sarbloh_critical_edition',
+  },
+};
+
 export const GURBANI_DISPLAY = {
   pa: { label: 'ਪੰਜਾਬੀ', name: 'Punjabi', lang: 'pa-Guru', translation: true },
   en: { label: 'English', name: 'English', lang: 'en', translation: true },
@@ -20,8 +32,12 @@ function isGurbaniBook(book) {
 }
 
 export function isGurbaniAng(book, ang) {
-  return isGurbaniBook(book)
-    && Number.isInteger(ang) && ang >= 1 && ang <= GURBANI_BOOKS[book].lastAng;
+  return isGurbaniBook(book) && isGurbaniReadingPage(book, ang);
+}
+
+export function isGurbaniReadingPage(book, ang) {
+  return typeof book === 'string' && Object.hasOwn(GURBANI_READING_BOOKS, book)
+    && Number.isInteger(ang) && ang >= 1 && ang <= GURBANI_READING_BOOKS[book].lastAng;
 }
 
 export function isGurbaniShabadLine(book, shabadId, lineId) {
@@ -31,5 +47,5 @@ export function isGurbaniShabadLine(book, shabadId, lineId) {
 }
 
 export function gurbaniAngPath(book, ang) {
-  return `/gurbani/read/${GURBANI_BOOKS[book].route}/${ang}`;
+  return `/gurbani/read/${GURBANI_READING_BOOKS[book].route}/${ang}`;
 }
