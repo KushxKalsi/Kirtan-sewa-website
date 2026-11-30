@@ -6,6 +6,8 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { db, gurbani, save, uid, makeRef, slugify, DATA_DIR, initDb, kv } from './db.js';
 import { gurbaniQuery } from './gurbani.js';
+import { surajPublishedTranslation, surajTranslation } from './surajTranslation.js';
+import { SURAJ_TRANSLATION_LANGUAGES } from '../shared/surajParkash.js';
 import { GURBANI_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, isGurbaniAng, isGurbaniShabadLine } from '../shared/gurbani.js';
 import { initPush, pushPublicKey, addSubscription, notifyPhone, addAdminSubscription, removeAdminSubscription, adminDeviceCount, notifyAdmins, addPublicSubscription, notifyEveryone, everyoneCount } from './push.js';
 import { GURPURAB_KINDS, isMonthly, topUpMonthlyDays } from './gurpurabs.js';
@@ -968,6 +970,22 @@ app.get('/api/gurbani/suraj-parkash/:volume/:panna', async (req, res) => {
   if (!data) fail(404, 'Suraj Parkash volume or panna not found.');
   res.set('Cache-Control', 'public, max-age=86400').json(data);
 });
+
+async function sendSurajTranslation(req, res) {
+  const { volume, panna, language } = req.params;
+  if (!SURAJ_TRANSLATION_LANGUAGES.includes(language)) fail(404, 'Reading language not found.');
+  if (!/^[1-9][0-9]{0,3}$/.test(panna)) fail(404, 'Panna not found.');
+  const page = await gurbani.surajPanna(volume, Number(panna));
+  if (!page) fail(404, 'Suraj Parkash volume or panna not found.');
+  const translation = await surajTranslation({ volume, panna: page.panna, language, lines: page.lines, create: req.method === 'POST' });
+  const chapter = page.chapters.findLastIndex(({ ang }) => ang <= page.panna) + 1;
+  const source = surajPublishedTranslation(volume, chapter, language);
+  res.set('Cache-Control', 'no-store').json({ ...translation, source });
+}
+
+app.route('/api/gurbani/suraj-parkash/:volume/:panna/translation/:language')
+  .get(sendSurajTranslation)
+  .post(sendSurajTranslation);
 
 // Customers can only ask to cancel; the admin approves or rejects the request.
 app.post('/api/bookings/cancel-request', requireUser, async (req, res) => {

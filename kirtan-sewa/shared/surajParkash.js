@@ -1,3 +1,5 @@
+export const SURAJ_TRANSLATION_LANGUAGES = ['pa', 'en'];
+
 export const SURAJ_PARKASH_VOLUMES = [
   { id: 'purbaradh', title: 'Sri Nanak Parkash · Purbaradh' },
   { id: 'uttararadh', title: 'Sri Nanak Parkash · Uttararadh' },

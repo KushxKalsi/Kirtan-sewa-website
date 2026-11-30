@@ -44,6 +44,9 @@ export const api = {
   gurbaniReadingDisplay: (ids, languages, signal) => request('/gurbani/reading-display', { method: 'POST', body: { ids, languages }, signal }),
   gurbaniChapters: (book, signal) => request(`/gurbani/books/${encodeURIComponent(book)}/chapters`, { signal }),
   surajPanna: (volume, panna, signal) => request(`/gurbani/suraj-parkash/${encodeURIComponent(volume)}/${encodeURIComponent(panna)}`, { signal }),
+  surajTranslation: (volume, panna, language, { create = false, signal } = {}) =>
+    request(`/gurbani/suraj-parkash/${encodeURIComponent(volume)}/${encodeURIComponent(panna)}/translation/${encodeURIComponent(language)}`,
+      { method: create ? 'POST' : 'GET', signal }),
   availability: (from, to) => request(`/availability?from=${from}&to=${to}`),
   pushKey: () => request('/push/key'),
   pushSubscribePublic: (subscription) => request('/push/subscribe-public', { method: 'POST', body: { subscription } }),

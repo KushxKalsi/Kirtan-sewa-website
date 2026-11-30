@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { BookOpen, ChevronDown, List } from 'lucide-react';
-import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS, gurbaniAngPath, isGurbaniAng } from '../../shared/gurbani';
-import { SURAJ_PARKASH_VOLUMES, surajParkashPath } from '../../shared/surajParkash';
+import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS, GURBANI_DISPLAY, gurbaniAngPath, isGurbaniAng } from '../../shared/gurbani';
+import { SURAJ_PARKASH_VOLUMES, SURAJ_TRANSLATION_LANGUAGES, surajParkashPath } from '../../shared/surajParkash';
 import { api } from '../lib/api';
-import { GurbaniReadingDisplay, GurbaniReadingExtras } from '../components/GurbaniDisplay';
+import { GurbaniReadingDisplay, GurbaniReadingExtras, useGurbaniLanguages } from '../components/GurbaniDisplay';
 import GurbaniText from '../components/GurbaniText';
 import Modal from '../components/Modal';
 import GurbaniPage from './GurbaniPage';
@@ -42,7 +42,7 @@ function ReadingStatus({ response, retry, message }) {
   return <p role="alert">{response.error} {!response.missing && <button className="gurbani-text-button" type="button" onClick={retry}>Try again</button>}</p>;
 }
 
-function ReadingLines({ label, lines, lineIds, literal = false }) {
+function ReadingLines({ label, lines, lineIds, translations }) {
   const { hash, key } = useLocation();
   useEffect(() => {
     if (!/^#gurbani-line-\d+$/.test(hash)) return;
@@ -59,8 +59,9 @@ function ReadingLines({ label, lines, lineIds, literal = false }) {
       <article className="gurbani-shabad" aria-label={label}>
         {lines.map((line, index) => (
           <div key={index} id={`gurbani-line-${index}`} tabIndex={-1} className="gurbani-reading-line">
-            <p lang="pa-Guru" className="gurmukhi gurbani-verse">{literal ? line : <GurbaniText text={line} />}</p>
-            <GurbaniReadingExtras id={lineIds?.[index]} />
+            <p lang="pa-Guru" className="gurmukhi gurbani-verse"><GurbaniText text={line} /></p>
+            <GurbaniReadingExtras id={lineIds?.[index]}
+              translations={translations && Object.fromEntries(Object.entries(translations).map(([language, entries]) => [language, entries[index]]))} />
           </div>
         ))}
       </article>
@@ -177,7 +178,7 @@ export function GurbaniSurajVolume() {
   return (
     <GurbaniPage title={SURAJ_PARKASH_TITLE} gurmukhi={SURAJ_PARKASH_GURMUKHI}
       subtitle={data ? `${selected.title} · Panna ${data.panna} of ${data.lastPanna}` : selected?.title} back={READ_BACK} adjustableText
-      showLanguages={false}
+      availableLanguages={SURAJ_TRANSLATION_LANGUAGES}
       credit={<>Original verse by Kavi Santokh Singh from the <a href="https://www.sonapreet.net/library/Suraj%20Parkash%20By%20Santokh%20Singh%20Ji/">Bhai Baljinder Singh editions</a>.
         Panna numbers apply to this reader.</>}>
       <div className="gurbani-reader-actions">
@@ -206,11 +207,59 @@ export function GurbaniSurajVolume() {
             <ChapterPicker chapters={data.chapters} pageLabel="Panna"
               onSelect={({ ang, line }) => navigate({ pathname: surajParkashPath(volume, ang), hash: chapterHash(line) })} />
           </PageNavigation>
-          <ReadingLines label={`${selected.title} · Panna ${data.panna}`} lines={data.lines} literal />
+          <SurajReading key={`${volume}:${data.panna}`} volume={volume} label={`${selected.title} · Panna ${data.panna}`} data={data} />
           <PageNavigation previous={previous} next={next} pageLabel="Panna" label="Page navigation below reading" footer />
         </>
       )}
     </GurbaniPage>
+  );
+}
+
+function SurajTranslation({ volume, panna, language, onEntries }) {
+  const [create, setCreate] = useState(false);
+  const load = useCallback((signal) => api.surajTranslation(volume, panna, language, { create, signal }),
+    [volume, panna, language, create]);
+  const { response, retry } = useReading(load);
+  const data = response?.data;
+  const name = GURBANI_DISPLAY[language].name;
+
+  useEffect(() => {
+    if (data?.entries) onEntries(language, data.entries);
+  }, [data, language, onEntries]);
+
+  return (
+    <div className="gurbani-reading-note">
+      <ReadingStatus response={response} retry={retry} message={create ? `Preparing ${name} draft…` : `Loading ${name} translation…`} />
+      {data?.entries && <span>{name} {data.kind === 'draft' ? 'AI draft translation' : 'translation'} by stanza. </span>}
+      {data?.canGenerate && (
+        <>
+          <button className="btn btn-ghost btn-sm" type="button" onClick={() => { setCreate(true); retry(); }}>
+            Generate {name} draft
+          </button>{' '}
+        </>
+      )}
+      {data && !data.entries && !data.canGenerate && <span>{name} inline translation is unavailable for this panna. </span>}
+      {data?.source && (
+        <a className="gurbani-text-button" href={data.source.url} target="_blank" rel="noreferrer">{data.source.label}</a>
+      )}
+    </div>
+  );
+}
+
+function SurajReading({ volume, label, data }) {
+  const languages = useGurbaniLanguages();
+  const [translations, setTranslations] = useState({});
+  const addEntries = useCallback((language, entries) => {
+    setTranslations((current) => ({ ...current, [language]: entries }));
+  }, []);
+
+  return (
+    <>
+      {SURAJ_TRANSLATION_LANGUAGES.filter((language) => languages.includes(language)).map((language) => (
+        <SurajTranslation key={language} volume={volume} panna={data.panna} language={language} onEntries={addEntries} />
+      ))}
+      <ReadingLines label={label} lines={data.lines} translations={translations} />
+    </>
   );
 }
 

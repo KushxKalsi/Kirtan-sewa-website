@@ -26,6 +26,8 @@ When `DATABASE_URL` is set, the server imports the bundled corpus and paaths int
 
 The export uses the [Bhai Baljinder Singh editions of Sri Gur Pratap Suraj Granth](https://www.sonapreet.net/library/Suraj%20Parkash%20By%20Santokh%20Singh%20Ji/) and the corresponding editions of [Sri Nanak Parkash Purbaradh](https://library.gurmat.info/download/sri-nanak-parkash-vol-1-bhai-santokh-singh_pa.pdf) and [Uttararadh](https://library.gurmat.info/download/sri-nanak-parkash-vol-2-bhai-santokh-singh_pa.pdf). It uses the page layout and font metadata to select verse, metre labels and chapter headings, then converts the SriAngad and Isher font encodings to Unicode. The converted text follows these editions and can retain transcription and typography variations.
 
+`suraj-opening-translation.json` supplies English and Punjabi meanings for the opening of Raas 1. Each key is the zero-based line index where a heading or stanza ends. The app shows that meaning after the corresponding verse. `suraj-english-edition.json` maps chapter ranges to Jaswinder Singh Sehmbi’s [published English edition](https://gurupurshotam.com/history-of-the-gurus/). The reader also links to Punjabi commentary on Sikhitihas and SearchGurbani. With the server’s existing `ANTHROPIC_API_KEY` configured, readers can request labelled AI drafts on later pannas. The server caches drafts by language and source text and only generates one when a reader presses the button.
+
 To regenerate it, install Python 3 with `lxml` and Poppler's `pdftohtml`. Place the editions in one directory as `nanak-1.pdf`, `nanak-2.pdf`, `raas-1.pdf` through `raas-12.pdf`, `rut-1.pdf` through `rut-6.pdf`, and `ayan-1.pdf` and `ayan-2.pdf`.
 
 ```bash

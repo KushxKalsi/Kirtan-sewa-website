@@ -1,5 +1,6 @@
-const PAUSE_MARK = /([^\s.,;]+)([.,;])(?=\s|$)|(^|\s)\.([^\s.,;]+)(?=\s|$)/gu;
+const PAUSE_MARK = /([^\s.,;]+)([.,;])(?=\s|$|\p{Script=Gurmukhi})|(^|\s)\.([^\s.,;]+)(?=\s|$)/gu;
 const PAUSE_TYPES = { ',': 'comma', '.': 'period', ';': 'semicolon' };
+const GURMUKHI_CHARACTER = /\p{Script=Gurmukhi}/u;
 
 export default function GurbaniText({ text }) {
   if (!text || !/[.,;]/u.test(text)) return text;
@@ -15,6 +16,7 @@ export default function GurbaniText({ text }) {
       <mark className="gurbani-pause-word" data-pause={pause} key={match.index}>{wordBefore ?? wordAfter}</mark>,
     );
     end = match.index + token.length;
+    if (punctuation && GURMUKHI_CHARACTER.test(text.charAt(end))) parts.push(' ');
   }
   return parts.length ? [...parts, text.slice(end)] : text;
 }

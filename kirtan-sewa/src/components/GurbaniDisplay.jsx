@@ -8,6 +8,7 @@ import Modal from './Modal';
 
 const STORAGE_KEY = 'sewa.gurbani.readingLanguages';
 const OPTIONS = Object.entries(GURBANI_DISPLAY);
+const OPTION_IDS = OPTIONS.map(([id]) => id);
 const LanguageContext = createContext({ languages: [] });
 const DisplayContext = createContext(null);
 
@@ -16,8 +17,13 @@ export function GurbaniLanguageProvider({ children }) {
     const saved = readStore(STORAGE_KEY, []);
     return Array.isArray(saved) ? OPTIONS.map(([id]) => id).filter((id) => saved.includes(id)) : [];
   });
+  const [available, setAvailable] = useState(OPTION_IDS);
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
+  const openLanguages = (ids = OPTION_IDS) => {
+    setAvailable(ids);
+    setOpen(true);
+  };
 
   function toggleLanguage(chosen) {
     const next = OPTIONS.map(([id]) => id).filter((id) => id === chosen ? !languages.includes(id) : languages.includes(id));
@@ -26,22 +32,26 @@ export function GurbaniLanguageProvider({ children }) {
   }
 
   return (
-    <LanguageContext.Provider value={{ languages, openLanguages: () => setOpen(true) }}>
+    <LanguageContext.Provider value={{ languages, openLanguages }}>
       {children}
-      <Modal open={open} onClose={close} title="Reading languages" subtitle="Show translations and transliterations alongside the original Gurbani.">
+      <Modal open={open} onClose={close} title="Reading languages" subtitle="Choose what to show alongside the original text.">
         <div className="gurbani-language-options">
-          {[true, false].map((translation) => (
-            <fieldset key={String(translation)}>
-              <legend>{translation ? 'Translations' : 'Transliterations'}</legend>
-              {OPTIONS.filter(([, option]) => Boolean(option.translation) === translation).map(([id, option]) => (
-                <label key={id} className="gurbani-language-option">
-                  <input type="checkbox" autoFocus={id === 'pa'} checked={languages.includes(id)} onChange={() => toggleLanguage(id)} />
-                  <span lang={option.lang} dir={option.rtl ? 'rtl' : undefined} className={id === 'pa' ? 'gurmukhi' : undefined}>{option.label}</span>
-                  {option.label !== option.name && <small>{option.name}</small>}
-                </label>
-              ))}
-            </fieldset>
-          ))}
+          {[true, false].map((translation) => {
+            const options = OPTIONS.filter(([id, option]) => available.includes(id) && Boolean(option.translation) === translation);
+            if (!options.length) return null;
+            return (
+              <fieldset key={String(translation)}>
+                <legend>{translation ? 'Translations' : 'Transliterations'}</legend>
+                {options.map(([id, option]) => (
+                  <label key={id} className="gurbani-language-option">
+                    <input type="checkbox" autoFocus={id === 'pa'} checked={languages.includes(id)} onChange={() => toggleLanguage(id)} />
+                    <span lang={option.lang} dir={option.rtl ? 'rtl' : undefined} className={id === 'pa' ? 'gurmukhi' : undefined}>{option.label}</span>
+                    {option.label !== option.name && <small>{option.name}</small>}
+                  </label>
+                ))}
+              </fieldset>
+            );
+          })}
           <button type="button" className="btn btn-primary btn-sm" onClick={close}>Done</button>
         </div>
       </Modal>
@@ -49,11 +59,15 @@ export function GurbaniLanguageProvider({ children }) {
   );
 }
 
-export function GurbaniLanguageButton({ sidebar = false, onOpen }) {
+export function useGurbaniLanguages() {
+  return useContext(LanguageContext).languages;
+}
+
+export function GurbaniLanguageButton({ sidebar = false, onOpen, availableLanguages }) {
   const { openLanguages } = useContext(LanguageContext);
   return (
     <button type="button" className={sidebar ? 'gurbani-sidebar-language' : 'btn btn-ghost btn-sm gurbani-language-button'}
-      aria-label="Reading languages" aria-haspopup="dialog" onClick={() => { onOpen?.(); openLanguages(); }}>
+      aria-label="Reading languages" aria-haspopup="dialog" onClick={() => { onOpen?.(); openLanguages(availableLanguages); }}>
       <Languages size={19} aria-hidden="true" /> <span>Languages</span>
     </button>
   );
@@ -106,12 +120,12 @@ export function GurbaniReadingDisplay({ ids = [], hasRoman = false, children }) 
   );
 }
 
-export function GurbaniReadingExtras({ id, roman, romanShown = false }) {
+export function GurbaniReadingExtras({ id, roman, romanShown = false, translations }) {
   const display = useContext(DisplayContext);
   const { languages } = useContext(LanguageContext);
   return languages.map((language) => {
     if (language === 'roman' && romanShown) return null;
-    const item = language === 'roman' && roman ? roman : display?.lines?.[id]?.[language];
+    const item = translations?.[language] ?? (language === 'roman' && roman ? roman : display?.lines?.[id]?.[language]);
     if (!item) return null;
     const option = GURBANI_DISPLAY[language];
     const [text, source] = Array.isArray(item) ? item : [item];
