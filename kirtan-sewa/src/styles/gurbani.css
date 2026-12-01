@@ -145,6 +145,13 @@
   justify-self: end;
 }
 
+.gurbani-language-source {
+  display: inline-block;
+  margin-block: 6px 10px;
+  margin-inline: 35px 8px;
+  font-size: .875rem;
+}
+
 @media (max-width: 800px) {
   .gurbani-layout {
     display: block;

@@ -38,7 +38,7 @@ export const api = {
   site: () => request('/public'),
   searchGurbani: (q, page, signal) => request(`/gurbani/search?${new URLSearchParams({ q, page, book: 'all', v: 2 })}`, { signal }),
   gurbaniShabad: (id, book, signal) => request(`/gurbani/shabads/${encodeURIComponent(id)}?${new URLSearchParams({ book })}`, { signal }),
-  gurbaniPaaths: (signal) => request('/gurbani/paaths', { signal }),
+  gurbaniPaaths: (signal) => request('/gurbani/paaths?v=2', { signal }),
   gurbaniPaath: (id, signal) => request(`/gurbani/paaths/${encodeURIComponent(id)}?chapters=2&reading=1`, { signal }),
   gurbaniAng: (ang, book, signal) => request(`/gurbani/angs/${encodeURIComponent(ang)}?${new URLSearchParams({ book, reading: '1' })}`, { signal }),
   gurbaniReadingDisplay: (ids, languages, signal) => request('/gurbani/reading-display', { method: 'POST', body: { ids, languages }, signal }),

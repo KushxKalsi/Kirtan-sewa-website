@@ -18,10 +18,12 @@ export function GurbaniLanguageProvider({ children }) {
     return Array.isArray(saved) ? OPTIONS.map(([id]) => id).filter((id) => saved.includes(id)) : [];
   });
   const [available, setAvailable] = useState(OPTION_IDS);
+  const [sources, setSources] = useState(undefined);
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
-  const openLanguages = (ids = OPTION_IDS) => {
+  const openLanguages = (ids = OPTION_IDS, readingSources) => {
     setAvailable(ids);
+    setSources(readingSources);
     setOpen(true);
   };
 
@@ -43,11 +45,15 @@ export function GurbaniLanguageProvider({ children }) {
               <fieldset key={String(translation)}>
                 <legend>{translation ? 'Translations' : 'Transliterations'}</legend>
                 {options.map(([id, option]) => (
-                  <label key={id} className="gurbani-language-option">
-                    <input type="checkbox" autoFocus={id === 'pa'} checked={languages.includes(id)} onChange={() => toggleLanguage(id)} />
-                    <span lang={option.lang} dir={option.rtl ? 'rtl' : undefined} className={id === 'pa' ? 'gurmukhi' : undefined}>{option.label}</span>
-                    {option.label !== option.name && <small>{option.name}</small>}
-                  </label>
+                  <div key={id}>
+                    <label className="gurbani-language-option">
+                      <input type="checkbox" autoFocus={id === 'pa'} checked={languages.includes(id)} onChange={() => toggleLanguage(id)} />
+                      <span lang={option.lang} dir={option.rtl ? 'rtl' : undefined} className={id === 'pa' ? 'gurmukhi' : undefined}>{option.label}</span>
+                      {option.label !== option.name && <small>{option.name}</small>}
+                    </label>
+                    {sources?.[id] && <a className="gurbani-language-source gurbani-text-button" href={sources[id].url}
+                      target="_blank" rel="noreferrer">{sources[id].label}</a>}
+                  </div>
                 ))}
               </fieldset>
             );
@@ -63,20 +69,20 @@ export function useGurbaniLanguages() {
   return useContext(LanguageContext).languages;
 }
 
-export function GurbaniLanguageButton({ sidebar = false, onOpen, availableLanguages }) {
+export function GurbaniLanguageButton({ sidebar = false, onOpen, availableLanguages, sources }) {
   const { openLanguages } = useContext(LanguageContext);
   if (availableLanguages?.length === 0) return null;
   return (
     <button type="button" className={sidebar ? 'gurbani-sidebar-language' : 'btn btn-ghost btn-sm gurbani-language-button'}
-      aria-label="Reading languages" aria-haspopup="dialog" onClick={() => { onOpen?.(); openLanguages(availableLanguages); }}>
+      aria-label="Reading languages" aria-haspopup="dialog" onClick={() => { onOpen?.(); openLanguages(availableLanguages, sources); }}>
       <Languages size={19} aria-hidden="true" /> <span>Languages</span>
     </button>
   );
 }
 
-export function GurbaniReadingDisplay({ ids = [], hasRoman = false, children }) {
+export function GurbaniReadingDisplay({ ids = [], hasRoman = false, availableLanguages, children }) {
   const { languages } = useContext(LanguageContext);
-  const requested = languages.filter((id) => id !== 'roman' || !hasRoman).join(',');
+  const requested = languages.filter((id) => (id !== 'roman' || !hasRoman) && (!availableLanguages || availableLanguages.includes(id))).join(',');
   const lineKey = ids.filter((id) => typeof id === 'string' && /^[a-z0-9]{4}$/i.test(id)).join(',');
   const [response, setResponse] = useState(null);
   const [attempt, setAttempt] = useState(0);

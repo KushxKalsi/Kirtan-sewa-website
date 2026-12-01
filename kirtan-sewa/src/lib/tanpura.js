@@ -200,30 +200,36 @@ export class Tanpura {
     const lowCut = ctx.createBiquadFilter();
     lowCut.type = 'highpass';
     lowCut.frequency.value = 30;
-    // The gourd's colour is already in the fitted strings; this only rounds off the very top.
+    const presence = ctx.createBiquadFilter();
+    presence.type = 'peaking';
+    presence.frequency.value = 2600;
+    presence.Q.value = 0.85;
+    presence.gain.value = -3.5;
     const air = ctx.createBiquadFilter();
-    air.type = 'lowpass';
-    air.frequency.value = 9500;
-    air.Q.value = 0.5;
+    air.type = 'highshelf';
+    air.frequency.value = 4900;
+    air.gain.value = -5;
 
     const reverb = ctx.createConvolver();
     reverb.buffer = roomImpulse(ctx);
     const wet = ctx.createGain();
-    wet.gain.value = 0.2;
+    wet.gain.value = 0.09;
     this.master = ctx.createGain();
     this.master.gain.value = 0;
     const limiter = ctx.createDynamicsCompressor();
-    limiter.threshold.value = -8;
-    limiter.knee.value = 6;
+    limiter.threshold.value = -12;
+    limiter.knee.value = 10;
     limiter.ratio.value = 4;
+    limiter.attack.value = 0.008;
+    limiter.release.value = 0.16;
 
     // Recordings already carry their own room, so they skip the reverb.
     this.realBus = ctx.createGain();
-    this.realBus.connect(this.master);
+    this.realBus.connect(lowCut);
 
-    this.bus.connect(lowCut).connect(air);
-    air.connect(this.master);
-    air.connect(reverb).connect(wet).connect(this.master);
+    this.bus.connect(lowCut);
+    this.bus.connect(reverb).connect(wet).connect(lowCut);
+    lowCut.connect(presence).connect(air).connect(this.master);
     this.master.connect(limiter).connect(ctx.destination);
   }
 
@@ -417,7 +423,7 @@ export class Tanpura {
     let begins = at;
     if (first) {
       gain.gain.setValueAtTime(0, at);
-      gain.gain.linearRampToValueAtTime(1, at + 0.03);
+      gain.gain.linearRampToValueAtTime(1, at + 0.09);
       source.start(at, start);
     } else {
       begins = at - fade;

@@ -9,7 +9,7 @@ import { SURAJ_PARKASH_VOLUMES } from '../shared/surajParkash.js';
 const CORPORA = { sggs: 'shabados-4.8.7-sggs', dasam: 'shabados-4.8.7-dasam' };
 const versions = Object.values(CORPORA);
 const bookByVersion = new Map(Object.entries(CORPORA).map(([book, version]) => [version, book]));
-const PAATHS = 'shabados-4.8.7-paaths';
+const PAATHS = 'shabados-4.8.7-paaths-vaaran';
 const PAGE_SIZE = 20;
 const unzip = promisify(gunzip);
 const readSeed = async (name) => JSON.parse(await unzip(await readFile(new URL(`./gurbani-data/${name}.json.gz`, import.meta.url))));

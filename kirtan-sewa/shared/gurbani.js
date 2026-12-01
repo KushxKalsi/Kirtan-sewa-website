@@ -28,6 +28,12 @@ export const SARBLOH_TRANSLATION_LANGUAGES = ['pa', 'en', 'es'];
 export const SARBLOH_TRANSLITERATION_SCRIPTS = ['roman', 'deva', 'shah'];
 
 export const ASA_DI_VAAR_PAATH_ID = 13;
+export const VAARAN_PAATH_ID_OFFSET = 100;
+export const VAARAN_COUNT = 40;
+
+export function isVaaranPaath(id) {
+  return Number.isInteger(id) && id > VAARAN_PAATH_ID_OFFSET && id <= VAARAN_PAATH_ID_OFFSET + VAARAN_COUNT;
+}
 
 function isGurbaniBook(book) {
   return typeof book === 'string' && Object.hasOwn(GURBANI_BOOKS, book);

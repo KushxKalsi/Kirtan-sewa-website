@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { SURAJ_PARKASH_VOLUMES } from '../shared/surajParkash.js';
-import { gurbaniTranslationDraft } from './gurbaniTranslation.js';
+import { gurbaniDraftRequest, gurbaniTranslationDraft } from './gurbaniTranslation.js';
 
 const opening = JSON.parse(readFileSync(new URL('./gurbani-data/suraj-opening-translation.json', import.meta.url), 'utf8'));
 const englishEdition = JSON.parse(readFileSync(new URL('./gurbani-data/suraj-english-edition.json', import.meta.url), 'utf8'));
@@ -14,10 +14,10 @@ export function surajPublishedTranslation(volume, chapter, language) {
     };
   }
   const raas = Number(/^raas-(\d+)$/.exec(volume)?.[1]);
-  if (raas === 1 || (raas >= 4 && raas <= 8)) {
+  if (raas === 1 || (raas >= 4 && raas <= 9)) {
     return {
       url: `https://sikhitihas.org/granths/suraj-granth/raas-${raas}/ansu-${String(chapter).padStart(2, '0')}/`,
-      label: 'Bhai Vir Singh’s Punjabi notes on Sikhitihas',
+      label: raas === 1 ? 'Bhai Vir Singh’s Punjabi notes on Sikhitihas' : 'Punjabi meanings on Sikhitihas',
     };
   }
   // SearchGurbani numbers the Raas, Rut and Ayan from 1 after the two Nanak Parkash volumes.
@@ -31,11 +31,13 @@ export function surajPublishedTranslation(volume, chapter, language) {
   };
 }
 
-export async function surajTranslation({ volume, panna, language, lines, create = false }) {
-  if (volume === 'raas-1' && panna === 1) return { entries: opening[language], kind: 'reading' };
-
-  return gurbaniTranslationDraft({
+export function surajDraftRequest({ volume, panna, language, lines }) {
+  return gurbaniDraftRequest({
     edition: `suraj-translation-v1-${volume}`, work: "Kavi Santokh Singh's Suraj Parkash Granth",
-    panna, language, lines, create,
+    panna, language, lines, opening: volume === 'raas-1' && panna === 1 ? opening[language] : undefined, openingKind: 'reading',
   });
+}
+
+export function surajTranslation({ create, ...page }) {
+  return gurbaniTranslationDraft(surajDraftRequest(page), create);
 }

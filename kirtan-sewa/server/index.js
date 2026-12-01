@@ -942,7 +942,10 @@ app.get('/api/gurbani/angs/:ang', async (req, res) => {
   if (!isGurbaniReadingPage(book, ang)) fail(404, book === 'sarbloh' ? 'Panna not found.' : 'Ang not found.');
   const lines = await gurbani.ang(ang, book);
   if (!lines.length) fail(404, 'Ang not found.');
-  const sources = book === 'sarbloh' && { pa: sarblohPunjabiSource(ang, await gurbani.chapters(book)) };
+  const sources = book === 'sarbloh' && {
+    pa: sarblohPunjabiSource(ang, await gurbani.chapters(book)),
+    en: { url: 'https://www.kamalroop.com/sarbloh-granth-sahib', label: 'Dr. Kamalroop Singh’s English translation project' },
+  };
   res.set('Cache-Control', 'public, max-age=86400').json({
     ang, lines: lines.map(({ text }) => text),
     ...(sources && { sources }),

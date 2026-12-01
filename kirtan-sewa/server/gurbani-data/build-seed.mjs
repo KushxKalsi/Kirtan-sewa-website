@@ -3,7 +3,7 @@ import { createRequire } from 'node:module';
 import { resolve } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { gzipSync } from 'node:zlib';
-import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS } from '../../shared/gurbani.js';
+import { ASA_DI_VAAR_PAATH_ID, GURBANI_BOOKS, VAARAN_COUNT, VAARAN_PAATH_ID_OFFSET } from '../../shared/gurbani.js';
 
 const [, , databasePath, converterPath] = process.argv;
 if (!databasePath || !converterPath) {
@@ -33,16 +33,16 @@ function writeSeed(name, data) {
 }
 
 // Match editions to source lines by ID. Use the next credited edition when the preferred edition has a blank.
-function exportReadingDisplay() {
+function exportReadingDisplay(vaaranSectionIds) {
   const translations = {
-    pa: [3, 6, 5, 8], // Bhai Manmohan Singh, Prof. Sahib Singh, Fareedkot Teeka, Dr. Rattan Singh Jaggi
-    en: [1, 2, 7, 9], // Dr. Sant Singh Khalsa, Bhai Manmohan Singh, Dr. Surinder Singh Kohli, SGPC
+    pa: [3, 6, 5, 8, 11], // Bhai Manmohan Singh, Prof. Sahib Singh, Fareedkot Teeka, Dr. Rattan Singh Jaggi, Bhai Vir Singh
+    en: [1, 2, 7, 9, 10], // Dr. Sant Singh Khalsa, Bhai Manmohan Singh, Dr. Surinder Singh Kohli, SGPC, Dr. Jodh Singh
     es: [4], // SikhNet
   };
   const scripts = { roman: 1, deva: 4, shah: 5 };
   const lines = new Map();
   const credits = {};
-  const mask = 's.source_id IN (1, 2) OR l.id IN (SELECT line_id FROM bani_lines)';
+  const mask = `s.source_id IN (1, 2) OR s.section_id IN (${vaaranSectionIds.join(',')}) OR l.id IN (SELECT line_id FROM bani_lines)`;
   const scoped = `JOIN lines l ON l.id = t.line_id JOIN shabads s ON s.id = l.shabad_id WHERE (${mask})`;
 
   function add(id, language, text, credit = undefined) {
@@ -165,17 +165,37 @@ function paathChapters({ id, rows }) {
   return chapters.sort((a, b) => a.line - b.line).filter((chapter, i, ordered) => chapter.line !== ordered[i - 1]?.line);
 }
 
+function exportVaaran() {
+  const sections = bookSections.all(3);
+  const lines = bookLines.all(3);
+  return Array.from({ length: VAARAN_COUNT }, (_, index) => {
+    const title = `Vaar ${index + 1}`;
+    const section = sections.find(({ name_english }) => name_english === title);
+    if (!section) throw new Error(`Missing ${title} of Bhai Gurdas Ji.`);
+    const rows = lines.filter(({ section_id }) => section_id === section.id);
+    const chapters = rows.flatMap(({ shabad_id, gurmukhi }, line) => (
+      shabad_id === rows[line - 1]?.shabad_id ? [] : [{ line, gurmukhi: toUnicode(gurmukhi) }]
+    ));
+    if (!chapters.length) throw new Error(`Missing the pauris of ${title}.`);
+    chapters.forEach((chapter, index) => { chapter.title = `Pauri ${index + 1}`; });
+    return { id: VAARAN_PAATH_ID_OFFSET + index + 1, title, gurmukhi: toUnicode(section.name_gurmukhi), rows, chapters, sectionId: section.id };
+  });
+}
+
 const books = { sggs: exportBook('sggs', 1, 60555, 5549), dasam: exportBook('dasam', 2, 67758, 5470) };
-exportReadingDisplay();
+const vaaran = exportVaaran();
+exportReadingDisplay(vaaran.map(({ sectionId }) => sectionId));
 db.close();
-const readings = [...paaths.values()].map(({ rows, ...paath }) => ({ ...paath, lines: rows.map(({ gurmukhi }) => toUnicode(gurmukhi)) }));
-if (readings.length !== 29 || readings.some(({ lines }) => !lines.length || lines.some((line) => !line))) {
-  throw new Error('Expected all 29 paaths from Shabad OS 4.8.7.');
+const readings = [...paaths.values(), ...vaaran].map(({ id, title, gurmukhi, rows }) => ({
+  id, title, gurmukhi, lines: rows.map(({ gurmukhi }) => toUnicode(gurmukhi)),
+}));
+if (paaths.size !== 29 || readings.some(({ lines }) => !lines.length || lines.some((line) => !line))) {
+  throw new Error('Expected all 29 paaths and 40 vaars from Shabad OS 4.8.7.');
 }
 writeSeed('paaths', readings);
 writeSeed('chapters', {
   books,
-  paaths: Object.fromEntries([...paaths].map(([id, paath]) => [id, paathChapters(paath)])),
-  paathLineIds: Object.fromEntries([...paaths].map(([id, { rows }]) => [id, rows.map((line) => line.id)])),
+  paaths: Object.fromEntries([...paaths.values(), ...vaaran].map((paath) => [paath.id, paath.chapters ?? paathChapters(paath)])),
+  paathLineIds: Object.fromEntries([...paaths.values(), ...vaaran].map(({ id, rows }) => [id, rows.map((line) => line.id)])),
 });
 console.log(`Bundled ${readings.length} paaths with chapter indexes.`);
