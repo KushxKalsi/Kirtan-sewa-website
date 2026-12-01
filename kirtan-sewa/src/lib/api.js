@@ -43,6 +43,10 @@ export const api = {
   gurbaniAng: (ang, book, signal) => request(`/gurbani/angs/${encodeURIComponent(ang)}?${new URLSearchParams({ book, reading: '1' })}`, { signal }),
   gurbaniReadingDisplay: (ids, languages, signal) => request('/gurbani/reading-display', { method: 'POST', body: { ids, languages }, signal }),
   gurbaniChapters: (book, signal) => request(`/gurbani/books/${encodeURIComponent(book)}/chapters`, { signal }),
+  sarblohTransliteration: (panna, script, signal) => request(`/gurbani/sarbloh/${encodeURIComponent(panna)}/transliteration/${encodeURIComponent(script)}`, { signal }),
+  sarblohTranslation: (panna, language, { create = false, signal } = {}) =>
+    request(`/gurbani/sarbloh/${encodeURIComponent(panna)}/translation/${encodeURIComponent(language)}`,
+      { method: create ? 'POST' : 'GET', signal }),
   surajPanna: (volume, panna, signal) => request(`/gurbani/suraj-parkash/${encodeURIComponent(volume)}/${encodeURIComponent(panna)}`, { signal }),
   surajTranslation: (volume, panna, language, { create = false, signal } = {}) =>
     request(`/gurbani/suraj-parkash/${encodeURIComponent(volume)}/${encodeURIComponent(panna)}/translation/${encodeURIComponent(language)}`,

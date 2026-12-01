@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useId, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { FolderPlus, Pencil, Trash2 } from 'lucide-react';
-import { GURBANI_BOOKS, gurbaniAngPath, isGurbaniAng, isGurbaniShabadLine } from '../../shared/gurbani';
+import { GURBANI_READING_BOOKS, gurbaniAngPath, isGurbaniReadingPage, isGurbaniShabadLine } from '../../shared/gurbani';
 import { useAuth } from '../components/AuthContext';
 import { GurbaniReadingDisplay } from '../components/GurbaniDisplay';
 import GurbaniShabadLink from '../components/GurbaniShabadLink';
@@ -16,7 +16,7 @@ function entryKey({ book, ang, shabadId, id }) {
 }
 
 function entryLabel(entry) {
-  return entry.shabadId ? 'Shabad' : `${GURBANI_BOOKS[entry.book].pageLabel} ${entry.ang}`;
+  return entry.shabadId ? 'Shabad' : `${GURBANI_READING_BOOKS[entry.book].pageLabel} ${entry.ang}`;
 }
 
 function pendingEntry(value) {
@@ -24,7 +24,7 @@ function pendingEntry(value) {
   const [book, target, id] = parts;
   if (parts.length === 3 && isGurbaniShabadLine(book, target, id)) return { book, shabadId: target, id };
   const ang = Number(target);
-  return parts.length === 2 && isGurbaniAng(book, ang) ? { book, ang } : null;
+  return parts.length === 2 && isGurbaniReadingPage(book, ang) ? { book, ang } : null;
 }
 
 function usePlaylistClient() {
@@ -157,7 +157,7 @@ function SavePlaylistForm({ client, entry, onSaved }) {
                 return <option key={folder.id} value={folder.id} disabled={saved}>{folder.name}{saved ? ' (saved)' : ''}</option>;
               })}
             </select>
-            <button type="submit" className="btn btn-primary btn-sm" disabled={busy}>Save {shabad ? 'shabad' : GURBANI_BOOKS[entry.book].pageLabel}</button>
+            <button type="submit" className="btn btn-primary btn-sm" disabled={busy}>Save {shabad ? 'shabad' : GURBANI_READING_BOOKS[entry.book].pageLabel}</button>
           </div>
         </form>
       )}
@@ -180,7 +180,7 @@ function SavePlaylistButton({ entry, label, query, compact }) {
 }
 
 export function SaveAngButton({ book, ang }) {
-  return <SavePlaylistButton entry={{ book, ang }} label={`Save ${GURBANI_BOOKS[book].pageLabel} to playlist`} />;
+  return <SavePlaylistButton entry={{ book, ang }} label={`Save ${GURBANI_READING_BOOKS[book].pageLabel} to playlist`} />;
 }
 
 export function SaveShabadButton({ line, query, compact = false }) {
@@ -195,7 +195,7 @@ export function GurbaniPlaylistProvider({ children }) {
   const [target, setTarget] = useState(null);
   const toast = useToast();
   const entry = target?.entry || pendingEntry(new URLSearchParams(search).get('save'));
-  const bookInfo = entry && GURBANI_BOOKS[entry.book];
+  const bookInfo = entry && GURBANI_READING_BOOKS[entry.book];
   const saveLabel = entry?.shabadId ? 'shabad' : bookInfo?.pageLabel || 'page';
 
   const close = useCallback(() => {
@@ -251,7 +251,7 @@ function PlaylistFolder({ folder, busy, onRename, onDelete, onRemove }) {
                 ) : (
                   <Link className="gurbani-result" to={gurbaniAngPath(entry.book, entry.ang)}>
                     <strong>{entryLabel(entry)}</strong>
-                    <span className="gurbani-roman">{GURBANI_BOOKS[entry.book].title}</span>
+                    <span className="gurbani-roman">{GURBANI_READING_BOOKS[entry.book].title}</span>
                   </Link>
                 )}
                 <button type="button" className="icon-btn" disabled={busy}

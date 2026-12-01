@@ -179,6 +179,7 @@ export function createGurbaniStore(pool) {
   let ready;
   let readingDisplay;
   let sarbloh;
+  let sarblohTransliterations;
   let surajParkash;
 
   function loadSarbloh() {
@@ -203,6 +204,13 @@ export function createGurbaniStore(pool) {
 
   return {
     prepare,
+    async sarblohTransliteration(panna, script) {
+      sarblohTransliterations ||= readSeed('sarbloh-transliterations').catch((error) => {
+        sarblohTransliterations = undefined;
+        throw error;
+      });
+      return (await sarblohTransliterations)[panna - 1]?.[script];
+    },
     async surajPanna(volume, panna) {
       const index = SURAJ_PARKASH_VOLUMES.findIndex(({ id }) => id === volume);
       if (index < 0) return null;

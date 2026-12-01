@@ -24,15 +24,13 @@ export const GURBANI_DISPLAY = {
   shah: { label: 'شاہ مکھی', name: 'Shahmukhi', lang: 'pa-Arab', rtl: true },
 };
 export const GURBANI_DISPLAY_LIMIT = 2200;
+export const SARBLOH_TRANSLATION_LANGUAGES = ['pa', 'en', 'es'];
+export const SARBLOH_TRANSLITERATION_SCRIPTS = ['roman', 'deva', 'shah'];
 
 export const ASA_DI_VAAR_PAATH_ID = 13;
 
 function isGurbaniBook(book) {
   return typeof book === 'string' && Object.hasOwn(GURBANI_BOOKS, book);
-}
-
-export function isGurbaniAng(book, ang) {
-  return isGurbaniBook(book) && isGurbaniReadingPage(book, ang);
 }
 
 export function isGurbaniReadingPage(book, ang) {

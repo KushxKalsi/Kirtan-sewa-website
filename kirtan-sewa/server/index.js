@@ -6,9 +6,10 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { db, gurbani, save, uid, makeRef, slugify, DATA_DIR, initDb, kv } from './db.js';
 import { gurbaniQuery } from './gurbani.js';
+import { sarblohTranslation } from './gurbaniTranslation.js';
 import { surajPublishedTranslation, surajTranslation } from './surajTranslation.js';
 import { SURAJ_TRANSLATION_LANGUAGES } from '../shared/surajParkash.js';
-import { GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, isGurbaniAng, isGurbaniReadingPage, isGurbaniShabadLine } from '../shared/gurbani.js';
+import { GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, SARBLOH_TRANSLATION_LANGUAGES, SARBLOH_TRANSLITERATION_SCRIPTS, isGurbaniReadingPage, isGurbaniShabadLine } from '../shared/gurbani.js';
 import { initPush, pushPublicKey, addSubscription, notifyPhone, addAdminSubscription, removeAdminSubscription, adminDeviceCount, notifyAdmins, addPublicSubscription, notifyEveryone, everyoneCount } from './push.js';
 import { GURPURAB_KINDS, isMonthly, topUpMonthlyDays } from './gurpurabs.js';
 import { applyJantriDates, editJantriDay, refreshJantri } from './jantri.js';
@@ -810,7 +811,7 @@ function requestedPlaylist(req) {
 }
 
 function readPlaylistAng(book, ang) {
-  if (!isGurbaniAng(book, ang)) fail(400, 'Choose a valid book and Ang.');
+  if (!isGurbaniReadingPage(book, ang)) fail(400, 'Choose a valid book and reading page.');
   return { book, ang };
 }
 
@@ -946,6 +947,30 @@ app.get('/api/gurbani/angs/:ang', async (req, res) => {
     ...(req.query.reading === '1' && Object.hasOwn(GURBANI_BOOKS, book) && { lineIds: lines.map(({ id }) => id) }),
   });
 });
+
+app.get('/api/gurbani/sarbloh/:panna/transliteration/:script', async (req, res) => {
+  const { panna, script } = req.params;
+  const page = /^[1-9]\d{0,3}$/.test(panna) ? Number(panna) : NaN;
+  if (!isGurbaniReadingPage('sarbloh', page)) fail(404, 'Panna not found.');
+  if (!SARBLOH_TRANSLITERATION_SCRIPTS.includes(script)) fail(404, 'Reading script not found.');
+  const entries = await gurbani.sarblohTransliteration(page, script);
+  if (!entries) fail(404, 'Transliteration not found.');
+  res.set('Cache-Control', 'public, max-age=86400').json({ entries });
+});
+
+async function sendSarblohTranslation(req, res) {
+  const { panna, language } = req.params;
+  const page = /^[1-9]\d{0,3}$/.test(panna) ? Number(panna) : NaN;
+  if (!isGurbaniReadingPage('sarbloh', page)) fail(404, 'Panna not found.');
+  if (!SARBLOH_TRANSLATION_LANGUAGES.includes(language)) fail(404, 'Reading language not found.');
+  const lines = (await gurbani.ang(page, 'sarbloh')).map(({ text }) => text);
+  const result = await sarblohTranslation({ panna: page, language, lines, create: req.method === 'POST' });
+  res.set('Cache-Control', 'no-store').json(result);
+}
+
+app.route('/api/gurbani/sarbloh/:panna/translation/:language')
+  .get(sendSarblohTranslation)
+  .post(sendSarblohTranslation);
 
 app.post('/api/gurbani/reading-display', async (req, res) => {
   const { ids, languages } = req.body || {};

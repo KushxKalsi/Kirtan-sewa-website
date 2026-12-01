@@ -24,10 +24,15 @@ When `DATABASE_URL` is set, the server imports the bundled corpus and paaths int
 
 `sarbloh.json.gz` contains the original Gurmukhi verse and five chapter starts from Jasvant Singh’s critical edition, [Sri Sarbloh Granth Shudh Paath](https://archive.org/details/sarbloh_critical_edition). The archive marks the edition as public domain. The export uses the original Gurbani Lipi and Asees glyphs on the verse pages and leaves out the editor’s manuscript variants, superscripts and apparatus. The 357 pannas follow the order of the edition’s verse pages, starting at Panna 1 in the app. The reader serves the bundled Unicode text directly.
 
-To regenerate it, install Python 3.10 or newer with `pypdf`, download `sarbloh_critical_edition.pdf` from the archive entry above, and run:
+`sarbloh-transliterations.json.gz` matches each Gurmukhi line with automatically converted Roman, Devanagari and Shahmukhi readings from [gurmukhi-utils 3.2.2](https://github.com/shabados/gurmukhi-utils/tree/3.2.2). The reader highlights the words before the edition’s single and double dandas using the existing pause colours.
+
+`sarbloh-opening-translation.json` contains draft Punjabi, English and Spanish meanings for the opening passages. The reader shows a draft label and indicates the opening coverage. With the existing `ANTHROPIC_API_KEY` configured, readers can request a draft for any panna. The draft service caches by language and source text and only generates when readers select the button.
+
+To regenerate the text and transliterations, use Python 3.10 or newer with `pypdf`, Node.js, and a temporary installation of `gurmukhi-utils@3.2.2`. Download `sarbloh_critical_edition.pdf` from the archive entry above and run the two exporters in order.
 
 ```bash
 python3 server/gurbani-data/build-sarbloh.py /path/to/sarbloh_critical_edition.pdf server/gurbani-data/sarbloh.json.gz
+node server/gurbani-data/build-sarbloh-transliterations.mjs /path/to/node_modules/gurmukhi-utils
 ```
 
 ## Suraj Parkash Granth
