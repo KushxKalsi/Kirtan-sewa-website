@@ -5,6 +5,9 @@ import { GURBANI_DISPLAY } from '../shared/gurbani.js';
 import { kv } from './db.js';
 
 const sarblohOpening = JSON.parse(readFileSync(new URL('./gurbani-data/sarbloh-opening-translation.json', import.meta.url), 'utf8'));
+const SARBLOH_STEEK_URL = 'https://vidhia.com/Bani/Complete-Sri-Sarbloh-Granth-Sahib-Ji-Steek.pdf';
+// One-based PDF pages for the five chapter openings in the Buddha Dal steek.
+const SARBLOH_STEEK_CHAPTER_PAGES = [63, 276, 454, 520, 698];
 const client = process.env.ANTHROPIC_API_KEY ? new Anthropic({ timeout: 45000, maxRetries: 0 }) : null;
 const pending = new Map();
 const MAX_GENERATIONS_PER_HOUR = 24;
@@ -93,4 +96,13 @@ export function sarblohTranslation({ panna, language, lines, create }) {
     edition: 'sarbloh-translation-v1', work: 'Sri Sarab Loh Granth', panna, language, lines, create,
     opening: panna === 1 ? sarblohOpening[language] : undefined,
   });
+}
+
+export function sarblohPunjabiSource(panna, chapters) {
+  const chapter = chapters.findLastIndex(({ ang }) => ang <= panna);
+  const page = SARBLOH_STEEK_CHAPTER_PAGES[chapter];
+  return {
+    url: `${SARBLOH_STEEK_URL}#page=${page}`,
+    label: `Baba Santa Singh Ji’s Punjabi steek, chapter ${chapter + 1}`,
+  };
 }

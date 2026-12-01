@@ -6,7 +6,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { db, gurbani, save, uid, makeRef, slugify, DATA_DIR, initDb, kv } from './db.js';
 import { gurbaniQuery } from './gurbani.js';
-import { sarblohTranslation } from './gurbaniTranslation.js';
+import { sarblohPunjabiSource, sarblohTranslation } from './gurbaniTranslation.js';
 import { surajPublishedTranslation, surajTranslation } from './surajTranslation.js';
 import { SURAJ_TRANSLATION_LANGUAGES } from '../shared/surajParkash.js';
 import { GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, SARBLOH_TRANSLATION_LANGUAGES, SARBLOH_TRANSLITERATION_SCRIPTS, isGurbaniReadingPage, isGurbaniShabadLine } from '../shared/gurbani.js';
@@ -942,8 +942,10 @@ app.get('/api/gurbani/angs/:ang', async (req, res) => {
   if (!isGurbaniReadingPage(book, ang)) fail(404, book === 'sarbloh' ? 'Panna not found.' : 'Ang not found.');
   const lines = await gurbani.ang(ang, book);
   if (!lines.length) fail(404, 'Ang not found.');
+  const sources = book === 'sarbloh' && { pa: sarblohPunjabiSource(ang, await gurbani.chapters(book)) };
   res.set('Cache-Control', 'public, max-age=86400').json({
     ang, lines: lines.map(({ text }) => text),
+    ...(sources && { sources }),
     ...(req.query.reading === '1' && Object.hasOwn(GURBANI_BOOKS, book) && { lineIds: lines.map(({ id }) => id) }),
   });
 });

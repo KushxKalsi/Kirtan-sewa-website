@@ -28,6 +28,8 @@ When `DATABASE_URL` is set, the server imports the bundled corpus and paaths int
 
 `sarbloh-opening-translation.json` contains draft Punjabi, English and Spanish meanings for the opening passages. The reader shows a draft label and indicates the opening coverage. With the existing `ANTHROPIC_API_KEY` configured, readers can request a draft for any panna. The draft service caches by language and source text and only generates when readers select the button.
 
+The Punjabi explanations link opens the corresponding chapter in [Baba Santa Singh Ji’s Sampooran Steek](https://vidhia.com/Bani/Complete-Sri-Sarbloh-Granth-Sahib-Ji-Steek.pdf), published by Buddha Dal. The scan’s page numbers follow its own edition.
+
 To regenerate the text and transliterations, use Python 3.10 or newer with `pypdf`, Node.js, and a temporary installation of `gurmukhi-utils@3.2.2`. Download `sarbloh_critical_edition.pdf` from the archive entry above and run the two exporters in order.
 
 ```bash
