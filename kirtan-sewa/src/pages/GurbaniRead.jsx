@@ -153,10 +153,10 @@ export function GurbaniRead() {
         <ReadingStatus response={response} retry={retry} message="Loading paaths…" />
         {paaths && (
           <ul className="gurbani-paath-list">
-            {paaths.some(({ id }) => isVaaranPaath(id)) && <PaathLink to={VAARAN_PATH} title={VAARAN_TITLE} gurmukhi={VAARAN_GURMUKHI} />}
             {paaths.filter(({ id }) => !isVaaranPaath(id)).map(({ id, ...paath }) => (
               <PaathLink key={id} to={paathPath(id)} {...paath} />
             ))}
+            {paaths.some(({ id }) => isVaaranPaath(id)) && <PaathLink to={VAARAN_PATH} title={VAARAN_TITLE} gurmukhi={VAARAN_GURMUKHI} />}
           </ul>
         )}
       </section>
