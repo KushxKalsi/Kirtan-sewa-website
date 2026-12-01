@@ -5,8 +5,8 @@ import { GURBANI_BOOKS } from '../../shared/gurbani';
 import { api } from '../lib/api';
 import { readStore, writeStore } from '../lib/storage';
 import { rememberGurbaniSearch, toggleGurbaniFavourite, useGurbaniLibrary } from '../lib/gurbaniLibrary';
-import { DEFAULTS, OCTAVES, SCALES, SPACING, STRING_COUNTS, STRING_NOTES, TEMPOS, TONES, Tanpura, stringArrangement } from '../lib/tanpura';
-import { RECORDING_CREDIT } from '../lib/tanpuraRecordings';
+import { DEFAULTS, Tanpura } from '../lib/tanpura';
+import { RECORDING_CREDIT, RECORDINGS } from '../lib/tanpuraRecordings';
 import { registerTanpuraControls, setTanpuraPlayer, stopTanpura, useTanpuraPlayer } from '../lib/tanpuraPlayer';
 import { GurbaniLanguageButton, GurbaniLanguageProvider, GurbaniReadingDisplay, GurbaniReadingExtras } from './GurbaniDisplay';
 import GurbaniText from './GurbaniText';
@@ -22,152 +22,66 @@ const SHABAD_PREVIEW_LIMIT = 3;
 function savedSettings() {
   const saved = readStore(SETTINGS_KEY, {}) || {};
   const settings = { ...DEFAULTS };
-  if (SCALES.some(({ id }) => id === saved.scale)) settings.scale = saved.scale;
-  if (Object.hasOwn(OCTAVES, saved.octave)) settings.octave = Number(saved.octave);
-  if (STRING_COUNTS.includes(saved.strings)) settings.strings = saved.strings;
-  for (const [key, options] of Object.entries({ first: STRING_NOTES, second: STRING_NOTES, spacing: SPACING, tone: TONES })) {
-    if (Object.hasOwn(options, saved[key])) settings[key] = saved[key];
-  }
-  for (const [key, min, max] of [['cycle', 2.6, 7], ['volume', 0, 1], ['fine', -50, 50]]) {
-    if (typeof saved[key] === 'number' && saved[key] >= min && saved[key] <= max) settings[key] = saved[key];
+  if (typeof saved.volume === 'number' && saved.volume >= 0 && saved.volume <= 1) settings.volume = saved.volume;
+  if (Object.hasOwn(RECORDINGS, saved.recording)) {
+    settings.recording = saved.recording;
+  } else {
+    const tuning = saved.first === 'ma' ? 'ma' : 'pa';
+    // Choose the nearest recorded Sa to the previous player’s scale and octave.
+    const scale = Number.isInteger(saved.scale) && saved.scale >= 0 && saved.scale < 12 ? saved.scale : 1;
+    const octave = [2, 3, 4].includes(Number(saved.octave)) ? Number(saved.octave) : 3;
+    const pitch = 12 * (octave + 1) + scale >= 54 ? 'bflat' : 'csharp';
+    settings.recording = `${tuning}-${pitch}`;
   }
   return settings;
 }
 
-const scaleName = (s) => `${SCALES[s.scale].name} · ${SCALES[s.scale].harmonium}`;
-const NOTE_OPTIONS = Object.entries(STRING_NOTES).map(([id, note]) => [id, note.label]);
-
-/* ---------------- Tanpura controls ---------------- */
-
-function Strings({ engine, playing, notes }) {
-  const [hit, setHit] = useState(null);
-  useEffect(() => {
-    if (!playing) return;
-    let animation;
-    let previous;
-    function showPluck() {
-      const next = engine.playhead();
-      if (next && next.id !== previous) {
-        previous = next.id;
-        setHit(next);
-      }
-      animation = requestAnimationFrame(showPluck);
-    }
-    animation = requestAnimationFrame(showPluck);
-    return () => cancelAnimationFrame(animation);
-  }, [engine, playing]);
-
-  return (
-    <div className={`tanpura-strings${playing ? ' playing' : ''}`} style={{ '--tanpura-string-count': notes.length }} aria-hidden="true">
-      {notes.map(({ label }, index) => (
-        <div key={index} className="tanpura-string">
-          {playing && hit?.index === index ? <span key={hit.id} className="plucked" /> : <span />}
-          <em>{label}</em>
-        </div>
-      ))}
-    </div>
-  );
+function recordingName(id) {
+  const { tuning, sa } = RECORDINGS[id];
+  return `${tuning} · ${sa}`;
 }
 
-function Segment({ label, options, value, onChange }) {
-  return (
-    <div className="tanpura-group">
-      <span className="tanpura-label">{label}</span>
-      <div className="tanpura-seg" role="group" aria-label={label}>
-        {options.map(([id, text]) => (
-          <button key={id} type="button" aria-pressed={value === id} className={value === id ? 'active' : ''} onClick={() => onChange(id)}>
-            {text}
-          </button>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function NoteSelect({ label, options, value, onChange }) {
-  return (
-    <label className="tanpura-group">
-      <span className="tanpura-label">{label}</span>
-      <select value={value} onChange={(event) => onChange(event.target.value)}>
-        {options.map(([id, text]) => <option key={id} value={id}>{text}</option>)}
-      </select>
-    </label>
-  );
-}
-
-function TanpuraPanel({ engine, settings, change, playing, toggle, busy }) {
-  const current = SCALES[settings.scale];
-  const notes = stringArrangement(settings);
+function TanpuraPanel({ settings, change, playing, toggle, busy }) {
+  const current = RECORDINGS[settings.recording];
   return (
     <section className="tanpura-card glass" aria-labelledby="tanpura-title">
       <div className="tanpura-head">
         <div>
-          <h2 id="tanpura-title">Acoustic Tanpura</h2>
-          <p className="muted">Choose your Sa and string arrangement for riyaz.</p>
+          <h2 id="tanpura-title">Classical Tanpura</h2>
+          <p className="muted">Recorded Pa and Ma drones for riyaz.</p>
         </div>
         <button type="button" className={`tanpura-play${playing ? ' on' : ''}`} onClick={toggle} disabled={busy} aria-pressed={playing}
-          aria-label={playing ? 'Stop tanpura' : `Play tanpura in ${current.name}`}>
+          aria-label={playing ? 'Stop tanpura' : 'Play tanpura'} aria-busy={busy}>
           {busy ? <Loader2 size={26} className="spin" /> : playing ? <Square size={24} fill="currentColor" /> : <Play size={28} fill="currentColor" />}
         </button>
       </div>
 
-      <Strings engine={engine} playing={playing} notes={notes} />
-      <div className="tanpura-now" aria-live="polite">
-        <strong>{current.name}</strong>
-        <span>{current.harmonium} · {notes.map(({ label }) => label).join(' · ')}</span>
-      </div>
-
-      <div className="tanpura-group">
-        <span className="tanpura-label" id="tanpura-scale">Scale (Sa)</span>
-        <div className="tanpura-scales" role="group" aria-labelledby="tanpura-scale">
-          {SCALES.map((s) => (
-            <button key={s.id} type="button" aria-pressed={settings.scale === s.id}
-              className={`${s.name.includes('#') ? 'kali' : 'safed'}${settings.scale === s.id ? ' active' : ''}`}
-              onClick={() => change({ scale: s.id })}>
-              <strong>{s.name}</strong>
-              <small>{s.harmonium}</small>
-            </button>
+      <fieldset className="tanpura-choices">
+        <legend className="tanpura-label">Recording</legend>
+        <div className="tanpura-recordings">
+          {Object.values(RECORDINGS).map(({ id, tuning, sa, hz }) => (
+            <label className="tanpura-choice" key={id}>
+              <input type="radio" name="tanpura-recording" checked={settings.recording === id}
+                onChange={() => change({ recording: id })} />
+              <span>
+                <strong>{tuning} · {sa}</strong>
+                <small>Sa ≈ {hz.toFixed(1)} Hz</small>
+              </span>
+            </label>
           ))}
         </div>
-      </div>
+      </fieldset>
 
-      <div className="tanpura-row">
-        <Segment label="Strings" options={STRING_COUNTS.map((count) => [count, String(count)])} value={settings.strings} onChange={(strings) => change({ strings })} />
-        <Segment label="Tone" options={Object.entries(TONES).map(([id, tone]) => [id, tone.label])} value={settings.tone} onChange={(tone) => change({ tone })} />
-      </div>
-      <div className="tanpura-row">
-        <NoteSelect label="First string" options={NOTE_OPTIONS} value={settings.first} onChange={(first) => change({ first })} />
-        {settings.strings > 4 && <NoteSelect label="Second string" options={NOTE_OPTIONS} value={settings.second} onChange={(second) => change({ second })} />}
-        <NoteSelect label="Pause placement" options={Object.entries(SPACING)} value={settings.spacing} onChange={(spacing) => change({ spacing })} />
-        <NoteSelect label="Octave" options={Object.entries(OCTAVES)} value={settings.octave} onChange={(octave) => change({ octave: Number(octave) })} />
-      </div>
-
-      <div className="tanpura-tempo">
-        <Segment label="Speed" options={Object.values(TEMPOS).map(({ cycle, label }) => [cycle, label])} value={settings.cycle} onChange={(cycle) => change({ cycle })} />
-      </div>
-      <div className="tanpura-sliders">
-        <label>
-          <span>Volume <em>{Math.round(settings.volume * 100)}%</em></span>
-          <input type="range" min="0" max="1" step="0.01" value={settings.volume} onChange={(e) => change({ volume: Number(e.target.value) })} />
-        </label>
-        <label>
-          <span>Cycle length <em>{settings.cycle.toFixed(1)} s</em></span>
-          <input type="range" min="2.6" max="7" step="0.1" value={settings.cycle}
-            aria-valuetext={`${settings.cycle.toFixed(1)} seconds per round`}
-            onChange={(e) => change({ cycle: Number(e.target.value) })} />
-        </label>
-        <label>
-          <span>
-            Fine tune <em>{settings.fine > 0 ? '+' : ''}{settings.fine} cents</em>
-            {settings.fine !== 0 && <button type="button" className="gurbani-text-button" onClick={() => change({ fine: 0 })}>Reset</button>}
-          </span>
-          <input type="range" min="-50" max="50" step="1" value={settings.fine} onChange={(e) => change({ fine: Number(e.target.value) })} />
-        </label>
-      </div>
+      <label className="tanpura-volume">
+        <span>Volume <em>{Math.round(settings.volume * 100)}%</em></span>
+        <input type="range" min="0" max="1" step="0.01" value={settings.volume}
+          aria-valuetext={`${Math.round(settings.volume * 100)} percent`}
+          onChange={(event) => change({ volume: Number(event.target.value) })} />
+      </label>
 
       <p className="tanpura-credit">
-        <a href={RECORDING_CREDIT.recordingsUrl} target="_blank" rel="noreferrer">Acoustic recordings by {RECORDING_CREDIT.author}</a>{' · '}
-        <a href={RECORDING_CREDIT.licenceUrl} target="_blank" rel="noreferrer">CC BY 4.0</a> · Plucks edited and retuned for playback.
+        <a href={current.sourceUrl} target="_blank" rel="noreferrer">Recording by {RECORDING_CREDIT.author}</a>{' · '}
+        <a href={RECORDING_CREDIT.licenceUrl} target="_blank" rel="noreferrer">CC BY 4.0</a> · Edited for looping and consistent volume.
       </p>
     </section>
   );
@@ -337,7 +251,7 @@ function ShabadReader({ settings, playing, toggle, busy }) {
         <button type="button" className={`tanpura-mini-play${playing ? ' on' : ''}`} onClick={toggle} disabled={busy} aria-label={playing ? 'Stop tanpura' : 'Play tanpura'}>
           {busy ? <Loader2 size={15} className="spin" /> : playing ? <Square size={13} fill="currentColor" /> : <Play size={15} fill="currentColor" />}
         </button>
-        <span className="tanpura-mini-name">Tanpura · {scaleName(settings)}{playing && <i className="tanpura-dot" />}</span>
+        <span className="tanpura-mini-name">Tanpura · {recordingName(settings.recording)}{playing && <i className="tanpura-dot" />}</span>
         <div className="tanpura-mini-tools">
           <button type="button" className="icon-btn" aria-label="Smaller text" disabled={sizeIndex === 0} onClick={() => size(sizeIndex - 1)}><Minus size={15} /></button>
           <span aria-live="polite">{TEXT_SIZES[sizeIndex]}%</span>
@@ -383,21 +297,18 @@ export default function TeamTanpura() {
     return () => setTanpuraPlayer({ panelOpen: false }); // leaving the tab does NOT stop the sound
   }, [tanpura]);
 
-  // what the floating player shows
   useEffect(() => {
-    setTanpuraPlayer({ label: `${scaleName(settings)} · ${STRING_NOTES[settings.first].label}` });
-  }, [settings]);
+    setTanpuraPlayer({ label: recordingName(settings.recording) });
+  }, [settings.recording]);
 
   const change = (next) => {
-    setSettings((s) => {
-      const merged = { ...s, ...next };
-      writeStore(SETTINGS_KEY, merged);
-      return merged;
-    });
+    const merged = { ...settings, ...next };
+    setSettings(merged);
+    writeStore(SETTINGS_KEY, merged);
     setError('');
     tanpura.update(next).catch((failure) => {
       stopTanpura();
-      setError(failure.message || 'Could not change the tanpura arrangement.');
+      setError(failure.message || 'Could not switch the tanpura recording.');
     });
   };
 
@@ -420,7 +331,7 @@ export default function TeamTanpura() {
   return (
     <GurbaniLanguageProvider>
       <div className="tanpura-tab">
-        <TanpuraPanel engine={tanpura} settings={settings} change={change} playing={playing} toggle={toggle} busy={busy} />
+        <TanpuraPanel settings={settings} change={change} playing={playing} toggle={toggle} busy={busy} />
         {error && <p className="form-error" role="alert">{error}</p>}
         <ShabadReader settings={settings} playing={playing} toggle={toggle} busy={busy} />
       </div>
