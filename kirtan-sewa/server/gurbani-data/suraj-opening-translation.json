@@ -224,5 +224,967 @@
       "35": "‘ਸਾਰੀ ਸਿੱਖ ਸੰਗਤ ਸਤਿਗੁਰੂ ਜੀ ਦੇ ਗੁਣ ਸੁਣਨ ਲਈ ਉਤਾਵਲੀ ਹੈ। ਆਪਣੇ ਚੰਦ ਵਰਗੇ ਮੁਖ ਤੋਂ ਇਹ ਬਚਨ ਅੰਮ੍ਰਿਤ ਵਾਂਗ ਉਚਾਰੋ, ਤਾਂ ਜੋ ਅਸੀਂ ਕੰਨਾਂ ਦੇ ਪਿਆਲਿਆਂ ਨਾਲ ਉਨ੍ਹਾਂ ਨੂੰ ਪੀ ਸਕੀਏ।’",
       "39": "‘ਤੁਹਾਡਾ ਮੁਖ ਕਮਲ ਵਰਗਾ ਹੈ ਅਤੇ ਬਚਨ ਉਸ ਦਾ ਮਕਰੰਦ ਹਨ। ਅਸੀਂ ਸਿੰਘ ਉਨ੍ਹਾਂ ਨੂੰ ਇਉਂ ਲੋਚਦੇ ਹਾਂ ਜਿਵੇਂ ਭੌਰੇ ਮਕਰੰਦ ਨੂੰ ਲੋਚਦੇ ਹਨ।’ ਇਹ ਸੁਣ ਕੇ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੇ ਸੁਖਾਂ ਦੇ ਘਰ ਗੁਰੂ ਜੀ ਦੇ ਗੁਣ ਸੁਣਾਉਣੇ ਚਾਹੇ।"
     }
+  },
+  "11": {
+    "en": {
+      "3": "The listeners gathered around Santokh Singh and asked him to tell what had happened earlier in Bhai Ram Kuir Ji’s life.",
+      "7": "‘How did he find joy in the Guru’s company, and how did he become Gurbakhsh Singh? Tell us of his life first, then recount the greater history.’",
+      "11": "On hearing their request, the poet began recounting episodes from Bhai Ram Kuir Ji’s life, which bring comfort to those who read or hear them.",
+      "15": "The poet says that the account fulfils heartfelt wishes, clears accumulated sins, purifies the mind and draws it into remembrance of Satnam, the source of peace.",
+      "17": "Here ends Ansu 2 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of how the history came to be told."
+    },
+    "pa": {
+      "3": "ਸਰੋਤੇ ਸੰਤੋਖ ਸਿੰਘ ਕੋਲ ਇਕੱਠੇ ਹੋਏ ਅਤੇ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਦੀ ਪਹਿਲੀ ਕਥਾ ਜਿਵੇਂ ਵਾਪਰੀ ਸੀ, ਉਵੇਂ ਸੁਣਾਉਣ ਲਈ ਆਖਿਆ।",
+      "7": "‘ਉਹ ਗੁਰੂ ਜੀ ਦੇ ਨੇੜੇ ਰਹਿ ਕੇ ਕਿਵੇਂ ਸੁਖੀ ਹੋਏ ਅਤੇ ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ ਕਿਵੇਂ ਬਣੇ? ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਦੀ ਜੀਵਨੀ ਤੇ ਫਿਰ ਵੱਡਾ ਇਤਿਹਾਸ ਸੁਣਾਓ।’",
+      "11": "ਬੇਨਤੀ ਸੁਣ ਕੇ ਕਵੀ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਦੀ ਜੀਵਨੀ ਸੁਣਾਉਣ ਲੱਗਾ। ਉਨ੍ਹਾਂ ਦੇ ਕੁਝ ਪ੍ਰਸੰਗ ਪੜ੍ਹਨ ਤੇ ਸੁਣਨ ਨਾਲ ਬਹੁਤ ਸੁਖ ਮਿਲਦਾ ਹੈ।",
+      "15": "ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਇਸ ਕਥਾ ਨਾਲ ਮਨ ਦੀਆਂ ਇੱਛਾਵਾਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ, ਇਕੱਠੇ ਹੋਏ ਪਾਪ ਮਿਟਦੇ, ਮੱਤ ਨਿਰਮਲ ਹੁੰਦੀ ਅਤੇ ਸੁਖ ਦੇ ਸੋਮੇ ਸਤਿਨਾਮ ਦੇ ਸਿਮਰਨ ਵਿੱਚ ਲਿਵ ਲੱਗਦੀ ਹੈ।",
+      "17": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਦੂਜਾ ਅੰਸੂ, ‘ਇਤਿਹਾਸ ਕਥਨ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "12": {
+    "en": {
+      "3": "With hands joined, the poet bows to Baba Buddha Sahib Ji, for whom knowledge of the Divine was as clear as an amla held in the palm.",
+      "7": "He was a mainstay of Sikhi, as the ocean is the vast home of all waters, the sun the height of brilliance and Indra a sovereign among rulers.",
+      "11": "The earth is a model of forbearance, wind of speed and Vishnu of endurance, beauty, courage and perfection in all qualities.",
+      "15": "The moon excels in gentle light, Lanka in fortification, Shesha among nagas and Vasuki among serpents. The poet also praises those who give themselves wholly, leaving ego behind.",
+      "19": "Ganapati excels in writing, Shiva among yogis, the six-faced Kartikeya among commanders and the four-faced Brahma in creating the world.",
+      "23": "So too Baba Buddha Ji was a knower of the Divine, a pillar of Sikhi and a mine of virtue. How far can one describe the praise of one who attained liberation while alive?",
+      "27": "His son Bhana found the Guru’s will sweet. Like his father, he matured in spiritual wisdom and overcame desire and the other inner enemies.",
+      "31": "Bhana’s son was named Sarvan, whose praise reached people’s ears. He bore a great share of the responsibility for the Guru’s Sikhi.",
+      "35": "Sarvan’s son Jalal was dyed deep in love for the Guru’s feet. He imparted the Guru’s teaching to many Sikhs and guided those who reached him toward liberation.",
+      "39": "His son Jhanda’s fame was visible like a raised flag. His mind rested evenly in the Divine and his sight found unity everywhere."
+    },
+    "pa": {
+      "3": "ਕਵੀ ਹੱਥ ਜੋੜ ਕੇ ਬਾਬਾ ਬੁੱਢਾ ਸਾਹਿਬ ਜੀ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਹਿਰਦੇ ਵਿੱਚ ਬ੍ਰਹਮ-ਗਿਆਨ ਹੱਥ ਉੱਤੇ ਰੱਖੇ ਔਲੇ ਵਾਂਗ ਪ੍ਰਤੱਖ ਸੀ।",
+      "7": "ਬਾਬਾ ਜੀ ਸਿੱਖੀ ਦੇ ਆਸਰੇ ਸਨ, ਜਿਵੇਂ ਸਾਰੇ ਜਲਾਂ ਦਾ ਵਿਸ਼ਾਲ ਆਸਰਾ ਸਮੁੰਦਰ, ਸਭ ਤੋਂ ਵੱਡਾ ਤੇਜ ਸੂਰਜ ਦਾ ਅਤੇ ਰਾਜਿਆਂ ਵਿੱਚ ਇੰਦਰ ਸਿਰਮੌਰ ਹੈ।",
+      "11": "ਧਰਤੀ ਖਿਮਾ ਦੀ, ਹਵਾ ਵੇਗ ਦੀ ਅਤੇ ਵਿਸ਼ਨੂੰ ਸਹਿਣਸ਼ੀਲਤਾ, ਸੁੰਦਰਤਾ, ਸੂਰਬੀਰਤਾ ਤੇ ਸਮੁੱਚੇ ਗੁਣਾਂ ਦੀ ਮਿਸਾਲ ਹੈ।",
+      "15": "ਚੰਦ ਚਾਨਣ ਵਿੱਚ, ਲੰਕਾ ਕਿਲ੍ਹਿਆਂ ਵਿੱਚ, ਸ਼ੇਸ਼ ਨਾਗਾਂ ਵਿੱਚ ਅਤੇ ਵਾਸੁਕੀ ਸੱਪਾਂ ਵਿੱਚ ਸਿਰਮੌਰ ਹਨ। ਕਵੀ ਉਨ੍ਹਾਂ ਨੂੰ ਵੀ ਚੇਤੇ ਕਰਦਾ ਹੈ ਜੋ ਹਉਮੈ ਤਿਆਗ ਕੇ ਆਪਣਾ ਆਪ ਅਰਪਣ ਕਰਦੇ ਹਨ।",
+      "19": "ਲਿਖਣ ਵਿੱਚ ਗਣੇਸ਼, ਜੋਗੀਆਂ ਵਿੱਚ ਸ਼ਿਵ, ਸੈਨਾਪਤੀਆਂ ਵਿੱਚ ਛੇ ਮੁਖਾਂ ਵਾਲਾ ਕਾਰਤਿਕ ਅਤੇ ਰਚਨਾ ਕਰਨ ਵਿੱਚ ਚਾਰ ਮੁਖਾਂ ਵਾਲਾ ਬ੍ਰਹਮਾ ਸਿਰਮੌਰ ਹਨ।",
+      "23": "ਇਸੇ ਤਰ੍ਹਾਂ ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਬ੍ਰਹਮ-ਗਿਆਨੀ, ਸਿੱਖੀ ਦਾ ਆਸਰਾ ਅਤੇ ਗੁਣਾਂ ਦੀ ਖਾਣ ਸਨ। ਜੀਊਂਦੇ ਹੀ ਮੁਕਤੀ ਪਾਉਣ ਵਾਲੇ ਉਨ੍ਹਾਂ ਦਾ ਜਸ ਕਿੱਥੋਂ ਤੱਕ ਬਿਆਨ ਹੋ ਸਕਦਾ ਹੈ?",
+      "27": "ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਭਾਈ ਭਾਣਾ ਜੀ ਨੂੰ ਗੁਰੂ ਦਾ ਭਾਣਾ ਮਿੱਠਾ ਲੱਗਦਾ ਸੀ। ਉਹ ਪਿਤਾ ਵਾਂਗ ਗਿਆਨ ਵਿੱਚ ਪੂਰੇ ਸਨ ਅਤੇ ਕਾਮ ਆਦਿ ਅੰਦਰਲੇ ਵੈਰੀਆਂ ਨੂੰ ਜਿੱਤ ਚੁੱਕੇ ਸਨ।",
+      "31": "ਭਾਈ ਭਾਣਾ ਜੀ ਦੇ ਪੁੱਤਰ ਸ੍ਰਵਣ ਦਾ ਜਸ ਲੋਕਾਂ ਨੇ ਕੰਨਾਂ ਨਾਲ ਸੁਣਿਆ। ਉਨ੍ਹਾਂ ਨੇ ਗੁਰੂ ਦੀ ਸਿੱਖੀ ਦਾ ਵੱਡਾ ਭਾਰ ਸੰਭਾਲਿਆ।",
+      "35": "ਸ੍ਰਵਣ ਦੇ ਪੁੱਤਰ ਜਲਾਲ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਗੂੜ੍ਹੇ ਰੰਗੇ ਸਨ। ਉਨ੍ਹਾਂ ਨੇ ਬਹੁਤ ਸਿੱਖਾਂ ਨੂੰ ਗੁਰਮਤਿ ਦਿੱਤੀ ਅਤੇ ਆਪਣੇ ਕੋਲ ਆਉਣ ਵਾਲਿਆਂ ਦਾ ਉਧਾਰ ਕੀਤਾ।",
+      "39": "ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਝੰਡਾ ਦਾ ਜਸ ਝੰਡੇ ਵਾਂਗ ਦੂਰੋਂ ਦਿਸਦਾ ਸੀ। ਉਨ੍ਹਾਂ ਦੀ ਬਿਰਤੀ ਇੱਕ ਰਸ ਬ੍ਰਹਮ ਵਿੱਚ ਟਿਕੀ ਸੀ ਅਤੇ ਨਜ਼ਰ ਸਭ ਵਿੱਚ ਏਕਤਾ ਵੇਖਦੀ ਸੀ।"
+    }
+  },
+  "13": {
+    "en": {
+      "3": "His son Gur Ditta devoted himself to the Guru’s path. His mind delighted in knowledge of the Divine, and at life’s end he reached the highest state.",
+      "7": "Gur Ditta’s son was Ram Kuir, who lived in the bliss of liberation. He remained absorbed in that state which the Vedas point toward by saying ‘not this, not this.’",
+      "11": "His awareness rested in the fourth state, mysterious without the True Guru. He lived continually in the childlike equanimity described by the Vedas.",
+      "15": "The poet describes some incidents from his life and his gentle disposition. He was stout throughout, and his prominent belly reminded one of Ganesha.",
+      "19": "His spontaneous words, favourable or adverse, came true at once. Once a tenant farmer’s household prepared food for many people on the occasion of a death feast.",
+      "23": "They took Bhai Ram Kuir Ji rice pudding made with sugar and ghee, set the platter before him and he ate it with relish.",
+      "27": "After drinking cool water, Bhai Ji asked the farmer why he had brought such a fine meal.",
+      "31": "With palms joined, the farmer explained that food had been prepared for a funeral gathering and that the sweet rice pudding with ghee had been brought to him first.",
+      "35": "Delighted at its taste, Bhai Ji blessed the village to have such feasts daily and keep bringing him good food with affection.",
+      "39": "The words came from him spontaneously in his even state of mind. The poet relates that from that day people began dying in the village and many went to the realm of death."
+    },
+    "pa": {
+      "3": "ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਗੁਰਦਿੱਤਾ ਜੀ ਨੇ ਗੁਰੂ ਦੀ ਸਿੱਖੀ ਦਾ ਰਾਹ ਅਪਣਾਇਆ। ਉਨ੍ਹਾਂ ਦਾ ਮਨ ਬ੍ਰਹਮ-ਗਿਆਨ ਵਿੱਚ ਰੁਚੀ ਰੱਖਦਾ ਸੀ ਅਤੇ ਅੰਤ ਸਮੇਂ ਉਹ ਪਰਮ ਪਦ ਪਹੁੰਚੇ।",
+      "7": "ਗੁਰਦਿੱਤਾ ਜੀ ਦੇ ਪੁੱਤਰ ਰਾਮ ਕੁਇਰ ਜੀ ਜੀਵਨ-ਮੁਕਤੀ ਦੇ ਆਨੰਦ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਦੀ ਲਿਵ ਉਸ ਪਦ ਵਿੱਚ ਅਖੰਡ ਲੱਗੀ ਰਹਿੰਦੀ ਸੀ ਜਿਸ ਨੂੰ ਵੇਦ ‘ਨੇਤਿ, ਨੇਤਿ’ ਕਹਿ ਕੇ ਦਰਸਾਉਂਦੇ ਹਨ।",
+      "11": "ਉਨ੍ਹਾਂ ਦਾ ਚਿੱਤ ਤੁਰੀਆ ਅਵਸਥਾ ਵਿੱਚ ਟਿਕਿਆ ਸੀ, ਜਿਸ ਦਾ ਭੇਤ ਸਤਿਗੁਰੂ ਬਿਨਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹਦਾ। ਉਹ ਵੇਦਾਂ ਵਿੱਚ ਕਹੀ ਬਾਲਕ ਵਰਗੀ ਸਮਤਾ ਵਿੱਚ ਸਦਾ ਰਹਿੰਦੇ ਸਨ।",
+      "15": "ਕਵੀ ਉਨ੍ਹਾਂ ਦੇ ਜੀਵਨ ਦੇ ਕੁਝ ਪ੍ਰਸੰਗ, ਸਰੂਪ ਅਤੇ ਚੰਗੇ ਸੁਭਾਅ ਦਾ ਵਰਣਨ ਕਰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਸਰੀਰ ਭਾਰਾ ਤੇ ਪੇਟ ਗਣੇਸ਼ ਵਰਗਾ ਵੱਡਾ ਸੀ।",
+      "19": "ਸਹਿਜ ਵਿੱਚ ਬੋਲੇ ਉਨ੍ਹਾਂ ਦੇ ਚੰਗੇ ਜਾਂ ਮਾੜੇ ਬਚਨ ਝੱਟ ਫਲ ਜਾਂਦੇ ਸਨ। ਇੱਕ ਦਿਨ ਕਿਸੇ ਮੁਜ਼ਾਰੇ ਦੇ ਘਰ ਮ੍ਰਿਤਕ ਦੇ ਭੋਜ ਲਈ ਬਹੁਤ ਲੋਕਾਂ ਦਾ ਖਾਣਾ ਬਣਿਆ।",
+      "23": "ਉਹ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਕੋਲ ਖੰਡ ਤੇ ਘਿਉ ਵਾਲੀ ਖੀਰ ਲੈ ਗਏ। ਉਨ੍ਹਾਂ ਅੱਗੇ ਥਾਲ ਰੱਖਿਆ ਅਤੇ ਭਾਈ ਜੀ ਨੇ ਸੁਆਦ ਨਾਲ ਖਾਧੀ।",
+      "27": "ਠੰਢਾ ਪਾਣੀ ਪੀ ਕੇ ਭਾਈ ਜੀ ਨੇ ਮੁਜ਼ਾਰੇ ਨੂੰ ਪੁੱਛਿਆ ਕਿ ਉਹ ਇੰਨਾ ਚੰਗਾ ਭੋਜਨ ਕਿਸ ਕਾਰਨ ਲਿਆਇਆ ਸੀ।",
+      "31": "ਮੁਜ਼ਾਰੇ ਨੇ ਹੱਥ ਜੋੜ ਕੇ ਦੱਸਿਆ ਕਿ ਮ੍ਰਿਤਕ ਦੇ ਭੋਜ ਲਈ ਖਾਣਾ ਬਣਿਆ ਸੀ ਅਤੇ ਖੰਡ ਤੇ ਘਿਉ ਵਾਲੀ ਖੀਰ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਅੱਗੇ ਲਿਆਂਦੀ ਸੀ।",
+      "35": "ਸੁਆਦ ਤੋਂ ਪ੍ਰਸੰਨ ਹੋ ਕੇ ਭਾਈ ਜੀ ਨੇ ਆਖਿਆ ਕਿ ਪਿੰਡ ਵਿੱਚ ਇਹੋ ਜਿਹੇ ਭੋਜ ਨਿੱਤ ਹੋਣ ਅਤੇ ਲੋਕ ਪਿਆਰ ਨਾਲ ਉਨ੍ਹਾਂ ਲਈ ਚੰਗਾ ਭੋਜਨ ਲਿਆਉਣ।",
+      "39": "ਇਹ ਬਚਨ ਉਨ੍ਹਾਂ ਦੀ ਇਕਸਾਰ ਬਿਰਤੀ ਵਿੱਚੋਂ ਸਹਿਜੇ ਹੀ ਨਿਕਲੇ। ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਉਦੋਂ ਤੋਂ ਪਿੰਡ ਵਿੱਚ ਮੌਤਾਂ ਹੋਣ ਲੱਗੀਆਂ ਅਤੇ ਬਹੁਤੇ ਮਨੁੱਖ ਜਮਪੁਰੀ ਚਲੇ ਗਏ।"
+    }
+  },
+  "14": {
+    "en": {
+      "3": "The village was in an uproar. People gathered and asked what wrong the village could have committed to bring such sorrow.",
+      "7": "The farmer told them what he suspected. On the day of the death feast he had made sweet rice pudding.",
+      "11": "He had filled a fine large platter and fed Bhai Ram Kuir Ji, who spontaneously wished that such funeral feasts would take place daily in the village.",
+      "15": "The farmer suggested that those words explained the deaths and that they should go back for another blessing. On hearing him, the people prepared a good meal.",
+      "19": "They lovingly carried the food to where Bhai Ji was sitting and, with a humble request, offered him the meal rich in different flavours.",
+      "23": "They stood by with folded hands. After eating, Bhai Ji asked what occasion prompted them to serve such a delicious meal.",
+      "27": "The farmer replied that there had been a wedding in the village and that they hoped to receive happiness through Bhai Ji.",
+      "31": "Bhai Ji smiled and blessed them. The food had been delicious, so may the village celebrate weddings every day and continue to thrive.",
+      "35": "Everyone bowed. To their grieving hearts those words were nectar. The fear of death passed and they began celebrating weddings with joy.",
+      "39": "The poet says that his words came true as soon as he spoke them. Rama Das stayed close and attended on him every day."
+    },
+    "pa": {
+      "3": "ਪਿੰਡ ਵਿੱਚ ਰੌਲਾ ਪੈ ਗਿਆ। ਲੋਕ ਇਕੱਠੇ ਹੋ ਕੇ ਪੁੱਛਣ ਲੱਗੇ ਕਿ ਪਿੰਡ ਤੋਂ ਕਿਹੜਾ ਦੋਸ਼ ਹੋਇਆ ਜਿਸ ਕਰਕੇ ਇਹ ਦੁੱਖ ਆ ਪਿਆ।",
+      "7": "ਮੁਜ਼ਾਰੇ ਨੇ ਸਾਰਿਆਂ ਅੱਗੇ ਆਪਣਾ ਅੰਦਾਜ਼ਾ ਦੱਸਿਆ। ਜਿਸ ਦਿਨ ਮ੍ਰਿਤਕ ਦਾ ਭੋਜ ਸੀ, ਉਸ ਦਿਨ ਉਸ ਨੇ ਮਿੱਠੀ ਖੀਰ ਬਣਾਈ ਸੀ।",
+      "11": "ਉਸ ਨੇ ਸੋਹਣਾ ਵੱਡਾ ਥਾਲ ਭਰ ਕੇ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੂੰ ਖੁਆਇਆ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਮੂੰਹੋਂ ਸਹਿਜੇ ਨਿਕਲਿਆ ਕਿ ਪਿੰਡ ਵਿੱਚ ਨਿੱਤ ਇਹੋ ਜਿਹੇ ਮ੍ਰਿਤਕ-ਭੋਜ ਹੋਣ।",
+      "15": "ਮੁਜ਼ਾਰੇ ਨੇ ਆਖਿਆ ਕਿ ਇਹ ਬਚਨ ਮੌਤਾਂ ਦਾ ਕਾਰਨ ਜਾਪਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਤੋਂ ਮੁੜ ਵਰ ਲੈਣਾ ਚਾਹੀਦਾ ਹੈ। ਸੁਣ ਕੇ ਲੋਕਾਂ ਨੇ ਚੰਗਾ ਭੋਜਨ ਤਿਆਰ ਕੀਤਾ।",
+      "19": "ਉਹ ਬੜੇ ਪਿਆਰ ਨਾਲ ਉੱਥੇ ਗਏ ਜਿੱਥੇ ਭਾਈ ਜੀ ਬੈਠੇ ਸਨ ਅਤੇ ਬੇਨਤੀ ਕਰ ਕੇ ਕਈ ਸੁਆਦਾਂ ਵਾਲਾ ਭੋਜਨ ਛਕਾਇਆ।",
+      "23": "ਉਹ ਹੱਥ ਜੋੜ ਕੇ ਕੋਲ ਖੜ੍ਹੇ ਰਹੇ। ਭੋਜਨ ਛਕ ਕੇ ਭਾਈ ਜੀ ਨੇ ਪੁੱਛਿਆ ਕਿ ਕਿਸ ਮੌਕੇ ਇੰਨਾ ਸੁਆਦਲਾ ਖਾਣਾ ਛਕਾਇਆ ਹੈ।",
+      "27": "ਮੁਜ਼ਾਰੇ ਨੇ ਕਿਹਾ ਕਿ ਪਿੰਡ ਵਿੱਚ ਵਿਆਹ ਸੀ, ਇਸ ਲਈ ਚੰਗਾ ਭੋਜਨ ਛਕਾਇਆ ਅਤੇ ਉਹ ਭਾਈ ਜੀ ਤੋਂ ਸੁਖ ਦੀ ਬਖ਼ਸ਼ਿਸ਼ ਚਾਹੁੰਦੇ ਹਨ।",
+      "31": "ਭਾਈ ਜੀ ਨੇ ਮੁਸਕਰਾ ਕੇ ਵਰ ਦਿੱਤਾ ਕਿ ਭੋਜਨ ਬਹੁਤ ਸੁਆਦਲਾ ਸੀ, ਇਸ ਲਈ ਪਿੰਡ ਵਿੱਚ ਨਿੱਤ ਵਿਆਹ ਹੋਣ ਅਤੇ ਪਿੰਡ ਵਧਦਾ-ਵੱਸਦਾ ਰਹੇ।",
+      "35": "ਸਭ ਨੇ ਨਮਸਕਾਰ ਕੀਤੀ। ਦੁੱਖੀ ਮਨਾਂ ਲਈ ਉਹ ਬਚਨ ਕੰਨਾਂ ਰਾਹੀਂ ਅੰਮ੍ਰਿਤ ਪੀਣ ਵਰਗੇ ਸਨ। ਮੌਤ ਦਾ ਡਰ ਲੰਘ ਗਿਆ ਅਤੇ ਖ਼ੁਸ਼ੀ ਨਾਲ ਵਿਆਹ ਹੋਣ ਲੱਗੇ।",
+      "39": "ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਭਾਈ ਜੀ ਦੇ ਮੁਖੋਂ ਜਿਵੇਂ ਬਚਨ ਨਿਕਲਦੇ, ਤਿਵੇਂ ਝੱਟ ਫਲ ਜਾਂਦੇ। ਰਾਮਾ ਦਾਸ ਨਿੱਤ ਉਨ੍ਹਾਂ ਦੇ ਕੋਲ ਰਹਿ ਕੇ ਸੇਵਾ ਕਰਦਾ ਸੀ।"
+    }
+  },
+  "15": {
+    "en": {
+      "3": "Large congregations came with offerings, sought his presence and bowed at his feet. They made prayers, found what they sought and gathered around him at special festivals.",
+      "7": "Ramdas, Baba Buddha Ji’s village, was widely known. The members of his line made their home there.",
+      "11": "The gatherings remembered the Guru’s Naam and worshipped with devotion. They gave thousands in offerings, and the attendants used them to carry on all the work.",
+      "15": "If someone asked about an affair, Bhai Ji answered naturally from a pure heart. His attention seldom turned to worldly matters and stayed absorbed in the One.",
+      "19": "His awareness was one and unbroken day and night, settled in steadfast wisdom. When he began eating, the platter would remain before him.",
+      "23": "He would keep eating, then call to Rama to come near and check how much he had eaten, as the attendant did each day.",
+      "27": "‘See whether Ramdas has had enough,’ he would say. Hearing this, his servant Rama would come closer and look.",
+      "31": "Rama ran a hand across his belly and saw it was full as usual. Bowing, he said that Bhai Ji was satisfied and had eaten the usual amount.",
+      "35": "Bhai Ji would then drink water and wash his hands. Thus lived the detached saint, at times aware of his body and at times unaware, sometimes speaking when addressed.",
+      "39": "At times the attendant arranged and put on his outer clothes for him. His awareness stayed turned inward and he would speak when earnestly entreated."
+    },
+    "pa": {
+      "3": "ਵੱਡੀ ਸੰਗਤ ਭੇਟਾਂ ਲਿਆਉਂਦੀ, ਦਰਸ਼ਨ ਕਰਦੀ ਤੇ ਚਰਨਾਂ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦੀ। ਲੋਕ ਅਰਦਾਸ ਕਰ ਕੇ ਮਨਚਾਹਿਆ ਪਾਉਂਦੇ ਅਤੇ ਪਰਬਾਂ ਵੇਲੇ ਕੋਲ ਪਹੁੰਚਦੇ ਸਨ।",
+      "7": "ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਦਾ ਪਿੰਡ ਰਾਮਦਾਸ ਦੂਰ-ਦੂਰ ਤੱਕ ਮਸ਼ਹੂਰ ਸੀ। ਉਨ੍ਹਾਂ ਦੇ ਵੰਸ਼ ਦੇ ਲੋਕ ਉੱਥੇ ਟਿਕੇ ਰਹਿੰਦੇ ਸਨ।",
+      "11": "ਸੰਗਤਾਂ ਗੁਰੂ ਦਾ ਨਾਮ ਜਪਦੀਆਂ ਅਤੇ ਸ਼ਰਧਾ ਨਾਲ ਪੂਜਾ ਕਰਦੀਆਂ। ਹਜ਼ਾਰਾਂ ਦੀ ਭੇਟ ਆਉਂਦੀ ਅਤੇ ਸੇਵਕ ਉਸ ਨਾਲ ਸਾਰੇ ਕੰਮ ਚਲਾਉਂਦੇ ਸਨ।",
+      "15": "ਕੋਈ ਕਦੇ ਕਿਸੇ ਕੰਮ ਬਾਰੇ ਪੁੱਛਦਾ ਤਾਂ ਭਾਈ ਜੀ ਨਿਰਮਲ ਹਿਰਦੇ ਤੋਂ ਸਹਿਜ ਨਾਲ ਦੱਸਦੇ। ਉਨ੍ਹਾਂ ਦੀ ਬਿਰਤੀ ਸੰਸਾਰੀ ਗੱਲਾਂ ਵੱਲ ਘੱਟ ਹੀ ਆਉਂਦੀ ਅਤੇ ਅਦਵੈਤ ਵਿੱਚ ਲੀਨ ਰਹਿੰਦੀ।",
+      "19": "ਦਿਨ ਰਾਤ ਉਨ੍ਹਾਂ ਦੀ ਬਿਰਤੀ ਇਕਸਾਰ ਤੇ ਅਖੰਡ ਸੀ ਅਤੇ ਬਿਬੇਕ ਦੇ ਡੂੰਘੇ ਗਿਆਨ ਵਿੱਚ ਅਡੋਲ ਰਹਿੰਦੀ ਸੀ। ਖਾਣ ਲੱਗਦੇ ਤਾਂ ਥਾਲ ਉਨ੍ਹਾਂ ਸਾਹਮਣੇ ਰੱਖਿਆ ਰਹਿੰਦਾ।",
+      "23": "ਉਹ ਖਾਂਦੇ ਰਹਿੰਦੇ, ਫਿਰ ਰਾਮਾ ਨੂੰ ਕੋਲ ਸੱਦ ਕੇ ਆਖਦੇ ਕਿ ਨਿੱਤ ਵਾਂਗ ਵੇਖ ਕੇ ਦੱਸ, ਮੈਂ ਕਿੰਨਾ ਖਾ ਲਿਆ ਹੈ।",
+      "27": "ਉਹ ਪੁੱਛਦੇ, ‘ਵੇਖ, ਰਾਮਦਾਸ ਰੱਜਿਆ ਹੈ ਜਾਂ ਨਹੀਂ?’ ਸੁਣ ਕੇ ਸੇਵਕ ਰਾਮਾ ਕੋਲ ਆ ਕੇ ਵੇਖਦਾ।",
+      "31": "ਰਾਮਾ ਢਿੱਡ ਉੱਤੇ ਹੱਥ ਫੇਰ ਕੇ ਵੇਖਦਾ ਕਿ ਨਿੱਤ ਵਾਂਗ ਭਰਿਆ ਹੋਇਆ ਹੈ। ਨਮਸਕਾਰ ਕਰ ਕੇ ਆਖਦਾ ਕਿ ਭਾਈ ਜੀ, ਹੁਣ ਤੁਸੀਂ ਰੱਜ ਗਏ ਹੋ ਤੇ ਆਮ ਜਿੰਨਾ ਭੋਜਨ ਛਕ ਲਿਆ ਹੈ।",
+      "35": "ਫਿਰ ਭਾਈ ਜੀ ਪਾਣੀ ਪੀਂਦੇ ਤੇ ਹੱਥ ਧੋਂਦੇ। ਉਹ ਪਰਮਹੰਸ ਇਸ ਤਰ੍ਹਾਂ ਰਹਿੰਦੇ ਕਿ ਕਦੇ ਦੇਹ ਦੀ ਸੁਰਤ ਹੁੰਦੀ ਤੇ ਕਦੇ ਨਾ ਹੁੰਦੀ, ਅਤੇ ਕਿਸੇ ਦੇ ਬੁਲਾਉਣ ਤੇ ਕਦੇ ਬੋਲਦੇ।",
+      "39": "ਕਦੇ ਸੇਵਕ ਉਨ੍ਹਾਂ ਦੇ ਬਸਤਰ ਸੰਭਾਲ ਕੇ ਉੱਤੋਂ ਪਹਿਨਾਉਂਦਾ। ਉਨ੍ਹਾਂ ਦੀ ਬਿਰਤੀ ਸਦਾ ਅੰਦਰ ਵੱਲ ਰਹਿੰਦੀ ਅਤੇ ਉਹ ਬਹੁਤ ਬੇਨਤੀ ਕਰਨ ਤੇ ਬੋਲਦੇ ਸਨ।"
+    }
+  },
+  "16": {
+    "en": {
+      "3": "The hair of both eyebrows and the lashes were long. He opened his eyes only occasionally and removed the worries of his servants.",
+      "7": "The servants knew his daily routine and kept it going, taking charge of income, expenses and everyday transactions.",
+      "9": "Here ends Ansu 3 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of Bhai Ram Kuir Ji."
+    },
+    "pa": {
+      "3": "ਦੋਹਾਂ ਭਰਵੱਟਿਆਂ ਦੇ ਵਾਲ ਤੇ ਪਲਕਾਂ ਲੰਮੀਆਂ ਸਨ। ਉਹ ਕਦੇ ਹੀ ਅੱਖਾਂ ਖੋਲ੍ਹਦੇ, ਬਾਕੀ ਵੇਲੇ ਬੰਦ ਰਹਿੰਦੀਆਂ ਅਤੇ ਉਹ ਸੇਵਕਾਂ ਦੀ ਚਿੰਤਾ ਦੂਰ ਕਰਦੇ।",
+      "7": "ਸੇਵਕ ਨਿੱਤ ਦੀ ਰਹੁ-ਰੀਤ ਜਾਣਦੇ ਤੇ ਉਸੇ ਤਰ੍ਹਾਂ ਚਲਾਉਂਦੇ ਸਨ। ਆਮਦਨ, ਖ਼ਰਚ ਅਤੇ ਲੈਣ-ਦੇਣ ਉਨ੍ਹਾਂ ਦੇ ਹੱਥ ਵਿੱਚ ਸੀ।",
+      "9": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਤੀਜਾ ਅੰਸੂ, ‘ਭਾਈ ਰਾਮ ਕੁਇਰ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "17": {
+    "en": {
+      "1": "His attention remained unbroken in knowledge of the Divine, turning to worldly affairs only occasionally, with many attendants nearby.",
+      "5": "One day a force of Turk soldiers raided the place for clothes, ornaments, large vessels, horses, cows and buffaloes.",
+      "9": "They seized cooking pots, cauldrons and stores of grain. The servants tried to stop them and asked why they were using force.",
+      "13": "The raiders ignored every plea and stripped the house of its goods. The servants went to tell Bhai Ram Kuir Ji where he was sitting.",
+      "17": "He heard them without taking it to heart or saying a word. Property worth thousands had gone, leaving the house empty.",
+      "21": "The troops went back to their base with what they had taken. A governor of Lahore knew Bhai Ji’s disposition well.",
+      "25": "He knew Bhai Ji stayed even in pleasure and pain, untouched by elation or grief, and revered him as a great dervish.",
+      "29": "Hearing that the residence at Ramdas had been looted, the governor mounted at once and hurried from Lahore.",
+      "33": "He brought some soldiers and deeply regretted what he had heard. On reaching Ramdas he entered the house barefoot.",
+      "37": "With great humility he approached Bhai Ji, folded his hands, touched his feet and bowed, his mind shaken with fear.",
+      "39": "He stood there in fear, hoping that Bhai Ji would utter no curse."
+    },
+    "pa": {
+      "1": "ਉਨ੍ਹਾਂ ਦੀ ਬਿਰਤੀ ਬ੍ਰਹਮ-ਗਿਆਨ ਵਿੱਚ ਅਖੰਡ ਰਹਿੰਦੀ। ਕੋਲ ਬਹੁਤ ਸੇਵਕ ਰਹਿੰਦੇ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਧਿਆਨ ਕਦੇ ਹੀ ਸੰਸਾਰ ਵੱਲ ਆਉਂਦਾ।",
+      "5": "ਇੱਕ ਵਾਰੀ ਤੁਰਕ ਸਿਪਾਹੀਆਂ ਦਾ ਦਲ ਲੁੱਟਣ ਆ ਪਿਆ। ਉਨ੍ਹਾਂ ਨੇ ਕੱਪੜੇ, ਗਹਿਣੇ, ਵੱਡੇ ਭਾਂਡੇ, ਘੋੜੇ, ਗਾਈਆਂ ਅਤੇ ਮੱਝਾਂ ਖੋਹ ਲਈਆਂ।",
+      "9": "ਉਨ੍ਹਾਂ ਨੇ ਦੇਗਾਂ, ਕੜਾਹੇ, ਵੱਡੇ ਬਰਤੋਹੇ ਤੇ ਅੰਨ ਦੇ ਭੰਡਾਰ ਖੋਹੇ। ਸੇਵਕਾਂ ਨੇ ਰੋਕਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਤੇ ਪੁੱਛਿਆ ਕਿ ਜ਼ਬਰ ਕਿਉਂ ਕਰਦੇ ਹੋ।",
+      "13": "ਲੁਟੇਰਿਆਂ ਨੇ ਕਿਸੇ ਦੀ ਗੱਲ ਨਾ ਮੰਨੀ ਅਤੇ ਘਰ ਦੀਆਂ ਵਸਤਾਂ ਖੋਹ ਲਈਆਂ। ਸੇਵਕ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਕੋਲ ਜਾ ਕੇ ਖ਼ਬਰ ਦੇਣ ਲੱਗੇ।",
+      "17": "ਉਨ੍ਹਾਂ ਸੁਣ ਕੇ ਮਨ ਵਿੱਚ ਕੁਝ ਨਾ ਲਿਆਂਦਾ ਤੇ ਸੇਵਕਾਂ ਨੂੰ ਕੁਝ ਨਾ ਕਿਹਾ। ਹਜ਼ਾਰਾਂ ਦਾ ਧਨ ਗਿਆ ਅਤੇ ਘਰ ਵਿੱਚ ਕੋਈ ਪਦਾਰਥ ਨਾ ਰਿਹਾ।",
+      "21": "ਤੁਰਕ ਸੈਨਾ ਸਭ ਕੁਝ ਲੈ ਕੇ ਆਪਣੇ ਟਿਕਾਣੇ ਮੁੜ ਗਈ। ਲਾਹੌਰ ਦਾ ਇੱਕ ਸੂਬੇਦਾਰ ਭਾਈ ਜੀ ਦੇ ਸੁਭਾਅ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜਾਣਦਾ ਸੀ।",
+      "25": "ਉਹ ਜਾਣਦਾ ਸੀ ਕਿ ਭਾਈ ਜੀ ਸੁਖ ਦੁੱਖ ਵਿੱਚ ਇੱਕੋ ਜਿਹੇ, ਹਰਖ ਸੋਗ ਤੋਂ ਨਿਰਲੇਪ ਹਨ। ਉਹ ਉਨ੍ਹਾਂ ਨੂੰ ਵੱਡਾ ਦਰਵੇਸ਼ ਮੰਨਦਾ ਸੀ।",
+      "29": "ਰਾਮਦਾਸ ਦਾ ਘਰ ਲੁੱਟੇ ਜਾਣ ਦੀ ਖ਼ਬਰ ਮਿਲਦਿਆਂ ਹੀ ਸੂਬੇਦਾਰ ਘੋੜੇ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਲਾਹੌਰ ਤੋਂ ਛੇਤੀ ਤੁਰ ਪਿਆ।",
+      "33": "ਕੁਝ ਸਿਪਾਹੀ ਉਸ ਨਾਲ ਸਨ। ਉਹ ਖ਼ਬਰ ਸੁਣ ਕੇ ਬਹੁਤ ਦੁਖੀ ਸੀ। ਰਾਮਦਾਸ ਪਹੁੰਚ ਕੇ ਨੰਗੇ ਪੈਰੀਂ ਘਰ ਅੰਦਰ ਗਿਆ।",
+      "37": "ਉਹ ਨਿਮਰ ਹੋ ਕੇ ਭਾਈ ਜੀ ਕੋਲ ਗਿਆ, ਹੱਥ ਜੋੜੇ, ਚਰਨ ਛੋਹੇ ਅਤੇ ਡਰੇ ਮਨ ਨਾਲ ਨਮਸਕਾਰ ਕੀਤੀ।",
+      "39": "ਉਹ ਮਨ ਵਿੱਚ ਡਰ ਲੈ ਕੇ ਖੜ੍ਹਾ ਰਿਹਾ ਕਿ ਕਿਤੇ ਭਾਈ ਜੀ ਦੇ ਮੂੰਹੋਂ ਕੋਈ ਸਰਾਪ ਨਾ ਨਿਕਲੇ।"
+    }
+  },
+  "18": {
+    "en": {
+      "1": "Bhai Ji sat at ease in his natural composure and said nothing to the Khan.",
+      "5": "Realising he would only speak if addressed, the Khan humbly said that he had acted in ignorance.",
+      "9": "‘You have been gravely wronged. Those foolish troops did not recognise you and went after what they had no right to take.’",
+      "13": "‘They looted your village and home and deserve punishment. Please tell me everything that was taken.’",
+      "17": "‘I will imprison them and restore whatever was lost. I seek your refuge and ask pardon for this great offence.’",
+      "21": "Hearing the Khan speak so humbly, Bhai Ji raised his face, opened his eyes and saw the soldiers standing in front.",
+      "25": "Outside he heard the noise of many horses and elephants. Bhai Ram Kuir Ji looked toward the Khan and spoke.",
+      "29": "‘Nothing of mine has gone anywhere. What do you think has happened?’ Seeing his mind absorbed in wisdom, the governor of Lahore spoke again.",
+      "33": "‘When the soldiers raided, they took all your goods. Tell me what they took, and I will recover it for you.’",
+      "37": "‘Those fools wronged you, ignorant of your greatness.’ As the Khan spoke, Bhai Ji’s gaze fell toward the hawks.",
+      "39": "Looking that way he began to say, ‘My hawks used to be here.’"
+    },
+    "pa": {
+      "1": "ਭਾਈ ਜੀ ਆਪਣੇ ਸਹਿਜ ਸੁਭਾਅ ਵਿੱਚ ਬੈਠੇ ਰਹੇ ਅਤੇ ਖ਼ਾਨ ਨੂੰ ਕੁਝ ਨਾ ਆਖਿਆ।",
+      "5": "ਖ਼ਾਨ ਸਮਝ ਗਿਆ ਕਿ ਭਾਈ ਜੀ ਬੁਲਾਏ ਬਿਨਾਂ ਨਹੀਂ ਬੋਲਣਗੇ। ਉਸ ਨੇ ਨਿਮਰਤਾ ਨਾਲ ਕਿਹਾ ਕਿ ਉਸ ਤੋਂ ਬੇਖ਼ਬਰੀ ਵਿੱਚ ਇਹ ਕੰਮ ਹੋਇਆ।",
+      "9": "‘ਤੁਹਾਡੀ ਵੱਡੀ ਅਵੱਗਿਆ ਹੋਈ ਹੈ। ਮੂਰਖ ਸਿਪਾਹੀਆਂ ਨੇ ਤੁਹਾਨੂੰ ਪਛਾਣਿਆ ਨਹੀਂ ਅਤੇ ਜਿਹੜੀ ਚੀਜ਼ ਲੈਣੀ ਨਹੀਂ ਸੀ, ਉਸੇ ਉੱਤੇ ਟੁੱਟ ਪਏ।’",
+      "13": "‘ਉਨ੍ਹਾਂ ਨੇ ਤੁਹਾਡਾ ਪਿੰਡ ਤੇ ਘਰ ਲੁੱਟਿਆ ਅਤੇ ਉਹ ਸਜ਼ਾ ਦੇ ਹੱਕਦਾਰ ਹਨ। ਕਿਰਪਾ ਕਰ ਕੇ ਦੱਸੋ ਕੀ ਕੁਝ ਗਿਆ ਹੈ।’",
+      "17": "‘ਮੈਂ ਉਨ੍ਹਾਂ ਨੂੰ ਕੈਦ ਕਰਾਂਗਾ ਅਤੇ ਜੋ ਕੁਝ ਗਿਆ ਹੈ ਵਾਪਸ ਦਿਆਂਗਾ। ਮੈਨੂੰ ਆਪਣੀ ਸ਼ਰਨ ਆਇਆ ਜਾਣ ਕੇ ਇਹ ਵੱਡਾ ਅਪਰਾਧ ਖਿਮਾ ਕਰੋ।’",
+      "21": "ਖ਼ਾਨ ਦੇ ਨਿਮਰ ਬਚਨ ਸੁਣ ਕੇ ਭਾਈ ਜੀ ਨੇ ਮੁਖ ਉੱਚਾ ਕੀਤਾ, ਅੱਖਾਂ ਖੋਲ੍ਹੀਆਂ ਤੇ ਅੱਗੇ ਸਿਪਾਹੀ ਖੜ੍ਹੇ ਵੇਖੇ।",
+      "25": "ਬਾਹਰ ਘੋੜਿਆਂ ਤੇ ਹਾਥੀਆਂ ਦਾ ਰੌਲਾ ਸੁਣਿਆ। ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੇ ਖ਼ਾਨ ਵੱਲ ਵੇਖ ਕੇ ਬਚਨ ਕੀਤੇ।",
+      "29": "‘ਮੇਰਾ ਕੁਝ ਕਿਤੇ ਨਹੀਂ ਗਿਆ। ਤੁਸੀਂ ਕੀ ਸਮਝਦੇ ਹੋ ਕਿ ਕੀ ਹੋਇਆ?’ ਭਾਈ ਜੀ ਦੀ ਬਿਰਤੀ ਗਿਆਨ ਵਿੱਚ ਟਿਕੀ ਜਾਣ ਕੇ ਲਾਹੌਰ ਦਾ ਹਾਕਮ ਫਿਰ ਬੋਲਿਆ।",
+      "33": "‘ਸਿਪਾਹੀ ਚੜ੍ਹ ਆਏ ਅਤੇ ਤੁਹਾਡੀਆਂ ਸਾਰੀਆਂ ਵਸਤਾਂ ਲੁੱਟ ਗਏ। ਉਹ ਦੱਸੋ, ਮੈਂ ਉਨ੍ਹਾਂ ਤੋਂ ਲੈ ਕੇ ਤੁਹਾਨੂੰ ਪੁਚਾਵਾਂਗਾ।’",
+      "37": "‘ਤੁਹਾਡੀ ਮਹਿਮਾ ਤੋਂ ਅਣਜਾਣ ਉਨ੍ਹਾਂ ਮੂਰਖਾਂ ਨੇ ਅਵੱਗਿਆ ਕੀਤੀ।’ ਖ਼ਾਨ ਇਹ ਕਹਿ ਰਿਹਾ ਸੀ ਕਿ ਭਾਈ ਜੀ ਦੀ ਨਜ਼ਰ ਬਾਜ਼ਾਂ ਵੱਲ ਗਈ।",
+      "39": "ਉਸ ਪਾਸੇ ਵੇਖ ਕੇ ਉਨ੍ਹਾਂ ਕਿਹਾ, ‘ਇਸ ਥਾਂ ਮੇਰੇ ਬਾਜ਼ ਹੁੰਦੇ ਸਨ।’"
+    }
+  },
+  "19": {
+    "en": {
+      "1": "‘I took them out hunting every day. They had long silken cords.’",
+      "5": "‘Their perches and cords have been taken and are nowhere in sight. If they are within your command, have them fetched.’",
+      "9": "The Khan felt glad and amazed that property worth lakhs could be lost without stirring any distress in Bhai Ji’s heart.",
+      "13": "The missing gear had come to mind because he looked for it. He remained unaware of the other goods, his mind even in spiritual wisdom.",
+      "17": "Knowing his greatness, the Khan folded both hands and begged Bhai Ji to come with him and spend a few days in Lahore.",
+      "21": "‘Come set foot in my home and return whenever you wish.’ After many such entreaties, the Khan took him along on horseback.",
+      "25": "Bhai Ram Kuir Ji mounted a strong horse without a bridle and sat with both feet to one side, his mind absorbed.",
+      "29": "The troops marvelled at the sure way he sat with both feet on one side. The astonished Khan asked Rama Das about it.",
+      "33": "‘How can he mount that way without falling and hurting himself? There is no bridle in the mouth of that powerful horse.’",
+      "37": "Rama answered that Bhai Ji mounted that way daily, riding without a bridle and hunting in all directions.",
+      "39": "‘Sometimes he rides astride, and at other times he keeps both feet to one side.’"
+    },
+    "pa": {
+      "1": "‘ਮੈਂ ਉਨ੍ਹਾਂ ਨੂੰ ਨਿੱਤ ਸ਼ਿਕਾਰ ਲਈ ਲੈ ਜਾਂਦਾ ਸੀ। ਉਨ੍ਹਾਂ ਦੀਆਂ ਰੇਸ਼ਮੀ ਡੋਰਾਂ ਲੰਮੀਆਂ ਸਨ।’",
+      "5": "‘ਉਨ੍ਹਾਂ ਦੇ ਬੈਠਣ ਵਾਲੇ ਅੱਡੇ ਤੇ ਡੋਰਾਂ ਲੁੱਟੇ ਗਏ ਹਨ ਤੇ ਕੋਈ ਦਿਸਦਾ ਨਹੀਂ। ਜੇ ਤੁਹਾਡੇ ਵੱਸ ਵਿੱਚ ਹੋਣ ਤਾਂ ਮੰਗਵਾ ਦਿਓ।’",
+      "9": "ਖ਼ਾਨ ਖ਼ੁਸ਼ ਤੇ ਹੈਰਾਨ ਹੋਇਆ ਕਿ ਘਰੋਂ ਲੱਖਾਂ ਦਾ ਧਨ ਚਲਾ ਗਿਆ ਪਰ ਭਾਈ ਜੀ ਦੇ ਹਿਰਦੇ ਵਿੱਚ ਕੋਈ ਵਿਕਾਰ ਨਾ ਉੱਠਿਆ।",
+      "13": "ਜੋ ਸਾਮਾਨ ਨਜ਼ਰ ਅੱਗੇ ਨਾ ਮਿਲਿਆ, ਉਹੀ ਗੱਲ ਮਨ ਵਿੱਚ ਆਈ। ਹੋਰ ਵਸਤਾਂ ਦੀ ਉਨ੍ਹਾਂ ਨੂੰ ਸੁਰਤ ਨਾ ਸੀ ਅਤੇ ਬ੍ਰਹਮ-ਗਿਆਨੀ ਦੀ ਬਿਰਤੀ ਇਕਸਾਰ ਰਹੀ।",
+      "17": "ਉਨ੍ਹਾਂ ਦੀ ਮਹਿਮਾ ਸਮਝ ਕੇ ਖ਼ਾਨ ਨੇ ਹੱਥ ਜੋੜ ਬੇਨਤੀ ਕੀਤੀ ਕਿ ਕਿਰਪਾ ਕਰ ਕੇ ਮੇਰੇ ਨਾਲ ਚੱਲੋ ਤੇ ਕੁਝ ਦਿਨ ਲਾਹੌਰ ਰਹੋ।",
+      "21": "‘ਮੇਰੇ ਘਰ ਚਰਨ ਪਾਓ ਅਤੇ ਜਦੋਂ ਜੀ ਚਾਹੇ ਮੁੜ ਆਓ।’ ਬਹੁਤ ਬੇਨਤੀਆਂ ਕਰ ਕੇ ਖ਼ਾਨ ਉਨ੍ਹਾਂ ਨੂੰ ਘੋੜੇ ਉੱਤੇ ਆਪਣੇ ਨਾਲ ਲੈ ਗਿਆ।",
+      "25": "ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਬਿਨਾਂ ਲਗਾਮ ਦੇ ਬਲਵਾਨ ਘੋੜੇ ਉੱਤੇ ਦੋਵੇਂ ਪੈਰ ਇੱਕ ਪਾਸੇ ਕਰ ਕੇ ਬੈਠੇ ਅਤੇ ਬਿਰਤੀ ਅੰਦਰ ਟਿਕੀ ਰਹੀ।",
+      "29": "ਸਿਪਾਹੀ ਉਨ੍ਹਾਂ ਨੂੰ ਦੋਵੇਂ ਪੈਰ ਇੱਕ ਪਾਸੇ ਕਰ ਕੇ ਅਡੋਲ ਬੈਠਿਆਂ ਵੇਖ ਹੈਰਾਨ ਹੋਏ। ਖ਼ਾਨ ਨੇ ਅਚੰਭੇ ਨਾਲ ਰਾਮਾ ਦਾਸ ਨੂੰ ਪੁੱਛਿਆ।",
+      "33": "‘ਇਸ ਤਰ੍ਹਾਂ ਕਿਵੇਂ ਸਵਾਰ ਹੋਏ ਹਨ? ਕਿਤੇ ਡਿੱਗ ਕੇ ਸੱਟ ਨਾ ਲੱਗੇ। ਘੋੜਾ ਇੰਨਾ ਬਲਵਾਨ ਹੈ ਤੇ ਉਸ ਦੇ ਮੂੰਹ ਵਿੱਚ ਲਗਾਮ ਵੀ ਨਹੀਂ।’",
+      "37": "ਰਾਮਾ ਨੇ ਦੱਸਿਆ ਕਿ ਭਾਈ ਜੀ ਨਿੱਤ ਇਸੇ ਤਰ੍ਹਾਂ ਚੜ੍ਹਦੇ ਹਨ, ਬਿਨਾਂ ਲਗਾਮ ਘੋੜਾ ਦੌੜਾਉਂਦੇ ਤੇ ਚਾਰੇ ਪਾਸੇ ਸ਼ਿਕਾਰ ਕਰਦੇ ਹਨ।",
+      "39": "‘ਕਦੇ ਦੋਵੇਂ ਪਾਸੇ ਲੱਤਾਂ ਲਮਕਾਉਂਦੇ ਹਨ ਤੇ ਕਦੇ ਦੋਵੇਂ ਪੈਰ ਇੱਕੋ ਪਾਸੇ ਰੱਖਦੇ ਹਨ।’"
+    }
+  },
+  "20": {
+    "en": {
+      "1": "The Khan was amazed by the answer and kept turning the matter over in his mind.",
+      "5": "They rode to Lahore, where the Khan housed Bhai Ji comfortably, attended to his needs and had the stolen goods restored.",
+      "9": "The Khan traced and retrieved the goods wherever they had gone, sent them back to the village and punished the offenders.",
+      "13": "The Khan then decided to test him. In his stable stood a mare that was very difficult to ride.",
+      "17": "Stubborn even under the whip, she would kick, spin around and throw her rider with sudden sideways leaps.",
+      "21": "Once she bolted, she would not stop. The Khan had this horse of many faults brought out and presented it to Bhai Ram Kuir Ji.",
+      "25": "Hands joined, he begged Bhai Ji to accept the mare as a gift, mount her and take her out riding and hunting.",
+      "29": "‘My wish is that you ride her through Lahore first, then take the road to your own village.’",
+      "33": "‘Ride all day and dismount at home by evening.’ With those words he also offered money and new clothes.",
+      "37": "He bid Bhai Ji farewell with affection and watched in wonder as Bhai Ji took the mare, which had a fine saddle.",
+      "39": "Bhai Ram Kuir Ji quickly took off the bridle and mounted the mare."
+    },
+    "pa": {
+      "1": "ਖ਼ਾਨ ਗੱਲ ਸੁਣ ਕੇ ਅਚੰਭੇ ਵਿੱਚ ਪਿਆ ਅਤੇ ਮਨ ਵਿੱਚ ਉਸ ਬਾਰੇ ਸੋਚਦਾ ਰਿਹਾ।",
+      "5": "ਸਵਾਰ ਹੋ ਕੇ ਉਹ ਲਾਹੌਰ ਪਹੁੰਚੇ। ਖ਼ਾਨ ਨੇ ਭਾਈ ਜੀ ਨੂੰ ਸੋਹਣੇ ਘਰ ਠਹਿਰਾਇਆ, ਹਰ ਤਰ੍ਹਾਂ ਸੇਵਾ ਕੀਤੀ ਤੇ ਲੁੱਟੀਆਂ ਵਸਤਾਂ ਮੁੜਵਾਈਆਂ।",
+      "9": "ਖ਼ਾਨ ਨੇ ਜਿੱਥੇ ਜਿੱਥੇ ਵਸਤਾਂ ਗਈਆਂ ਸਨ ਉੱਥੋਂ ਲੱਭ ਕੇ ਮੰਗਵਾਈਆਂ, ਪਿੰਡ ਪੁਚਾਈਆਂ ਅਤੇ ਦੋਸ਼ੀਆਂ ਨੂੰ ਸਜ਼ਾ ਦਿੱਤੀ।",
+      "13": "ਫਿਰ ਖ਼ਾਨ ਨੇ ਭਾਈ ਜੀ ਨੂੰ ਪਰਖਣ ਦੀ ਜੁਗਤ ਸੋਚੀ। ਉਸ ਦੇ ਤਬੇਲੇ ਵਿੱਚ ਇੱਕ ਘੋੜੀ ਸੀ ਜਿਸ ਉੱਤੇ ਚੜ੍ਹਨਾ ਬਹੁਤ ਔਖਾ ਸੀ।",
+      "17": "ਉਹ ਅੜੀਅਲ ਘੋੜੀ ਚਾਬਕ ਨਾਲ ਵੀ ਅੱਗੇ ਨਾ ਤੁਰਦੀ, ਦੁਲੱਤੇ ਮਾਰਦੀ, ਚੱਕਰ ਕੱਟਦੀ ਤੇ ਪਾਸੇ ਛਾਲ ਮਾਰ ਕੇ ਸਵਾਰ ਨੂੰ ਡੇਗ ਦਿੰਦੀ ਸੀ।",
+      "21": "ਇੱਕ ਵਾਰ ਭੱਜ ਪੈਂਦੀ ਤਾਂ ਰੁਕਦੀ ਨਹੀਂ ਸੀ। ਖ਼ਾਨ ਨੇ ਇਹ ਕਈ ਔਗੁਣਾਂ ਵਾਲੀ ਘੋੜੀ ਮੰਗਵਾ ਕੇ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੂੰ ਭੇਟ ਕੀਤੀ।",
+      "25": "ਉਸ ਨੇ ਹੱਥ ਜੋੜ ਬੇਨਤੀ ਕੀਤੀ ਕਿ ਘੋੜੀ ਭੇਟ ਵਜੋਂ ਕਬੂਲ ਕਰੋ, ਇਸ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਫਿਰੋ ਅਤੇ ਸ਼ਿਕਾਰ ਨੂੰ ਜਾਓ।",
+      "29": "‘ਮੇਰੀ ਇੱਛਾ ਹੈ ਕਿ ਪਹਿਲਾਂ ਇਸ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਲਾਹੌਰ ਦੀ ਸੈਰ ਕਰੋ ਤੇ ਫਿਰ ਆਪਣੇ ਪਿੰਡ ਦੇ ਰਾਹ ਪੈ ਜਾਓ।’",
+      "33": "‘ਸਾਰਾ ਦਿਨ ਰਾਹ ਚੱਲੋ ਤੇ ਸ਼ਾਮ ਨੂੰ ਆਪਣੇ ਘਰ ਉਤਰੋ।’ ਇਹ ਕਹਿ ਕੇ ਉਸ ਨੇ ਕੁਝ ਧਨ ਤੇ ਨਵੇਂ ਬਸਤਰ ਵੀ ਭੇਟ ਕੀਤੇ।",
+      "37": "ਉਸ ਨੇ ਬੜੇ ਪਿਆਰ ਨਾਲ ਵਿਦਾ ਕੀਤਾ ਅਤੇ ਹੈਰਾਨੀ ਨਾਲ ਵੇਖਿਆ ਕਿ ਭਾਈ ਜੀ ਨੇ ਸੋਹਣੀ ਜ਼ੀਨ ਵਾਲੀ ਘੋੜੀ ਲੈ ਲਈ।",
+      "39": "ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੇ ਝੱਟ ਲਗਾਮ ਲਾਹ ਦਿੱਤੀ ਅਤੇ ਘੋੜੀ ਉੱਤੇ ਸਵਾਰ ਹੋ ਗਏ।"
+    }
+  },
+  "21": {
+    "en": {
+      "1": "Bhai Ji rode naturally and calmly. The mare went down the street as though she had been taught to do so.",
+      "5": "The mare that would not move despite every effort now stepped as he wished. The townspeople delighted to see him ride with both feet to one side.",
+      "9": "They rode through lanes and markets to the Khan’s fine residence. The prosperous city offered many beautiful sights.",
+      "13": "Crowds everywhere wore fine clothes and ornaments and looked pleased. The Khan led Bhai Ji into his lofty reception room.",
+      "17": "From a high spot he showed his own house and the splendid city. Bhai Ram Kuir Ji surveyed it all and spoke.",
+      "19": "‘Listen, Khan. Ramdas was plundered and laid waste. The raiders beat many people and tore away their possessions.’",
+      "23": "‘You restored all those things and settled our village again. Your own city is lofty, its houses standing like hills.’",
+      "27": "‘If these are looted and laid waste, who will restore everything or protect the people? Where will the whole city settle?’",
+      "31": "The Khan asked if that was a curse upon him and his city. Bhai Ji answered that it was a simple question and asked why he saw it as a curse.",
+      "35": "‘I only asked where the people would go if this great city were ruined. You returned my goods. Who would return yours if they were stolen?’",
+      "39": "The Khan kept silent, fearful at heart. Bhai Ji went outside, mounted and set off for his village."
+    },
+    "pa": {
+      "1": "ਭਾਈ ਜੀ ਸਹਿਜ ਨਾਲ ਤੁਰੇ ਅਤੇ ਘੋੜੀ ਗਲੀ ਵਿੱਚ ਇਉਂ ਚੱਲੀ ਜਿਵੇਂ ਸਿਖਾਈ ਹੋਈ ਹੋਵੇ।",
+      "5": "ਜੋ ਘੋੜੀ ਅਨੇਕ ਜਤਨਾਂ ਨਾਲ ਨਹੀਂ ਸੀ ਤੁਰਦੀ, ਹੁਣ ਉਨ੍ਹਾਂ ਦੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਪੈਰ ਪਾਉਂਦੀ ਸੀ। ਨਗਰ ਦੇ ਲੋਕ ਉਨ੍ਹਾਂ ਨੂੰ ਦੋਵੇਂ ਪੈਰ ਇੱਕੋ ਪਾਸੇ ਰੱਖ ਕੇ ਸਵਾਰ ਵੇਖ ਕੇ ਖ਼ੁਸ਼ ਹੋਏ।",
+      "9": "ਗਲੀਆਂ ਤੇ ਬਾਜ਼ਾਰ ਵੇਖਦੇ ਉਹ ਖ਼ਾਨ ਦੇ ਸੋਹਣੇ ਘਰ ਆਏ। ਧਨਾਢ ਨਗਰ ਵਿੱਚ ਕਈ ਤਰ੍ਹਾਂ ਦੀਆਂ ਸੁੰਦਰ ਬਣਤਰਾਂ ਸਨ।",
+      "13": "ਥਾਂ ਥਾਂ ਭੀੜਾਂ ਸਨ ਅਤੇ ਲੋਕ ਗਹਿਣੇ ਤੇ ਬਸਤਰ ਪਾ ਕੇ ਖ਼ੁਸ਼ ਸਨ। ਖ਼ਾਨ ਭਾਈ ਜੀ ਨੂੰ ਆਪਣੀ ਉੱਚੀ ਬੈਠਕ ਵਿੱਚ ਲੈ ਗਿਆ।",
+      "17": "ਉੱਚੀ ਥਾਂ ਖੜ੍ਹ ਕੇ ਖ਼ਾਨ ਨੇ ਆਪਣਾ ਘਰ ਤੇ ਸੋਹਣਾ ਨਗਰ ਵਿਖਾਇਆ। ਬ੍ਰਹਮ-ਗਿਆਨੀ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਸਭ ਵੇਖ ਕੇ ਬੋਲੇ।",
+      "19": "‘ਖ਼ਾਨ, ਸੁਣੋ। ਰਾਮਦਾਸ ਪਿੰਡ ਲੁੱਟ ਕੇ ਉਜਾੜਿਆ ਗਿਆ। ਬਹੁਤ ਲੋਕਾਂ ਨੂੰ ਕੁੱਟਿਆ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਵਸਤਾਂ ਖੋਹ ਲਈਆਂ ਗਈਆਂ।’",
+      "23": "‘ਤੁਸੀਂ ਸਾਰਾ ਸਾਮਾਨ ਮੁੜਵਾਇਆ ਤੇ ਸਾਡਾ ਪਿੰਡ ਵੱਸ ਪਿਆ। ਤੁਹਾਡਾ ਵੱਡਾ ਨਗਰ ਵੱਸਦਾ ਹੈ ਅਤੇ ਉਸ ਦੇ ਘਰ ਪਹਾੜਾਂ ਵਾਂਗ ਉੱਚੇ ਹਨ।’",
+      "27": "‘ਜੇ ਇਹ ਲੁੱਟੇ ਤੇ ਉਜਾੜੇ ਜਾਣ ਤਾਂ ਸਾਰੀਆਂ ਵਸਤਾਂ ਕੌਣ ਮੋੜੇਗਾ? ਲੋਕਾਂ ਦੀ ਰਾਖੀ ਕੌਣ ਕਰੇਗਾ ਅਤੇ ਸਾਰਾ ਨਗਰ ਕਿੱਥੇ ਵੱਸੇਗਾ?’",
+      "31": "ਖ਼ਾਨ ਨੇ ਪੁੱਛਿਆ ਕਿ ਕੀ ਇਹ ਉਸ ਨੂੰ ਤੇ ਨਗਰ ਨੂੰ ਸਰਾਪ ਹੈ। ਭਾਈ ਜੀ ਨੇ ਕਿਹਾ ਕਿ ਮੈਂ ਤਾਂ ਸਹਿਜੇ ਪੁੱਛਿਆ ਹੈ, ਤੁਹਾਨੂੰ ਸਰਾਪ ਕਿੱਥੋਂ ਸੁੱਝਿਆ?",
+      "35": "‘ਮੈਂ ਇਹੋ ਪੁੱਛਿਆ ਕਿ ਵੱਡਾ ਨਗਰ ਉੱਜੜੇ ਤਾਂ ਲੋਕ ਕਿੱਥੇ ਵੱਸਣਗੇ। ਮੇਰੀਆਂ ਵਸਤਾਂ ਤੁਸੀਂ ਮੁੜਵਾਈਆਂ, ਤੁਹਾਡੀਆਂ ਲੁੱਟੀਆਂ ਜਾਣ ਤਾਂ ਕਿੱਥੋਂ ਮੁੜ ਆਉਣਗੀਆਂ?’",
+      "39": "ਖ਼ਾਨ ਮਨ ਵਿੱਚ ਡਰ ਕੇ ਚੁੱਪ ਰਿਹਾ। ਭਾਈ ਜੀ ਬਾਹਰ ਨਿਕਲੇ, ਸਵਾਰ ਹੋਏ ਤੇ ਆਪਣੇ ਪਿੰਡ ਵੱਲ ਤੁਰ ਪਏ।"
+    }
+  },
+  "22": {
+    "en": {
+      "3": "They went slowly along the road, the servants carrying the recovered property. The Khan warned that the mare was fast and ill-behaved.",
+      "7": "He sent some of his own men to follow from a distance and bring word of whether Bhai Ji fell.",
+      "11": "The Khan marvelled that Bhai Ji rode away without a bridle. He bowed and went home, content in his newly strengthened faith.",
+      "15": "Outside Lahore the mare followed the road, walking smoothly wherever Bhai Ji wished to guide her.",
+      "19": "The men sent to observe him saw for themselves. Then Bhai Ji made the mare run so fast she left the wind behind.",
+      "23": "Only rising dust could be seen, as the flying mare vanished from view. The men watched in utter astonishment.",
+      "27": "Far ahead he stopped and came back into sight, still riding with both feet to one side. They all bowed at the sight.",
+      "31": "Bhai Ji travelled the rest of the way at ease and dismounted at home in his village. Many regions held him in honour.",
+      "33": "Here ends Ansu 4 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of Sri Ram Kuir Ji."
+    },
+    "pa": {
+      "3": "ਉਹ ਹੌਲੀ ਹੌਲੀ ਤੁਰੇ ਅਤੇ ਸੇਵਕ ਸਾਰੀਆਂ ਵਸਤਾਂ ਲੈ ਗਏ। ਖ਼ਾਨ ਨੇ ਆਖਿਆ ਕਿ ਘੋੜੀ ਤੇਜ਼ ਤੇ ਕੁਚਾਲ ਵਾਲੀ ਹੈ, ਨਾਲ ਰਹਿਣਾ।",
+      "7": "ਉਸ ਨੇ ਆਪਣੇ ਕੁਝ ਬੰਦੇ ਪਿੱਛੇ ਘੱਲੇ ਕਿ ਦੂਰੋਂ ਵੇਖਦੇ ਜਾਣ ਅਤੇ ਖ਼ਬਰ ਲਿਆਉਣ ਕਿ ਭਾਈ ਜੀ ਡਿੱਗਦੇ ਹਨ ਜਾਂ ਨਹੀਂ।",
+      "11": "ਭਾਈ ਜੀ ਨੂੰ ਬਿਨਾਂ ਲਗਾਮ ਸਵਾਰ ਤੁਰਦਿਆਂ ਦੇਖ ਖ਼ਾਨ ਹੈਰਾਨ ਹੋਇਆ। ਉਹ ਨਮਸਕਾਰ ਕਰ ਕੇ ਘਰ ਗਿਆ ਅਤੇ ਪੱਕੀ ਸ਼ਰਧਾ ਧਾਰ ਕੇ ਸੁਖ ਪਾਇਆ।",
+      "15": "ਲਾਹੌਰੋਂ ਬਾਹਰ ਘੋੜੀ ਰਾਹ ਪੈ ਗਈ ਅਤੇ ਜਿੱਧਰ ਭਾਈ ਜੀ ਚਲਾਉਣਾ ਚਾਹੁੰਦੇ ਸਨ, ਉੱਧਰ ਸੁਖਾਲੀ ਚੱਲਦੀ ਸੀ।",
+      "19": "ਖ਼ਾਨ ਦੇ ਘੱਲੇ ਬੰਦਿਆਂ ਨੇ ਚਾਲ ਆਪਣੀ ਅੱਖੀਂ ਵੇਖੀ। ਫਿਰ ਭਾਈ ਜੀ ਨੇ ਉਨ੍ਹਾਂ ਸਾਹਮਣੇ ਘੋੜੀ ਇੰਨੀ ਦੌੜਾਈ ਕਿ ਹਵਾ ਨੂੰ ਪਿੱਛੇ ਛੱਡ ਗਈ।",
+      "23": "ਸਿਰਫ਼ ਉੱਡਦੀ ਧੂੜ ਦਿਸਦੀ ਸੀ, ਘੋੜੀ ਦਾ ਕੋਈ ਅੰਗ ਨਜ਼ਰ ਨਹੀਂ ਸੀ ਆਉਂਦਾ। ਇੰਨੀ ਤੇਜ਼ ਦੌੜ ਵੇਖ ਕੇ ਬੰਦੇ ਦੰਗ ਰਹਿ ਗਏ।",
+      "27": "ਕਾਫ਼ੀ ਦੂਰ ਜਾ ਕੇ ਉਨ੍ਹਾਂ ਘੋੜੀ ਰੋਕੀ ਤਾਂ ਲੋਕਾਂ ਨੂੰ ਫਿਰ ਦਿਸੇ। ਦੋਵੇਂ ਪੈਰ ਇੱਕ ਪਾਸੇ ਰੱਖੇ ਵੇਖ ਕੇ ਸਭ ਨੇ ਨਮਸਕਾਰ ਕੀਤੀ।",
+      "31": "ਭਾਈ ਜੀ ਸਹਿਜ ਨਾਲ ਸਾਰਾ ਰਾਹ ਪਾਰ ਕਰ ਕੇ ਆਪਣੇ ਪਿੰਡ ਪਹੁੰਚੇ ਅਤੇ ਘਰ ਉਤਰੇ। ਅਨੇਕ ਦੇਸ਼ਾਂ ਦੇ ਲੋਕ ਉਨ੍ਹਾਂ ਦਾ ਆਦਰ ਕਰਦੇ ਸਨ।",
+      "33": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਚੌਥਾ ਅੰਸੂ, ‘ਸ੍ਰੀ ਰਾਮ ਕੁਇਰ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "23": {
+    "en": {
+      "3": "Thus Bhai Ram Kuir Ji stayed near the Tenth Guru and spoke of many things. The poet asks the audience to listen to what follows.",
+      "7": "The poet will recount the Guru’s stories Bhai Ji told, as far as he understands them, along with the accounts related by learned and respected Singhs.",
+      "11": "Wherever he finds the Guru’s praise, he will gather it into this Granth. Some accounts he has heard directly from Sikhs.",
+      "15": "He will set these accounts in beautiful verse and compose from accounts of the Gurus he finds in other places as well.",
+      "19": "The Guru’s history lies scattered in the world. The poet compares gathering it to picking grains of gold out of sand.",
+      "23": "The poet will select these accounts from the world, put them all in writing and make his speech fruitful by praising the True Guru.",
+      "27": "As fine butter is drawn from curds by churning, the poet will weigh differing accounts and gather the Guru’s praise, which brings joy.",
+      "31": "Just as churning the ocean brought jewels to light, he will listen to everyone and bring the True Guru’s praise to light in one place.",
+      "35": "Earlier he had composed Guru Nanak Sahib Ji’s story in verse. He wanted to tell the history of the later Gurus but had not found the material then.",
+      "39": "Destiny took him to different places while he wished to compose the Guru’s praise. In time he came to Kaithal, where he settled and wrote an explanation of Japji Sahib."
+    },
+    "pa": {
+      "3": "ਇਸ ਤਰ੍ਹਾਂ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਦਸਵੇਂ ਪਾਤਸ਼ਾਹ ਦੇ ਨੇੜੇ ਰਹੇ ਅਤੇ ਬਹੁਤ ਵਾਰਤਾਵਾਂ ਕਹੀਆਂ। ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਹੁਣ ਅੱਗੇ ਸੁਣੋ।",
+      "7": "ਕਵੀ ਆਪਣੀ ਸਮਝ ਅਨੁਸਾਰ ਭਾਈ ਜੀ ਦੀ ਕਹੀ ਗੁਰੂ-ਕਥਾ ਅਤੇ ਮੰਨੇ ਹੋਏ ਸੂਝਵਾਨ ਸਿੰਘਾਂ ਦੇ ਦੱਸੇ ਬਿਰਤਾਂਤ ਸੁਣਾਵੇਗਾ।",
+      "11": "ਕਵੀ ਜਿੱਥੋਂ ਵੀ ਗੁਰੂ ਜੀ ਦਾ ਜਸ ਲੱਭਦਾ ਹੈ, ਉਸ ਨੂੰ ਇਸ ਗ੍ਰੰਥ ਲਈ ਇਕੱਠਾ ਕਰਦਾ ਹੈ। ਕੁਝ ਕਥਾਵਾਂ ਉਸ ਨੇ ਸਿੱਖਾਂ ਦੇ ਮੂੰਹੋਂ ਸੁਣੀਆਂ ਹਨ।",
+      "15": "ਉਹ ਸਾਰੀਆਂ ਕਥਾਵਾਂ ਸੋਹਣੇ ਛੰਦਾਂ ਵਿੱਚ ਬੰਨ੍ਹ ਕੇ ਲਿਖੇਗਾ ਅਤੇ ਹੋਰ ਥਾਵਾਂ ਮਿਲਦੀ ਗੁਰੂ-ਕਥਾ ਨੂੰ ਵੀ ਵੇਖ ਕੇ ਰਚੇਗਾ।",
+      "19": "ਗੁਰੂ ਜੀ ਦਾ ਇਤਿਹਾਸ ਜਗਤ ਵਿੱਚ ਖਿਲਰਿਆ ਪਿਆ ਹੈ। ਇਸ ਨੂੰ ਇਕੱਠਾ ਕਰਨਾ ਰੇਤ ਵਿੱਚ ਰਲੇ ਸੋਨੇ ਦੇ ਕਣ ਚੁਣਨ ਵਰਗਾ ਹੈ।",
+      "23": "ਕਵੀ ਜਗਤ ਵਿੱਚੋਂ ਇਹ ਕਥਾਵਾਂ ਚੁਣ ਕੇ ਲਿਖ ਦੇਵੇਗਾ ਅਤੇ ਸਤਿਗੁਰੂ ਦਾ ਜਸ ਉਚਾਰ ਕੇ ਆਪਣੀ ਬਾਣੀ ਸਫਲ ਕਰੇਗਾ।",
+      "27": "ਜਿਵੇਂ ਦਹੀਂ ਰਿੜਕ ਕੇ ਸੋਹਣਾ ਮੱਖਣ ਕੱਢੀਦਾ ਹੈ, ਤਿਵੇਂ ਕਵੀ ਵੱਖੋ-ਵੱਖ ਵਿਚਾਰਾਂ ਨੂੰ ਪਰਖ ਕੇ ਆਨੰਦ ਦੇਣ ਵਾਲਾ ਗੁਰੂ-ਜਸ ਇਕੱਠਾ ਕਰੇਗਾ।",
+      "31": "ਜਿਵੇਂ ਸਮੁੰਦਰ ਰਿੜਕਣ ਨਾਲ ਰਤਨ ਨਿਕਲ ਕੇ ਜਗਤ ਵਿੱਚ ਚਮਕੇ, ਤਿਵੇਂ ਕਵੀ ਸਭ ਤੋਂ ਸੁਣ ਕੇ ਸਤਿਗੁਰੂ ਦਾ ਜਸ ਇੱਕ ਥਾਂ ਪ੍ਰਗਟ ਕਰੇਗਾ।",
+      "35": "ਉਹ ਪਹਿਲਾਂ ਆਪਣੀ ਸਮਝ ਅਨੁਸਾਰ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੀ ਕਥਾ ਛੰਦਾਂ ਵਿੱਚ ਰਚ ਚੁੱਕਾ ਸੀ। ਮਗਰਲੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਬਿਰਤਾਂਤ ਲਿਖਣੇ ਚਾਹੇ, ਪਰ ਉਦੋਂ ਸਮੱਗਰੀ ਨਾ ਮਿਲੀ।",
+      "39": "ਕਰਮਾਂ ਦੇ ਸੰਜੋਗ ਨਾਲ ਉਹ ਕਈ ਥਾਈਂ ਰਿਹਾ ਅਤੇ ਮਨ ਵਿੱਚ ਗੁਰੂ-ਜਸ ਰਚਣਾ ਚਾਹੁੰਦਾ ਰਿਹਾ। ਸਮੇਂ ਸਿਰ ਕੈਥਲ ਆ ਕੇ ਟਿਕਿਆ ਅਤੇ ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਅਰਥ ਲਿਖੇ।"
+    }
+  },
+  "24": {
+    "en": {
+      "3": "Circumstances then drew his heart to Rama’s story. Hearing the account composed by Valmiki, he put the whole story into verse.",
+      "7": "He carefully wrote out Rama’s sacred story at length. A fine Ramayana took shape, and people in many places promptly copied it.",
+      "11": "He then composed the Atam Puran, a substantial work on Vedanta expounding the Upanishads.",
+      "15": "Many years passed with his wish to compose the Guru’s praise still alive. The True Guru looked on that constant longing with grace.",
+      "19": "Accounts of all the Gurus’ praise suddenly came together. When the Guru himself willed it, the praise of the ten Gurus was gathered.",
+      "23": "Seeing this, the poet began this Granth with enthusiasm. He will tell Bhai Ram Kuir Ji’s account as Bhai Ji related it.",
+      "27": "When the compassionate Guru Gobind Singh Ji was leaving that region, Bhai Ji met him and said that he did not want to part and longed for daily darshan.",
+      "31": "Knowing Bhai Ji’s heart, the Guru graciously told him to go out riding to hunt. He would have darshan there and his wish would be fulfilled.",
+      "35": "Bhai Ji went home immersed in joy and love for the plume-wearing Guru. From the day they parted, he rode out hunting while remembering Naam.",
+      "39": "He went into the wilderness and had darshan of the True Guru, the treasure of compassion. Bhai Ji kept this practice throughout his life."
+    },
+    "pa": {
+      "3": "ਫਿਰ ਸੰਜੋਗ ਬਣਿਆ ਅਤੇ ਮਨ ਰਾਮ ਦੀ ਕਥਾ ਵੱਲ ਖਿੱਚਿਆ ਗਿਆ। ਵਾਲਮੀਕਿ ਦੀ ਰਚੀ ਕਥਾ ਸੁਣ ਕੇ ਉਸ ਨੇ ਸਾਰੀ ਛੰਦਾਂ ਵਿੱਚ ਰਚੀ।",
+      "7": "ਰਾਮ ਦੀ ਪਵਿੱਤਰ ਕਥਾ ਸੁਣ ਕੇ ਉਸ ਨੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਵਿਸਥਾਰ ਨਾਲ ਲਿਖੀ। ਸੋਹਣੀ ਰਾਮਾਇਣ ਬਣੀ ਅਤੇ ਥਾਂ ਥਾਂ ਲੋਕਾਂ ਨੇ ਉਸ ਨੂੰ ਝੱਟ ਲਿਖ ਲਿਆ।",
+      "11": "ਫਿਰ ਉਸ ਨੇ ਆਤਮ ਪੁਰਾਨ ਨਾਂ ਦਾ ਵੱਡਾ ਵੇਦਾਂਤ-ਗ੍ਰੰਥ ਰਚਿਆ, ਜਿਸ ਵਿੱਚ ਉਪਨਿਸ਼ਦਾਂ ਦੀ ਵਿਆਖਿਆ ਹੈ।",
+      "15": "ਬਹੁਤ ਵਰ੍ਹੇ ਲੰਘ ਗਏ ਪਰ ਗੁਰੂ-ਜਸ ਰਚਣ ਦੀ ਤਾਂਘ ਮਨ ਵਿੱਚ ਰਹੀ। ਸਤਿਗੁਰੂ ਨੇ ਉਸ ਦੀ ਨਿੱਤ ਦੀ ਇੱਛਾ ਵੱਲ ਮਿਹਰ ਨਾਲ ਤੱਕਿਆ।",
+      "19": "ਅਚਾਨਕ ਸਾਰੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਜਸ ਇਕੱਠਾ ਹੋ ਗਿਆ। ਜਦੋਂ ਗੁਰੂ ਜੀ ਦੀ ਆਪਣੀ ਇੱਛਾ ਹੋਈ, ਦਸਾਂ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਸਮੱਗਰੀ ਜੁੜ ਗਈ।",
+      "23": "ਇਹ ਵੇਖ ਕੇ ਕਵੀ ਦੇ ਮਨ ਵਿੱਚ ਉਮੰਗ ਆਈ ਅਤੇ ਉਸ ਨੇ ਇਹ ਗ੍ਰੰਥ ਰਚਣਾ ਸ਼ੁਰੂ ਕੀਤਾ। ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਦੀ ਸੁਣਾਈ ਕਥਾ ਉਹ ਜਿਵੇਂ ਵਾਪਰੀ ਤਿਵੇਂ ਦੱਸੇਗਾ।",
+      "27": "ਜਦੋਂ ਕਿਰਪਾਲੂ ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਇਹ ਦੇਸ਼ ਛੱਡ ਚੱਲੇ, ਭਾਈ ਜੀ ਨੇ ਮਿਲ ਕੇ ਕਿਹਾ ਕਿ ਵਿਛੜਨ ਨੂੰ ਜੀ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਨਿੱਤ ਦਰਸ਼ਨ ਕਰਨੇ ਚਾਹੁੰਦਾ ਹਾਂ।",
+      "31": "ਭਾਈ ਜੀ ਦੇ ਮਨ ਦੀ ਜਾਣ ਕੇ ਗੁਰੂ ਜੀ ਨੇ ਕਿਰਪਾ ਨਾਲ ਆਖਿਆ ਕਿ ਸ਼ਿਕਾਰ ਚੜ੍ਹਿਆ ਕਰੋ। ਉੱਥੇ ਦਰਸ਼ਨ ਹੋਣਗੇ ਅਤੇ ਇੱਛਾ ਪੂਰੀ ਹੋਵੇਗੀ।",
+      "35": "ਭਾਈ ਜੀ ਆਨੰਦ ਵਿੱਚ ਮਗਨ ਘਰ ਗਏ ਤੇ ਕਲਗੀਧਰ ਨਾਲ ਲਗਨ ਲੱਗੀ ਰਹੀ। ਸਤਿਗੁਰੂ ਤੋਂ ਵਿਛੁੜਨ ਪਿੱਛੋਂ ਉਹ ਨਾਮ ਲੈ ਕੇ ਸ਼ਿਕਾਰ ਚੜ੍ਹਦੇ ਸਨ।",
+      "39": "ਉਹ ਬਾਹਰ ਜੰਗਲ ਵਿੱਚ ਜਾ ਕੇ ਕਿਰਪਾ ਦੇ ਖ਼ਜ਼ਾਨੇ ਸਤਿਗੁਰੂ ਦੇ ਦਰਸ਼ਨ ਕਰਦੇ। ਭਾਈ ਜੀ ਦੇਹ ਤਿਆਗਣ ਤੱਕ ਇਸ ਨੇਮ ਵਿੱਚ ਲੱਗੇ ਰਹੇ।"
+    }
+  },
+  "25": {
+    "en": {
+      "3": "Whenever he rode out hunting he had darshan of the plume-wearing Guru. In time the Guru went to the eternal abode, Sach Khand.",
+      "7": "In the region of Madra, Singhs who lived by the discipline came to see Bhai Ji and bowed with their hands joined.",
+      "11": "They stayed near him, speaking lovingly of the Guru’s praise. They recalled his extraordinary deeds and the great battles he had fought.",
+      "15": "In their telling, the Guru defeated countless foes and founded the Khalsa Panth. Even after the four Sahibzadas were killed, he remained resolute in battle.",
+      "19": "The valiant Guru felt no trace of attachment and overcame enemy strongholds. He could do what he willed at once, yet departed as people ordinarily do.",
+      "23": "They say no one before had shown such resolve. Aurangzeb had become a mighty ruler over many lands.",
+      "27": "The poet ascribes to him twenty-two lakhs of troops, ten thousand fortress-breaking cannons and fifty thousand smaller guns. No one could stand against him.",
+      "31": "The other kings’ forces that accompanied him seemed beyond counting. No one could bear his might and all greeted him with both hands joined.",
+      "35": "Who but the Guru could fight such a foe with only a few Singhs beside him? Let us speak of the virtues of the plume-wearing Guru.",
+      "39": "He uprooted the long-established rule of the Turk rulers. Their mighty forts and strongholds were reduced to ashes and vanished from sight."
+    },
+    "pa": {
+      "3": "ਸ਼ਿਕਾਰ ਨੂੰ ਬਾਹਰ ਜਾਂਦਿਆਂ ਭਾਈ ਜੀ ਕਲਗੀਧਰ ਦੇ ਦਰਸ਼ਨ ਪਾਉਂਦੇ। ਫਿਰ ਗੁਰੂ ਜੀ ਅਡੋਲ ਨਗਰ ਸੱਚਖੰਡ ਨੂੰ ਗਏ।",
+      "7": "ਉਸ ਪਿੱਛੋਂ ਮੱਦ੍ਰ ਦੇਸ਼ ਵਿੱਚ ਰਹਿਤ ਵਾਲੇ ਸਿੰਘ ਭਾਈ ਜੀ ਦੇ ਦਰਸ਼ਨ ਕਰਨ ਆਏ ਅਤੇ ਹੱਥ ਜੋੜ ਕੇ ਨਮਸਕਾਰ ਕੀਤੀ।",
+      "11": "ਉਹ ਮਨ ਵਿੱਚ ਡੂੰਘਾ ਪਿਆਰ ਧਾਰ ਕੇ ਕੋਲ ਬੈਠੇ ਗੁਰੂ-ਜਸ ਕਰਦੇ। ਗੁਰੂ ਜੀ ਦੇ ਅਚਰਜ ਕੰਮ ਤੇ ਘਮਸਾਣ ਦੇ ਵੱਡੇ ਰਣ ਚੇਤੇ ਕਰਦੇ ਸਨ।",
+      "15": "ਸਿੰਘ ਕਹਿੰਦੇ ਹਨ ਕਿ ਗੁਰੂ ਜੀ ਨੇ ਲੱਖਾਂ ਵੈਰੀ ਸੰਘਾਰੇ ਅਤੇ ਖ਼ਾਲਸਾ ਪੰਥ ਸਾਜਿਆ। ਚਾਰੇ ਸਾਹਿਬਜ਼ਾਦੇ ਸ਼ਹੀਦ ਹੋਏ, ਤਾਂ ਵੀ ਰਣ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਹੌਸਲਾ ਕਾਇਮ ਰਿਹਾ।",
+      "19": "ਮਹਾਂ ਸੂਰਮੇ ਗੁਰੂ ਜੀ ਨੂੰ ਰਤਾ ਮੋਹ ਨਾ ਹੋਇਆ ਅਤੇ ਵੈਰੀਆਂ ਦੇ ਘਰ ਉਜਾੜੇ। ਜੋ ਚਾਹੁੰਦੇ ਝੱਟ ਕਰਦੇ, ਫਿਰ ਵੀ ਆਮ ਮਨੁੱਖਾਂ ਦੀ ਰੀਤ ਵਾਂਗ ਜਗਤ ਤੋਂ ਚਲੇ ਗਏ।",
+      "23": "ਉਹ ਕਹਿੰਦੇ ਹਨ ਕਿ ਪਹਿਲਾਂ ਕਿਸੇ ਨੇ ਅਜਿਹਾ ਉਤਸ਼ਾਹ ਨਹੀਂ ਵਿਖਾਇਆ। ਔਰੰਗਜ਼ੇਬ ਵੱਡਾ ਬਲਵਾਨ ਹਾਕਮ ਬਣ ਕੇ ਅਨੇਕ ਦੇਸ਼ਾਂ ਉੱਤੇ ਰਾਜ ਕਰਦਾ ਸੀ।",
+      "27": "ਕਵੀ ਉਸ ਨਾਲ ਬਾਈ ਲੱਖ ਸੈਨਾ, ਕਿਲ੍ਹੇ ਭੰਨਣ ਵਾਲੀਆਂ ਦਸ ਹਜ਼ਾਰ ਤੋਪਾਂ ਤੇ ਪੰਜਾਹ ਹਜ਼ਾਰ ਜਮੂਰੇ ਦੱਸਦਾ ਹੈ। ਕੋਈ ਉਸ ਅੱਗੇ ਨਾ ਅੜਿਆ।",
+      "31": "ਉਸ ਨਾਲ ਤੁਰਦੀਆਂ ਹੋਰਨਾਂ ਰਾਜਿਆਂ ਦੀਆਂ ਸੈਨਾਵਾਂ ਕੌਣ ਗਿਣ ਸਕਦਾ ਸੀ? ਉਸ ਦਾ ਤੇਜ ਕੋਈ ਨਾ ਸਹਾਰਦਾ, ਸਭ ਹੱਥ ਜੋੜ ਕੇ ਝੁਕਦੇ ਸਨ।",
+      "35": "ਥੋੜ੍ਹੇ ਸਿੰਘ ਸਾਥ ਲੈ ਕੇ ਅਜਿਹੇ ਵੈਰੀ ਨਾਲ ਲੜਨ ਦੀ ਸਮਰੱਥਾ ਗੁਰੂ ਜੀ ਤੋਂ ਬਿਨਾਂ ਕਿਸ ਕੋਲ ਸੀ? ਉਸ ਕਲਗੀਧਰ ਦੇ ਗੁਣ ਕਹੀਏ।",
+      "39": "ਗੁਰੂ ਜੀ ਨੇ ਕਈ ਪੁਸ਼ਤਾਂ ਤੋਂ ਪੱਕੇ ਹੋਏ ਤੁਰਕ ਹਾਕਮਾਂ ਦੇ ਰਾਜ ਦੀ ਜੜ੍ਹ ਪੁੱਟੀ। ਉਨ੍ਹਾਂ ਦੇ ਵੱਡੇ ਕਿਲ੍ਹੇ ਤੇ ਗੜ੍ਹ ਸੁਆਹ ਹੋ ਕੇ ਦਿਸਣੋਂ ਹਟ ਗਏ।"
+    }
+  },
+  "26": {
+    "en": {
+      "3": "The Singhs asked Bhai Ram Kuir Ji, whom they trusted to do it well, to have the Guru’s history written as he had seen and heard it.",
+      "7": "‘First tell the history of the eight Gurus, how they came into the world, the various deeds they performed and how they guided many Sikhs to liberation.’",
+      "11": "‘In time the Sikh congregations and the Khalsa Panth will read it and know the Guru’s praise. People of understanding will recount it in many ways.’",
+      "15": "‘The Guru’s Sikhs will benefit, and hearing it will awaken faith in others. Your kindness will help all who listen take the Guru’s teaching to heart.’",
+      "19": "Upon hearing the Singhs’ request, Bhai Ram Kuir Ji appointed Sahib Singh as scribe and had him write the True Guru’s history.",
+      "23": "The other Singhs listened with love for the Guru’s virtues. The poet calls hearing the account greatly meritorious, bringing welfare in both worlds.",
+      "27": "It brings the joys of children and material well-being, relieves suffering and gives knowledge of the Divine. Whoever listens or retells it in faith gains liberation with the Guru’s help.",
+      "29": "Here ends Ansu 5 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of how the history was narrated."
+    },
+    "pa": {
+      "3": "ਸਿੰਘਾਂ ਨੇ ਸਮਰੱਥ ਜਾਣ ਕੇ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੂੰ ਆਖਿਆ ਕਿ ਗੁਰੂ ਜੀ ਦੀ ਕਥਾ ਜਿਵੇਂ ਵੇਖੀ ਤੇ ਸੁਣੀ ਹੈ, ਤਿਵੇਂ ਸੁਣਾ ਕੇ ਲਿਖਵਾ ਦਿਓ।",
+      "7": "‘ਪਹਿਲਾਂ ਅੱਠ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਕਥਾ ਸੁਣਾਓ ਕਿ ਉਹ ਜਗਤ ਵਿੱਚ ਕਿਵੇਂ ਆਏ, ਕਿਹੜੇ ਕਿਹੜੇ ਚਰਿੱਤਰ ਕੀਤੇ ਅਤੇ ਅਨੇਕ ਮਨੁੱਖਾਂ ਨੂੰ ਸਿੱਖ ਬਣਾ ਕੇ ਤਾਰਿਆ।’",
+      "11": "‘ਪਿੱਛੋਂ ਸਿੱਖ ਸੰਗਤਾਂ ਅਤੇ ਖ਼ਾਲਸਾ ਪੰਥ ਇਸ ਨੂੰ ਪੜ੍ਹ ਕੇ ਗੁਰੂ-ਜਸ ਜਾਣਨਗੇ। ਸੂਝਵਾਨ ਇਸ ਨੂੰ ਕਈ ਤਰ੍ਹਾਂ ਬਿਆਨ ਕਰਨਗੇ।’",
+      "15": "‘ਗੁਰੂ ਦੇ ਸਿੱਖਾਂ ਦਾ ਭਲਾ ਹੋਵੇਗਾ ਅਤੇ ਸੁਣ ਕੇ ਹੋਰਨਾਂ ਦੀ ਸ਼ਰਧਾ ਵੀ ਜਾਗੇਗੀ। ਤੁਹਾਡਾ ਉਪਕਾਰ ਸਭ ਉੱਤੇ ਹੋਵੇਗਾ ਅਤੇ ਲੋਕ ਸੁਣ ਕੇ ਗੁਰਮਤਿ ਧਾਰਨ ਕਰਨਗੇ।’",
+      "19": "ਸਿੰਘਾਂ ਦੀ ਬੇਨਤੀ ਸੁਣ ਕੇ ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਨੇ ਸਾਹਿਬ ਸਿੰਘ ਜੀ ਨੂੰ ਲਿਖਾਰੀ ਬਣਾਇਆ ਅਤੇ ਸਤਿਗੁਰੂ ਦੀ ਸਾਰੀ ਕਥਾ ਲਿਖਵਾਈ।",
+      "23": "ਬਾਕੀ ਸਿੰਘ ਗੁਰੂ ਜੀ ਦੇ ਗੁਣਾਂ ਨਾਲ ਪ੍ਰੇਮ ਕਰਦੇ ਹੋਏ ਸੁਣਨ ਲੱਗੇ। ਕਵੀ ਅਨੁਸਾਰ ਇਸ ਕਥਾ ਨੂੰ ਕੰਨਾਂ ਨਾਲ ਸੁਣਨ ਦੀ ਵੱਡੀ ਮਹਿਮਾ ਹੈ ਅਤੇ ਇਹ ਦੋਹਾਂ ਲੋਕਾਂ ਵਿੱਚ ਭਲਾ ਕਰਦੀ ਹੈ।",
+      "27": "ਇਹ ਸੰਤਾਨ ਤੇ ਧਨ ਆਦਿ ਦੇ ਸੁਖ ਦਿੰਦੀ, ਕਸ਼ਟ ਕੱਟਦੀ ਤੇ ਬ੍ਰਹਮ-ਗਿਆਨ ਬਖ਼ਸ਼ਦੀ ਹੈ। ਜੋ ਸ਼ਰਧਾ ਨਾਲ ਸੁਣਦਾ ਜਾਂ ਸੁਣਾਉਂਦਾ ਹੈ, ਉਹ ਗੁਰੂ ਦੀ ਸਹਾਇਤਾ ਨਾਲ ਮੁਕਤੀ ਪਾਉਂਦਾ ਹੈ।",
+      "29": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਪੰਜਵਾਂ ਅੰਸੂ, ‘ਕਥਾ ਹੋਣ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "27": {
+    "en": {
+      "1": "Hearing the Singhs’ request to benefit others, Bhai Ji turned his mind to the history and praise of the nine True Gurus.",
+      "5": "Bhai Ram Kuir Ji attentively began the great history. Reading and hearing it purifies the mind and grants the four aims of life.",
+      "9": "Its merit is hard to describe, for it leads to the high state of Sikhi. The listeners became attentive and listened with eagerness.",
+      "13": "At the opening of the dark age of Kali, misconduct spread everywhere. Various misguided teachings arose and people forgot to remember peace-giving Satnam.",
+      "17": "Who could count the new sects? With a little power people started their own paths, teaching all kinds of methods while remaining unaware of the Divine.",
+      "21": "‘In former ages people attained knowledge through austerity and sacrifice. In the age of Kali they lack that strength. How then shall they attain liberation?’",
+      "25": "The Creator saw the helplessness of beings in this age and knew they could find peace by remembering Satnam, the one way open to them.",
+      "29": "‘I shall go myself, teach them right understanding and guide them from the wrong path to the right one.’ For this purpose the Creator took human form.",
+      "33": "He was born in Kalu’s household, bringing joy to his mother Tripta. Even as a beautiful young child he taught wherever he went.",
+      "37": "‘Remember Satnam, let bodily pride fade little by little and gladly live according to the will of the Divine.’",
+      "39": "With this teaching he relieved the suffering of many people."
+    },
+    "pa": {
+      "1": "ਸਾਰੇ ਸਿੰਘਾਂ ਦੀ ਪਰਉਪਕਾਰ ਵਾਲੀ ਬੇਨਤੀ ਸੁਣ ਕੇ ਭਾਈ ਜੀ ਨੇ ਉਸ ਵੇਲੇ ਨੌਂ ਸਤਿਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਇਤਿਹਾਸ ਤੇ ਜਸ ਨੂੰ ਚਿੱਤ ਵਿੱਚ ਵਿਚਾਰਿਆ।",
+      "5": "ਭਾਈ ਰਾਮ ਕੁਇਰ ਜੀ ਸਾਵਧਾਨ ਹੋ ਕੇ ਗੁਰੂ ਜੀ ਦੀ ਮਹਾਨ ਕਥਾ ਕਹਿਣ ਲੱਗੇ। ਇਸ ਨੂੰ ਪੜ੍ਹਨ ਤੇ ਸੁਣਨ ਨਾਲ ਮਨ ਪਵਿੱਤਰ ਹੁੰਦਾ ਅਤੇ ਚਾਰ ਪਦਾਰਥ ਮਿਲਦੇ ਹਨ।",
+      "9": "ਇਸ ਦੀ ਹੋਰ ਮਹਿਮਾ ਕੀ ਕਹੀਏ, ਇਸ ਨਾਲ ਸਿੱਖੀ ਦਾ ਉੱਤਮ ਪਦ ਮਿਲਦਾ ਹੈ। ਸਰੋਤੇ ਸਾਵਧਾਨ ਹੋ ਕੇ ਰੁਚੀ ਨਾਲ ਸੁਣਨ ਲੱਗੇ।",
+      "13": "ਕਲਿਜੁਗ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਵਿੱਚ ਥਾਂ ਥਾਂ ਕੁਚਾਲਾਂ ਚੱਲ ਪਈਆਂ। ਕਈ ਖੋਟੀਆਂ ਮੱਤਾਂ ਫੈਲੀਆਂ ਅਤੇ ਲੋਕ ਸੁਖਦਾਈ ਸਤਿਨਾਮ ਨਾ ਸਿਮਰਦੇ ਸਨ।",
+      "17": "ਜਗਤ ਵਿੱਚ ਉੱਠੀਆਂ ਮੱਤਾਂ ਕਿੰਨੀਆਂ ਗਿਣੀਏ? ਥੋੜ੍ਹੀ ਸਿੱਧੀ ਪਾ ਕੇ ਲੋਕ ਆਪੋ-ਆਪਣੇ ਪੰਥ ਚਲਾਉਂਦੇ ਤੇ ਪਰਮਾਤਮਾ ਨੂੰ ਪਛਾਣੇ ਬਿਨਾਂ ਹੋਰ ਜੁਗਤਾਂ ਦੱਸਦੇ ਸਨ।",
+      "21": "‘ਪਹਿਲੇ ਜੁਗਾਂ ਵਿੱਚ ਲੋਕ ਤਪ, ਜੱਗ ਅਤੇ ਸਾਧਨਾ ਕਰ ਕੇ ਤੱਤ ਜਾਣਦੇ ਸਨ। ਕਲਿਜੁਗ ਵਿੱਚ ਮਨੁੱਖ ਉਹ ਬਲ ਨਹੀਂ ਰੱਖਦੇ। ਹੁਣ ਉਹ ਮੁਕਤੀ ਕਿਵੇਂ ਲੈਣਗੇ?’",
+      "25": "ਕਰਤਾਰ ਨੇ ਵਿਚਾਰਿਆ ਕਿ ਕਲਿਜੁਗ ਦੇ ਜੀਵ ਨਿਮਾਣੇ ਹਨ। ਸਤਿਨਾਮ ਦਾ ਸਿਮਰਨ ਕਰਨ ਨਾਲ ਸੁਖ ਹੋਵੇਗਾ ਅਤੇ ਇਸ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਉਪਾਅ ਨਹੀਂ।",
+      "29": "‘ਮੈਂ ਆਪ ਜਾ ਕੇ ਸੁਮੱਤ ਦਿਆਂ ਅਤੇ ਕੁਰਾਹੇ ਪਿਆਂ ਨੂੰ ਸਹੀ ਰਾਹ ਪਾਵਾਂ। ਇਹ ਕਾਰਜ ਮੇਰੇ ਬਿਨਾਂ ਨਹੀਂ ਸਰੇਗਾ।’ ਇਸ ਲਈ ਕਰਤਾਰ ਨੇ ਜਗਤ ਵਿੱਚ ਮਨੁੱਖੀ ਸਰੂਪ ਧਾਰਿਆ।",
+      "33": "ਉਹ ਕਾਲੂ ਜੀ ਦੇ ਘਰ ਜਨਮੇ ਅਤੇ ਮਾਤਾ ਤ੍ਰਿਪਤਾ ਜੀ ਵੇਖ ਕੇ ਪ੍ਰਸੰਨ ਹੋਏ। ਛੋਟੀ ਉਮਰ ਤੇ ਸੁੰਦਰ ਸਰੂਪ ਵਿੱਚ ਹੀ ਥਾਂ-ਥਾਂ ਉਪਦੇਸ਼ ਦੇਣ ਲੱਗੇ।",
+      "37": "‘ਸਤਿਨਾਮ ਦਾ ਸਿਮਰਨ ਕਰੋ, ਹੌਲੀ ਹੌਲੀ ਦੇਹ ਦਾ ਅਹੰਕਾਰ ਭੁਲਾਓ ਅਤੇ ਪਰਮਾਤਮਾ ਦੇ ਭਾਣੇ ਅਨੁਸਾਰ ਖ਼ੁਸ਼ੀ ਨਾਲ ਚੱਲੋ।’",
+      "39": "ਇਹ ਉਪਦੇਸ਼ ਦੇ ਕੇ ਉਨ੍ਹਾਂ ਅਨੇਕ ਮਨੁੱਖਾਂ ਦੇ ਕਲੇਸ਼ ਕੱਟੇ।"
+    }
+  },
+  "28": {
+    "en": {
+      "1": "The daughter of Mula was blessed and became Guru Nanak Sahib Ji’s wife.",
+      "5": "She had two steadfast sons, deep and unwavering in knowledge of the Divine. The elder, Sri Chand, chose renunciation over household life.",
+      "9": "His awareness rested in yoga and inward equanimity. Vice did not touch him, and the poet compares his chastity to Bhishma’s.",
+      "13": "The younger brother Lakhmi Das chose household life. Both sons of Guru Nanak Sahib Ji were equally wise.",
+      "17": "Guru Ji’s grandson Dharam Chand was born, from whom the Bedi line continued. One day Lakhmi Das returned from hunting with a hare slung on either side of his horse.",
+      "21": "Sri Chand Ji saw his brother and compassionately told him that one day he would answer for wounding so many creatures every day.",
+      "25": "Unable to bear his brother’s words, Lakhmi Das went home, got ready and quickly mounted with his wife and son.",
+      "29": "Coming to his brother, he said that he was going now to give his account. Sri Chand Ji considered this and lifted Dharam Chand down from the horse.",
+      "33": "Sri Chand Ji thought that since he would remain a renunciant, this child would keep their line alive. Lakhmi Das left with his wife and did not return, to people’s amazement.",
+      "37": "The Bedi line continued through Dharam Chand, its members radiant as swans. Sri Chand Ji reached a great age and lived a long time in the world.",
+      "39": "He always enjoyed the bliss of yoga and let no worldly craving enter his mind."
+    },
+    "pa": {
+      "1": "ਮੂਲੇ ਜੀ ਦੀ ਧੀ ਵੱਡੇ ਭਾਗਾਂ ਵਾਲੀ ਸੀ ਅਤੇ ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੀ ਸੁਹਾਗਣ ਹੋਈ।",
+      "5": "ਉਨ੍ਹਾਂ ਦੇ ਦੋ ਧੀਰਜਵਾਨ ਪੁੱਤਰ ਹੋਏ ਜੋ ਬ੍ਰਹਮ-ਗਿਆਨ ਵਿੱਚ ਅਡੋਲ ਤੇ ਗੰਭੀਰ ਸਨ। ਵੱਡੇ ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਗ੍ਰਿਹਸਤ ਦਾ ਰਾਹ ਨਾ ਅਪਣਾਇਆ।",
+      "9": "ਉਨ੍ਹਾਂ ਦੀ ਬਿਰਤੀ ਜੋਗ ਵਿੱਚ ਟਿਕੀ ਤੇ ਅੰਦਰ ਇਕਸਾਰ ਰਹਿੰਦੀ ਸੀ। ਵਿਕਾਰ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਨਾ ਛੋਹਿਆ ਅਤੇ ਕਵੀ ਉਨ੍ਹਾਂ ਨੂੰ ਭੀਸ਼ਮ ਵਰਗਾ ਜਤੀ ਦੱਸਦਾ ਹੈ।",
+      "13": "ਛੋਟੇ ਭਰਾ ਲਖਮੀ ਦਾਸ ਜੀ ਨੇ ਗ੍ਰਿਹਸਤ ਦਾ ਰਾਹ ਧਾਰਿਆ। ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੇ ਦੋਵੇਂ ਸੂਝਵਾਨ ਪੁੱਤਰ ਗਿਆਨ ਵਿੱਚ ਇਕਸਾਰ ਸਨ।",
+      "17": "ਗੁਰੂ ਜੀ ਦੇ ਪੋਤਰੇ ਧਰਮ ਚੰਦ ਜੀ ਹੋਏ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਬੇਦੀ ਵੰਸ਼ ਚੱਲਿਆ। ਇੱਕ ਦਿਨ ਲਖਮੀ ਦਾਸ ਜੀ ਸ਼ਿਕਾਰ ਤੋਂ ਘੋੜੇ ਦੇ ਦੋਹੀਂ ਪਾਸੀਂ ਮਾਰੇ ਖ਼ਰਗੋਸ਼ ਲਟਕਾ ਕੇ ਆਏ।",
+      "21": "ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਛੋਟੇ ਭਰਾ ਨੂੰ ਵੇਖ ਕੇ ਦਇਆ ਨਾਲ ਆਖਿਆ ਕਿ ਤੁਸੀਂ ਨਿੱਤ ਇੰਨੇ ਜੀਵਾਂ ਨੂੰ ਮਾਰਦੇ ਹੋ, ਇਸ ਦਾ ਲੇਖਾ ਦੇਣਾ ਪਵੇਗਾ।",
+      "25": "ਭਰਾ ਦੇ ਬਚਨ ਨਾ ਸਹਾਰ ਕੇ ਲਖਮੀ ਦਾਸ ਜੀ ਘਰ ਗਏ, ਤਿਆਰ ਹੋਏ ਅਤੇ ਪਤਨੀ ਤੇ ਪੁੱਤਰ ਨੂੰ ਨਾਲ ਲੈ ਕੇ ਛੇਤੀ ਘੋੜੇ ਉੱਤੇ ਚੜ੍ਹੇ।",
+      "29": "ਭਰਾ ਕੋਲ ਆ ਕੇ ਕਿਹਾ ਕਿ ਹੁਣ ਮੈਂ ਲੇਖਾ ਦੇਣ ਚੱਲਿਆ ਹਾਂ। ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਮਨ ਵਿੱਚ ਵਿਚਾਰ ਕੇ ਧਰਮ ਚੰਦ ਨੂੰ ਫੜ ਕੇ ਉਤਾਰ ਲਿਆ।",
+      "33": "ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਸੋਚਿਆ ਕਿ ਮੈਂ ਗ੍ਰਿਹਸਤ ਨਹੀਂ ਕਰਾਂਗਾ, ਇਸ ਬਾਲਕ ਤੋਂ ਵੰਸ਼ ਕਾਇਮ ਰਹੇਗਾ। ਲਖਮੀ ਦਾਸ ਜੀ ਪਤਨੀ ਸਮੇਤ ਗਏ ਤੇ ਨਾ ਮੁੜੇ। ਲੋਕ ਇਹ ਵੇਖ ਕੇ ਹੈਰਾਨ ਹੋਏ।",
+      "37": "ਧਰਮ ਚੰਦ ਜੀ ਤੋਂ ਬੇਦੀ ਵੰਸ਼ ਚੱਲਿਆ, ਜਿਸ ਦੇ ਜੀਅ ਹੰਸਾਂ ਵਾਂਗ ਉੱਜਲੇ ਸਨ। ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਵੱਡੀ ਉਮਰ ਪਾਈ ਤੇ ਚਿਰ ਤੱਕ ਦੇਹ ਧਾਰੀ।",
+      "39": "ਉਹ ਸਦਾ ਜੋਗ ਦਾ ਆਨੰਦ ਮਾਣਦੇ ਅਤੇ ਮਨ ਵਿੱਚ ਸੰਸਾਰੀ ਵਾਸ਼ਨਾ ਨਾ ਆਉਣ ਦਿੰਦੇ।"
+    }
+  },
+  "29": {
+    "en": {
+      "1": "When Jahangir became ruler, he heard much praise of Sri Chand Ji.",
+      "5": "He sent messengers repeatedly to invite him. The emperor was curious and wished to see a miracle.",
+      "9": "His attendant Godaria accompanied him and carried him on his shoulders when he travelled. Otherwise Sri Chand Ji stayed put in meditation.",
+      "13": "Riding on his attendant’s shoulders, Sri Chand Ji made his way slowly to Lahore. He took lodgings there, and the emperor summoned him again.",
+      "17": "Deeply absorbed, Sri Chand Ji rode on Godaria to the emperor and got down near him. His appearance recalled Shiva.",
+      "21": "He took off his patched cloak and set it where it could be seen. The aged saint went forward and was respectfully offered a seat.",
+      "25": "They talked pleasantly and Sri Chand Ji gave fitting answers. The emperor then noticed the patched cloak trembling where it lay.",
+      "29": "It moved this way and that, rose and fell, gathered itself and spread out, stretched and seemed to yawn.",
+      "33": "Astonished, the emperor asked what had been left beneath the cloak that was moving about so restlessly.",
+      "37": "Guru Nanak Sahib Ji’s son replied that the ways of dervishes are lofty, hard to fathom and best approached with service.",
+      "39": "‘Their outward ways may differ, but they remain turned toward God.’"
+    },
+    "pa": {
+      "1": "ਜਦੋਂ ਜਹਾਂਗੀਰ ਬਾਦਸ਼ਾਹ ਬਣਿਆ ਤਾਂ ਉਸ ਨੇ ਸ੍ਰੀ ਚੰਦ ਜੀ ਦਾ ਬਹੁਤ ਜਸ ਸੁਣਿਆ।",
+      "5": "ਉਸ ਨੇ ਕਈ ਵਾਰੀ ਬੰਦੇ ਭੇਜ ਕੇ ਬੇਨਤੀ ਨਾਲ ਸੱਦਿਆ। ਬਾਦਸ਼ਾਹ ਦੇ ਮਨ ਵਿੱਚ ਕਰਾਮਾਤ ਵੇਖਣ ਦੀ ਬੜੀ ਉਤਸੁਕਤਾ ਸੀ।",
+      "9": "ਗੋਦੜੀਆ ਸੇਵਕ ਨਾਲ ਰਹਿੰਦਾ ਅਤੇ ਤੁਰਨ ਵੇਲੇ ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੂੰ ਮੋਢਿਆਂ ਉੱਤੇ ਚੁੱਕਦਾ ਸੀ। ਉਂਞ ਉਹ ਆਪਣੇ ਥਾਂ ਟਿਕੇ ਧਿਆਨ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ।",
+      "13": "ਉਹ ਸੇਵਕ ਦੇ ਮੋਢਿਆਂ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਹੌਲੀ ਹੌਲੀ ਲਾਹੌਰ ਪਹੁੰਚੇ। ਉੱਥੇ ਡੇਰਾ ਲਾਇਆ ਅਤੇ ਬਾਦਸ਼ਾਹ ਨੇ ਫੇਰ ਆਪਣੇ ਕੋਲ ਸੱਦਿਆ।",
+      "17": "ਡੂੰਘੀ ਬਿਰਤੀ ਵਾਲੇ ਸ੍ਰੀ ਚੰਦ ਜੀ ਗੋਦੜੀਏ ਉੱਤੇ ਸਵਾਰ ਹੋ ਕੇ ਬਾਦਸ਼ਾਹ ਕੋਲ ਪਹੁੰਚੇ ਤੇ ਉੱਥੇ ਉਤਰੇ। ਉਨ੍ਹਾਂ ਦਾ ਸਰੂਪ ਸ਼ਿਵ ਵਰਗਾ ਜਾਪਦਾ ਸੀ।",
+      "21": "ਉਨ੍ਹਾਂ ਆਪਣੀ ਖਿੰਥਾ ਲਾਹ ਕੇ ਦਿਸਦੀ ਥਾਂ ਰੱਖੀ। ਬਿਰਧ ਅਵਸਥਾ ਵਿੱਚ ਅੱਗੇ ਗਏ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਆਦਰ ਨਾਲ ਬਿਠਾਇਆ ਗਿਆ।",
+      "25": "ਉਨ੍ਹਾਂ ਆਪਸ ਵਿੱਚ ਚੰਗੀ ਗੱਲਬਾਤ ਕੀਤੀ ਅਤੇ ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਢੁਕਵੇਂ ਉੱਤਰ ਦਿੱਤੇ। ਫਿਰ ਬਾਦਸ਼ਾਹ ਨੇ ਵੇਖਿਆ ਕਿ ਰੱਖੀ ਹੋਈ ਖਿੰਥਾ ਬਹੁਤ ਹਿੱਲਦੀ ਸੀ।",
+      "29": "ਉਹ ਕਦੇ ਇਧਰ ਉਧਰ ਸਰਕਦੀ, ਕਦੇ ਉੱਠ ਕੇ ਧਰਤੀ ਉੱਤੇ ਡਿੱਗਦੀ, ਕਦੇ ਸੁੰਗੜਦੀ ਤੇ ਪਸਰਦੀ, ਜਿਵੇਂ ਅੰਗੜਾਈ ਤੇ ਉਬਾਸੀ ਲੈਂਦੀ ਹੋਵੇ।",
+      "33": "ਹੈਰਾਨ ਹੋ ਕੇ ਬਾਦਸ਼ਾਹ ਨੇ ਪੁੱਛਿਆ ਕਿ ਖਿੰਥਾ ਹੇਠ ਕੀ ਛੱਡ ਆਏ ਹੋ ਜੋ ਇੰਨਾ ਬੇਚੈਨ ਹੋ ਕੇ ਇਧਰ ਉਧਰ ਹਿੱਲਦਾ ਹੈ।",
+      "37": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੇ ਪੁੱਤਰ ਨੇ ਕਿਹਾ ਕਿ ਦਰਵੇਸ਼ਾਂ ਦੇ ਖ਼ਿਆਲ ਉੱਚੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਭੇਤ ਲੱਭਣ ਦੀ ਥਾਂ ਜਿੰਨੀ ਸੇਵਾ ਬਣੇ ਕਰਨੀ ਚੰਗੀ ਹੈ।",
+      "39": "‘ਕੋਈ ਕਿਸੇ ਤਰ੍ਹਾਂ ਰਹਿੰਦਾ ਹੈ, ਕੋਈ ਕਿਸੇ ਤਰ੍ਹਾਂ, ਪਰ ਉਹ ਨਿੱਤ ਖ਼ੁਦਾ ਦੇ ਸਨਮੁਖ ਹੁੰਦੇ ਹਨ।’"
+    }
+  },
+  "30": {
+    "en": {
+      "1": "Jahangir asked again, ‘Kind sir, please show it to me.’",
+      "5": "‘I am amazed to see this cloak shaking. I cannot tell what is in it or whether it is suffering.’",
+      "9": "Sri Chand Ji then called what was in the cloak to come out and show the emperor its power.",
+      "13": "A violent fever lay in the cloak. When Guru Ji’s son called it, the fever seized Jahangir, drying his mouth and making him shake.",
+      "17": "His hair stood on end, his eyes reddened and a fierce pain burned through him. His head felt as if it would split, and he was as helpless as a dead man.",
+      "21": "Hands joined, he begged Sri Chand Ji to take away the painful fever immediately, fearing it would kill him, and acknowledged his power.",
+      "25": "At his plea, Guru Ji’s son ordered it back into the cloak. It left the emperor at once, and the cloak began shaking again.",
+      "29": "Sri Chand Ji told Jahangir that the fever had come for his own body, but he had left it behind to come and speak with him.",
+      "33": "‘Fever burns the body and makes it hard to listen or speak. I am leaving now and will take care of it.’ The emperor marvelled.",
+      "37": "The emperor brought offerings to bid him farewell. Sri Chand Ji left them there, took up his cloak and rode off on his attendant, dispelling the emperor’s doubts.",
+      "39": "Sri Chand Ji returned to his place and remained absorbed in the bliss of yoga."
+    },
+    "pa": {
+      "1": "ਜਹਾਂਗੀਰ ਨੇ ਫਿਰ ਆਖਿਆ, ‘ਹੇ ਕਿਰਪਾ ਦੇ ਖ਼ਜ਼ਾਨੇ, ਮੈਨੂੰ ਵਿਖਾਓ।’",
+      "5": "‘ਖਿੰਥਾ ਕੰਬਦੀ ਵੇਖ ਕੇ ਮੈਨੂੰ ਬੜਾ ਅਚੰਭਾ ਹੈ। ਸਮਝ ਨਹੀਂ ਆਉਂਦੀ ਕਿ ਇਸ ਦੇ ਅੰਦਰ ਕੀ ਹੈ ਤੇ ਕਿਸ ਦੁੱਖ ਵਿੱਚ ਹੈ।’",
+      "9": "ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਖਿੰਥਾ ਵਿੱਚ ਪਏ ਨੂੰ ਸੱਦਿਆ ਕਿ ਬਾਹਰ ਆ ਅਤੇ ਬਾਦਸ਼ਾਹ ਨੂੰ ਆਪਣਾ ਪ੍ਰਤਾਪ ਵਿਖਾ।",
+      "13": "ਖਿੰਥਾ ਵਿੱਚ ਭਾਰੀ ਬੁਖ਼ਾਰ ਸੀ। ਗੁਰੂ ਜੀ ਦੇ ਪੁੱਤਰ ਨੇ ਸੱਦਿਆ ਤਾਂ ਉਹ ਜਹਾਂਗੀਰ ਨੂੰ ਚੜ੍ਹ ਗਿਆ। ਉਸ ਦਾ ਮੂੰਹ ਸੁੱਕਿਆ ਤੇ ਕੰਬਣੀ ਵਧੀ।",
+      "17": "ਉਸ ਦੇ ਲੂੰ ਖੜ੍ਹੇ ਹੋਏ, ਅੱਖਾਂ ਲਾਲ ਹੋਈਆਂ, ਤਪਸ਼ ਤੇ ਪੀੜ ਵਧ ਗਈ। ਸਿਰ ਪਾਟਣ ਵਰਗਾ ਦਰਦ ਹੋਇਆ ਅਤੇ ਉਹ ਮੁਰਦੇ ਵਾਂਗ ਬੇਹਾਲ ਹੋ ਗਿਆ।",
+      "21": "ਉਸ ਨੇ ਹੱਥ ਜੋੜ ਆਖਿਆ ਕਿ ਹੁਣ ਨਾ ਵਿਖਾਓ, ਦੁਖਦਾਈ ਬੁਖ਼ਾਰ ਛੇਤੀ ਹਟਾਓ ਨਹੀਂ ਤਾਂ ਮੇਰੀ ਜਾਨ ਜਾਵੇਗੀ। ਤੁਸੀਂ ਹਰ ਤਰ੍ਹਾਂ ਸਮਰੱਥ ਹੋ।",
+      "25": "ਬੇਨਤੀ ਸੁਣ ਕੇ ਗੁਰੂ ਜੀ ਦੇ ਪੁੱਤਰ ਨੇ ਬੁਖ਼ਾਰ ਨੂੰ ਖਿੰਥਾ ਅੰਦਰ ਵੜਨ ਲਈ ਕਿਹਾ। ਉਹ ਬਾਦਸ਼ਾਹ ਤੋਂ ਝੱਟ ਉਤਰ ਗਿਆ ਤੇ ਖਿੰਥਾ ਫਿਰ ਹਿੱਲਣ ਲੱਗੀ।",
+      "29": "ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਜਹਾਂਗੀਰ ਨੂੰ ਦੱਸਿਆ ਕਿ ਬੁਖ਼ਾਰ ਉਨ੍ਹਾਂ ਦੇ ਸਰੀਰ ਲਈ ਆਇਆ ਸੀ। ਬਾਦਸ਼ਾਹ ਨਾਲ ਗੱਲ ਕਰਨ ਲਈ ਉਹ ਉਸ ਨੂੰ ਆਪਣੀ ਥਾਂ ਛੱਡ ਆਏ ਸਨ।",
+      "33": "‘ਬੁਖ਼ਾਰ ਨਾਲ ਦੇਹ ਸੜਦੀ ਹੈ ਅਤੇ ਸੁਣਨਾ ਬੋਲਣਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ। ਹੁਣ ਮੈਂ ਜਾਂਦਾ ਹਾਂ ਤੇ ਇਸ ਨੂੰ ਸੰਭਾਲ ਲਵਾਂਗਾ।’ ਬਾਦਸ਼ਾਹ ਹੈਰਾਨ ਹੋਇਆ।",
+      "37": "ਵਿਦਾਈ ਵੇਲੇ ਬਾਦਸ਼ਾਹ ਨੇ ਭੇਟਾਂ ਮੰਗਵਾਈਆਂ। ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਉਹ ਉੱਥੇ ਹੀ ਛੱਡੀਆਂ, ਖਿੰਥਾ ਲਈ ਅਤੇ ਸੇਵਕ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਤੁਰ ਗਏ। ਬਾਦਸ਼ਾਹ ਦੇ ਸੰਸੇ ਦੂਰ ਹੋ ਗਏ।",
+      "39": "ਸ੍ਰੀ ਚੰਦ ਜੀ ਆਪਣੇ ਥਾਂ ਆ ਬਿਰਾਜੇ ਅਤੇ ਜੋਗ ਦੇ ਰਸ ਵਿੱਚ ਮਗਨ ਰਹੇ।"
+    }
+  },
+  "31": {
+    "en": {
+      "1": "He remained in the world into the time of the Sixth Guru and reached a great age.",
+      "5": "Baba Gurditta Ji, son of Guru Hargobind Sahib Ji, came and bowed to him and made an earnest, loving request.",
+      "9": "Sri Chand Ji took his cap from his own head and placed it on Baba Gurditta Ji’s, appointing him to his position and giving him great distinction.",
+      "13": "Baba Gurditta Ji became eminent in every way. He had four leading disciples who devoted themselves to rigorous spiritual discipline.",
+      "15": "Balu Hasna, Phul, Gonda and Almast were the foremost Udasis. Many more ascetics followed.",
+      "19": "Through them the Udasi path became widely known and many took up austerities. Kavi Santokh Singh bows to both sons of Guru Nanak Sahib Ji.",
+      "21": "Here ends Ansu 6 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of Guru Nanak Sahib Ji’s sons."
+    },
+    "pa": {
+      "1": "ਉਹ ਛੇਵੀਂ ਪਾਤਸ਼ਾਹੀ ਤੱਕ ਜਗਤ ਵਿੱਚ ਰਹੇ ਅਤੇ ਲੰਮੀ ਉਮਰ ਪਾਈ।",
+      "5": "ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਪੁੱਤਰ ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਆਏ, ਸਿਰ ਨਿਵਾਇਆ ਅਤੇ ਬੜੇ ਭਾਵ ਨਾਲ ਬੇਨਤੀ ਕੀਤੀ।",
+      "9": "ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ ਆਪਣੇ ਸਿਰ ਦੀ ਟੋਪੀ ਲਾਹ ਕੇ ਆਪਣੇ ਹੱਥੀਂ ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਦੇ ਸੀਸ ਉੱਤੇ ਧਰੀ। ਉਨ੍ਹਾਂ ਨੂੰ ਆਪਣੀ ਥਾਂ ਥਾਪ ਕੇ ਵੱਡਾ ਪ੍ਰਤਾਪ ਬਖ਼ਸ਼ਿਆ।",
+      "13": "ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਹਰ ਤਰ੍ਹਾਂ ਵੱਡੇ ਹੋਏ। ਉਨ੍ਹਾਂ ਦੇ ਚਾਰ ਮੁੱਖ ਸਿੱਖ ਹੋਏ, ਜਿਨ੍ਹਾਂ ਨੇ ਬੈਠ ਕੇ ਬੜਾ ਤਪ ਕੀਤਾ।",
+      "15": "ਬਾਲੂ ਹਸਨਾ, ਫੂਲ, ਗੋਂਦਾ ਅਤੇ ਅਲਮਸਤ ਮੁੱਖ ਉਦਾਸੀ ਹੋਏ। ਪਿੱਛੋਂ ਹੋਰ ਵੀ ਅਨੇਕ ਸਾਧ ਹੋਏ।",
+      "19": "ਉਨ੍ਹਾਂ ਤੋਂ ਉਦਾਸੀ ਪੰਥ ਪ੍ਰਸਿੱਧ ਹੋਇਆ ਅਤੇ ਲੱਖਾਂ ਤਪ ਕਰਨ ਵਾਲੇ ਹੋਏ। ਕਵੀ ਸੰਤੋਖ ਸਿੰਘ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੇ ਦੋਹਾਂ ਪੁੱਤਰਾਂ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹੈ।",
+      "21": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਛੇਵਾਂ ਅੰਸੂ, ‘ਸ੍ਰੀ ਨਾਨਕ ਦੇ ਪੁੱਤਰਾਂ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "32": {
+    "en": {
+      "3": "Guru Nanak Sahib Ji was born in Bikrami 1526. He lived on earth for seventy years, showing grace to many of humble means.",
+      "7": "The world suffered in the fierce heat of craving. The Guru arose like the moon and soothed it. Those who held great power bowed before him.",
+      "11": "He delivered all those who possessed spiritual powers, whose brilliance faded like stars at sunrise. The account places his departure in the autumn month of Assu, Bikrami 1596.",
+      "15": "On the tenth day of the waning moon, during the ancestral observances, the Guru went bodily to the heavenly abode. He had founded Kartarpur on the lovely bank of the Ravi.",
+      "19": "The Guru’s clothes were cremated and a memorial became known as the Dehura. Guru Angad Dev Ji sat on the Guru’s seat and wore other robes like a sovereign.",
+      "23": "Pheru of the Tehan family was virtuous, gentle and pure. His devoted wife was Daya Kaur, whose good deeds knew no bounds.",
+      "27": "They lived in the village of Hari Ke and remembered the Divine day and night. Guru Angad Dev Ji was born to them. Their merits are beyond describing.",
+      "31": "The account dates the birth of Pheru’s son at Hari Ke to Bikrami 1567. He later settled elsewhere and became one in purpose with the Guru.",
+      "35": "He took refuge with Guru Nanak Sahib Ji and served well. The poet recalls the Guru’s words inviting one who longs for the game of love to come with head on palm.",
+      "39": "He lived up to those words, won the Guru’s pleasure and received the Guruship. He kept his powers hidden and bore the unbearable with the earth’s patience."
+    },
+    "pa": {
+      "3": "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੫੨੬ ਵਿੱਚ ਜਨਮੇ। ਧਰਤੀ ਉੱਤੇ ਸੱਤਰ ਸਾਲ ਰਹੇ ਅਤੇ ਅਨੇਕ ਗ਼ਰੀਬਾਂ ਨੂੰ ਨਿਵਾਜਿਆ।",
+      "7": "ਸੰਸਾਰ ਦੇ ਜੀਵ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਤਿੱਖੀ ਧੁੱਪ ਵਿੱਚ ਦੁਖੀ ਸਨ। ਗੁਰੂ ਜੀ ਚੰਦ ਵਾਂਗ ਪ੍ਰਗਟ ਹੋ ਕੇ ਠੰਢ ਪਾਉਣ ਲੱਗੇ ਅਤੇ ਵੱਡੀਆਂ ਸ਼ਕਤੀਆਂ ਵਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਅੱਗੇ ਨਿਮਾਣੇ ਹੋਏ।",
+      "11": "ਉਨ੍ਹਾਂ ਨੇ ਸ਼ਕਤੀਆਂ ਵਾਲੇ ਸਾਰੇ ਮਨੁੱਖਾਂ ਦਾ ਉਧਾਰ ਕੀਤਾ। ਗੁਰੂ ਜੀ ਪ੍ਰਗਟ ਹੋਏ ਤਾਂ ਉਨ੍ਹਾਂ ਦਾ ਤੇਜ ਸੂਰਜ ਚੜ੍ਹਨ ਵੇਲੇ ਤਾਰਿਆਂ ਵਾਂਗ ਛਿਪ ਗਿਆ। ਕਥਾ ਉਨ੍ਹਾਂ ਦੇ ਜੋਤੀ ਜੋਤਿ ਸਮਾਉਣ ਦਾ ਸਮਾਂ ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੫੯੬ ਵਿੱਚ ਪਤਝੜ ਦਾ ਅੱਸੂ ਮਹੀਨਾ ਦੱਸਦੀ ਹੈ।",
+      "15": "ਪਿਤਰਾਂ ਦੇ ਦਿਨਾਂ ਵਿੱਚ ਹਨੇਰੇ ਪੱਖ ਦੀ ਦਸਮੀ ਨੂੰ ਗੁਰੂ ਜੀ ਦੇਹ ਸਮੇਤ ਪਰਮ ਧਾਮ ਗਏ। ਉਨ੍ਹਾਂ ਨੇ ਰਾਵੀ ਦੇ ਸੋਹਣੇ ਕੰਢੇ ਕਰਤਾਰਪੁਰ ਵਸਾਇਆ ਸੀ।",
+      "19": "ਗੁਰੂ ਜੀ ਦੇ ਬਸਤਰਾਂ ਦਾ ਸਸਕਾਰ ਕੀਤਾ ਗਿਆ ਅਤੇ ਉੱਥੇ ਦੇਹੁਰਾ ਪ੍ਰਸਿੱਧ ਹੋਇਆ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਗੁਰਗੱਦੀ ਉੱਤੇ ਬਿਰਾਜੇ ਅਤੇ ਪਾਤਸ਼ਾਹ ਵਾਂਗ ਹੋਰ ਪੁਸ਼ਾਕ ਪਹਿਨੀ।",
+      "23": "ਤੇਹਣ ਕੁਲ ਦੇ ਫੇਰੂ ਜੀ ਨੇਕ, ਸੁਸ਼ੀਲ ਤੇ ਪਵਿੱਤਰ ਸਨ। ਉਨ੍ਹਾਂ ਦੀ ਸਾਧਵੀ ਪਤਨੀ ਦਇਆ ਕੌਰ ਜੀ ਸਨ, ਜਿਨ੍ਹਾਂ ਦੇ ਸੁਕਰਮਾਂ ਦੀ ਹੱਦ ਨਹੀਂ ਸੀ।",
+      "27": "ਉਹ ਹਰੀਕੇ ਪਿੰਡ ਵੱਸਦੇ ਅਤੇ ਦਿਨ ਰਾਤ ਹਰਿ ਨੂੰ ਸਿਮਰਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਘਰ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਜਨਮੇ। ਉਨ੍ਹਾਂ ਦੀ ਮਹਿਮਾ ਕਿੱਥੋਂ ਤੱਕ ਕਹੀਏ?",
+      "31": "ਕਥਾ ਫੇਰੂ ਜੀ ਦੇ ਪੁੱਤਰ ਦਾ ਜਨਮ ਹਰੀਕੇ ਪਿੰਡ ਵਿੱਚ ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੫੬੭ ਦੱਸਦੀ ਹੈ। ਪਿੱਛੋਂ ਉਹ ਹੋਰ ਥਾਂ ਵੱਸੇ ਅਤੇ ਗੁਰੂ ਜੀ ਨਾਲ ਇੱਕ ਮਨ ਹੋ ਗਏ।",
+      "35": "ਉਹ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੀ ਸ਼ਰਨ ਆਏ ਅਤੇ ਚੰਗੀ ਸੇਵਾ ਕੀਤੀ। ਕਵੀ ਗੁਰੂ ਜੀ ਦੇ ਬਚਨ ਚੇਤੇ ਕਰਦਾ ਹੈ ਕਿ ਪ੍ਰੇਮ ਦੀ ਖੇਡ ਖੇਡਣੀ ਹੈ ਤਾਂ ਸੀਸ ਤਲੀ ਉੱਤੇ ਧਰ ਕੇ ਮੇਰੀ ਗਲੀ ਆਓ।",
+      "39": "ਉਨ੍ਹਾਂ ਇਹ ਬਚਨ ਸਫਲ ਕੀਤੇ, ਗੁਰੂ ਜੀ ਨੂੰ ਰਿਝਾਇਆ ਤੇ ਗੁਰਿਆਈ ਪਾਈ। ਸ਼ਕਤੀ ਦਾ ਪ੍ਰਗਟਾਵਾ ਨਾ ਕੀਤਾ ਅਤੇ ਧਰਤੀ ਵਰਗੇ ਧੀਰਜ ਨਾਲ ਅਸਹਿ ਨੂੰ ਸਹਾਰਿਆ।"
+    }
+  },
+  "33": {
+    "en": {
+      "3": "Who could describe Guru Angad Dev Ji’s virtues? Even Sarasvati and Shesha fall silent. His devoted wife Khivi Ji bore him two sons.",
+      "7": "The sons were Dasu and Datu, with wisdom firmly rooted in their hearts. The Guru occupied the Guru’s seat for twelve years, six months and nine days.",
+      "11": "On the fourth day of the waxing moon in Chet, Bikrami 1609, Guru Angad Dev Ji departed for the heavenly abode and seated Guru Amar Das Ji on the throne.",
+      "13": "At Khadur he sheltered in a weaver’s house. The poet says the karir tree whose peg caught his foot could still be seen standing.",
+      "17": "Tejo Mall lived in the village of Basarke. His wife Roop Kaur had undertaken great spiritual discipline.",
+      "21": "Its fruit appeared in the birth of a virtuous son, Guru Amar Das Ji, the abode of steadfast knowledge of the Divine.",
+      "25": "The manner in which he served Guru Angad Dev Ji fills the listener with wonder. He undertook this service at the age of seventy-two.",
+      "29": "He served twelve years, with no wavering or resentment. At eighty-four he received the Guruship and was seated as Guru of the world.",
+      "33": "He made himself manifest and pledged that as long as he remained in the world, parents would not have to witness their children’s deaths.",
+      "37": "As Delhi had twenty-two nobles, the Guru appointed twenty-two Sikhs to the manjis. His virtues are as countless as waves of water or specks of dust.",
+      "39": "His wife was Ramo Ji, whose heart was devoted to her husband."
+    },
+    "pa": {
+      "3": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਗੁਣ ਕੌਣ ਕਹਿ ਸਕਦਾ ਹੈ? ਸਰਸਵਤੀ ਤੇ ਸ਼ੇਸ਼ ਵੀ ਚੁੱਪ ਰਹਿ ਜਾਂਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਪਤਨੀ ਮਾਤਾ ਖੀਵੀ ਜੀ ਤੋਂ ਦੋ ਪੁੱਤਰ ਹੋਏ।",
+      "7": "ਪੁੱਤਰ ਦਾਸੂ ਤੇ ਦਾਤੂ ਸਨ, ਜਿਨ੍ਹਾਂ ਦੇ ਹਿਰਦਿਆਂ ਵਿੱਚ ਗਿਆਨ ਦ੍ਰਿੜ੍ਹ ਸੀ। ਗੁਰੂ ਜੀ ਬਾਰਾਂ ਵਰ੍ਹੇ, ਛੇ ਮਹੀਨੇ ਅਤੇ ਨੌਂ ਦਿਨ ਗੁਰਗੱਦੀ ਉੱਤੇ ਬਿਰਾਜੇ।",
+      "11": "ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੬੦੯ ਵਿੱਚ ਚੇਤ ਸੁਦੀ ਚੌਥ ਨੂੰ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇਹ ਤਿਆਗ ਕੇ ਪਰਮ ਧਾਮ ਗਏ ਅਤੇ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਇਆ।",
+      "13": "ਖਡੂਰ ਵਿੱਚ ਉਹ ਜੁਲਾਹੇ ਦੇ ਘਰ ਠਹਿਰੇ। ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਜਿਸ ਕਰੀਰ ਦੇ ਕਿੱਲ ਨਾਲ ਉਨ੍ਹਾਂ ਦਾ ਪੈਰ ਅੜਿਆ, ਉਹ ਰੁੱਖ ਅਜੇ ਵੀ ਖੜ੍ਹਾ ਸੀ।",
+      "17": "ਤੇਜੋ ਮੱਲ ਜੀ ਬਾਸਰਕੇ ਨਾਂ ਦੇ ਪਿੰਡ ਵਿੱਚ ਵੱਸਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਦੀ ਪਤਨੀ ਰੂਪ ਕੌਰ ਜੀ ਨੇ ਵੱਡੀ ਤਪੱਸਿਆ ਕੀਤੀ ਸੀ।",
+      "21": "ਉਸ ਦਾ ਫਲ ਗੁਣਾਂ ਨਾਲ ਭਰੇ ਪੁੱਤਰ ਦੇ ਜਨਮ ਵਿੱਚ ਪ੍ਰਗਟ ਹੋਇਆ। ਉਹ ਬ੍ਰਹਮ-ਗਿਆਨ ਵਿੱਚ ਅਡੋਲ ਰਹਿਣ ਵਾਲੇ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਸਨ।",
+      "25": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੀ ਜਿਸ ਤਰ੍ਹਾਂ ਉਨ੍ਹਾਂ ਸੇਵਾ ਕੀਤੀ, ਉਹ ਸੁਣ ਕੇ ਅਚੰਭਾ ਹੁੰਦਾ ਹੈ। ਬਹੱਤਰ ਵਰ੍ਹਿਆਂ ਦੀ ਉਮਰ ਵਿੱਚ ਉਨ੍ਹਾਂ ਇਹ ਸੇਵਾ ਲਈ।",
+      "29": "ਉਨ੍ਹਾਂ ਬਾਰਾਂ ਸਾਲ ਸੇਵਾ ਕੀਤੀ। ਮਨ ਕਦੇ ਨਾ ਮੁੜਿਆ ਅਤੇ ਨਾ ਦੁਖੀ ਹੋਇਆ। ਚੁਰਾਸੀ ਵਰ੍ਹਿਆਂ ਦੀ ਉਮਰ ਵਿੱਚ ਜਗਤ ਦੀ ਗੁਰਿਆਈ ਦੇ ਤਖ਼ਤ ਉੱਤੇ ਬਿਰਾਜੇ।",
+      "33": "ਉਨ੍ਹਾਂ ਆਪਣਾ ਆਪ ਪ੍ਰਗਟ ਕੀਤਾ ਅਤੇ ਬਚਨ ਦਿੱਤਾ ਕਿ ਜਦ ਤੱਕ ਮੇਰੀ ਦੇਹ ਜਗਤ ਵਿੱਚ ਹੈ, ਮਾਪੇ ਆਪਣੀ ਸੰਤਾਨ ਦੀ ਮੌਤ ਨਹੀਂ ਵੇਖਣਗੇ।",
+      "37": "ਜਿਵੇਂ ਦਿੱਲੀ ਵਿੱਚ ਬਾਈ ਉਮਰਾਵ ਸਨ, ਗੁਰੂ ਜੀ ਨੇ ਬਾਈ ਸਿੱਖਾਂ ਨੂੰ ਮੰਜੀਆਂ ਉੱਤੇ ਬਿਠਾਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਗੁਣ ਪਾਣੀ ਦੀਆਂ ਲਹਿਰਾਂ ਜਾਂ ਧੂੜ ਦੇ ਕਣਾਂ ਵਾਂਗ ਅਣਗਿਣਤ ਹਨ।",
+      "39": "ਉਨ੍ਹਾਂ ਦੀ ਪਤਨੀ ਰਾਮੋ ਜੀ ਸਨ, ਜਿਨ੍ਹਾਂ ਦੇ ਹਿਰਦੇ ਵਿੱਚ ਪਤੀ ਲਈ ਨਿਸ਼ਠਾ ਵੱਸਦੀ ਸੀ।"
+    }
+  },
+  "34": {
+    "en": {
+      "1": "Ramo Ji bore two sons named Mohan and Mohri.",
+      "5": "A daughter named Bhani was born, with fortune beyond compare, for her father was acknowledged as Guru of the world.",
+      "9": "Her husband then received the Guruship and delivered multitudes. Her son too became Guru of the world and his praise shone in every direction.",
+      "13": "Thus Bhani Ji’s good fortune and name became known everywhere. Guru Amar Das Ji’s elder son Mohan could not be beguiled even by celestial women.",
+      "17": "Mohan went bareheaded, absorbed in the spirit. The truth of conscious being was firm in his heart. Sometimes he ate from his cupped hands and lived alone upstairs.",
+      "21": "He bowed before no one, holding firmly the awareness ‘I am Brahm.’ His younger brother Mohri was discerning and respectfully obeyed their father’s words.",
+      "23": "To do good to others, Mohri Ji went foremost in helping the whole congregation cross the world-ocean.",
+      "27": "Guru Amar Das Ji remained on the Guru’s seat for twenty-two years, five months and eleven days, giving the gathered people the joy of wisdom.",
+      "31": "In Bikrami 1631, on the full moon of Bhadon, he cast off his body and departed for the heavenly abode. He had delivered many fallen people like us.",
+      "35": "The poet counts his age as a hundred and six years and another six. He joyfully passed on the Guruship and seated Guru Ram Das Ji on the throne.",
+      "39": "Hari Das, a Khatri of Lahore, was gentle and full of virtue. His wife Khem Kuir cared for him lovingly and faithfully."
+    },
+    "pa": {
+      "1": "ਮਾਤਾ ਰਾਮੋ ਜੀ ਤੋਂ ਦੋ ਪੁੱਤਰ ਮੋਹਨ ਤੇ ਮੋਹਰੀ ਹੋਏ।",
+      "5": "ਉਨ੍ਹਾਂ ਦੇ ਘਰ ਭਾਨੀ ਜੀ ਨਾਮ ਦੀ ਧੀ ਹੋਈ। ਉਨ੍ਹਾਂ ਦੇ ਭਾਗ ਬੇਮਿਸਾਲ ਸਨ ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਦੇ ਪਿਤਾ ਨੂੰ ਜਗਤ ਨੇ ਗੁਰੂ ਮੰਨਿਆ।",
+      "9": "ਪਿੱਛੋਂ ਉਨ੍ਹਾਂ ਦੇ ਪਤੀ ਨੂੰ ਗੁਰਿਆਈ ਮਿਲੀ ਅਤੇ ਉਨ੍ਹਾਂ ਅਨੇਕ ਮਨੁੱਖ ਤਾਰੇ। ਫਿਰ ਪੁੱਤਰ ਵੀ ਜਗਤ ਦੇ ਗੁਰੂ ਹੋਏ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਜਸ ਦਸੀਂ ਪਾਸੀਂ ਚਮਕਿਆ।",
+      "13": "ਇਸ ਤਰ੍ਹਾਂ ਭਾਨੀ ਜੀ ਵੱਡੇ ਭਾਗਾਂ ਵਾਲੇ ਹੋਏ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਨਾਮ ਜਗਤ ਵਿੱਚ ਫੈਲਿਆ। ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਵੱਡੇ ਪੁੱਤਰ ਮੋਹਨ ਨੂੰ ਦੇਵਤਿਆਂ ਦੀਆਂ ਇਸਤਰੀਆਂ ਵੀ ਮੋਹ ਨਾ ਸਕੀਆਂ।",
+      "17": "ਮੋਹਨ ਜੀ ਉਨਮੱਤ ਬਿਰਤੀ ਵਿੱਚ ਨੰਗੇ ਸਿਰ ਰਹਿੰਦੇ। ਹਿਰਦੇ ਵਿੱਚ ਸਤਿ-ਚੇਤਨ ਦਾ ਗਿਆਨ ਪੱਕਾ ਸੀ। ਕਦੇ ਦੋਹਾਂ ਹੱਥਾਂ ਨਾਲ ਭੋਜਨ ਕਰਦੇ ਤੇ ਚੁਬਾਰੇ ਵਿੱਚ ਇਕਾਂਤ ਰਹਿੰਦੇ।",
+      "21": "ਉਹ ਕਿਸੇ ਅੱਗੇ ਨਾ ਝੁਕਦੇ ਅਤੇ ਹਿਰਦੇ ਵਿੱਚ ‘ਮੈਂ ਬ੍ਰਹਮ ਹਾਂ’ ਦਾ ਗਿਆਨ ਦ੍ਰਿੜ੍ਹ ਸੀ। ਛੋਟੇ ਭਰਾ ਮੋਹਰੀ ਜੀ ਸੂਝਵਾਨ ਸਨ ਅਤੇ ਪਿਤਾ ਦੇ ਬਚਨ ਆਦਰ ਨਾਲ ਮੰਨਦੇ ਸਨ।",
+      "23": "ਮੋਹਰੀ ਜੀ ਨੇ ਵੱਡਾ ਉਪਕਾਰ ਕਰਨ ਦਾ ਧਿਆਨ ਧਾਰਿਆ ਅਤੇ ਸਾਰੀ ਸੰਗਤ ਨੂੰ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਤੋਂ ਤਾਰਨ ਵਿੱਚ ਮੋਹਰੀ ਬਣੇ।",
+      "27": "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਬਾਈ ਵਰ੍ਹੇ, ਪੰਜ ਮਹੀਨੇ ਤੇ ਗਿਆਰਾਂ ਦਿਨ ਗੁਰਗੱਦੀ ਉੱਤੇ ਬਿਰਾਜੇ। ਉਨ੍ਹਾਂ ਸੰਗਤ ਦੇ ਹਿਰਦਿਆਂ ਵਿੱਚ ਗਿਆਨ ਦੀ ਖ਼ੁਸ਼ੀ ਪਾਈ।",
+      "31": "ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੬੩੧ ਵਿੱਚ ਭਾਦੋਂ ਦੀ ਪੂਰਨਮਾਸ਼ੀ ਨੂੰ ਉਹ ਦੇਹ ਤਿਆਗ ਕੇ ਪਰਮ ਧਾਮ ਗਏ। ਉਨ੍ਹਾਂ ਸਾਡੇ ਵਰਗੇ ਬਹੁਤ ਪਤਿਤਾਂ ਦਾ ਉਧਾਰ ਕੀਤਾ।",
+      "35": "ਕਵੀ ਉਮਰ ਇੱਕ ਸੌ ਛੇ ਸਾਲ ਅਤੇ ਛੇ ਸਾਲ ਹੋਰ ਦੱਸਦਾ ਹੈ। ਗੁਰੂ ਜੀ ਨੇ ਪ੍ਰਸੰਨ ਹੋ ਕੇ ਗੁਰਿਆਈ ਬਖ਼ਸ਼ੀ ਅਤੇ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਇਆ।",
+      "39": "ਲਾਹੌਰ ਦੇ ਖੱਤਰੀ ਹਰਿ ਦਾਸ ਜੀ ਸੁਸ਼ੀਲ ਤੇ ਸੁਕਰਮਾਂ ਦੀ ਰਾਸ ਸਨ। ਉਨ੍ਹਾਂ ਦੀ ਪਤਨੀ ਖੇਮ ਕੁਇਰ ਜੀ ਪਿਆਰ ਅਤੇ ਨਿਸ਼ਠਾ ਨਾਲ ਗ੍ਰਿਹਸਤ ਨਿਭਾਉਂਦੇ ਸਨ।"
+    }
+  },
+  "35": {
+    "en": {
+      "3": "They had a son, Guru Ram Das Ji, the moon of his family. Bhani Ji, the virtuous daughter of the Guru, was an ornament of the Bhalla family.",
+      "7": "She married this distinguished son of the Sodhi line and wished to remain close to her father. They lived day and night in the renowned town of Goindwal.",
+      "11": "They had three sons, Guru Arjan Dev Ji, the eldest Prithi Chand, and Mahadev, who was grave, patient and gentle.",
+      "15": "Guru Ram Das Ji was dear to the world and adorned the throne with many virtues. The poet gives his tenure as six years, eleven months and eighteen days.",
+      "19": "While he was on the Guru’s seat, many servants attained liberation. The account dates the compassionate Guru’s departure to Bhadon Sudi 3, Bikrami 1638.",
+      "23": "Guru Ram Das Ji left his body and went to the heavenly abode, having seated Guru Arjan Dev Ji on the throne. The Guruship continued in the Sodhi line through the Tenth Guru.",
+      "27": "When the Fifth Guru was installed, the nectar-filled pool was built and the volume of Granth Sahib was compiled. All may find liberation by reading it.",
+      "31": "He married Mata Ganga Ji, who embodied the virtues of a devoted wife. Their son Guru Hargobind Sahib Ji was the moon of the lineage and a great archer.",
+      "35": "Guru Arjan Dev Ji was steadfast, the banner of dharma, and his praise spread everywhere like that of the archer Arjuna. Through noble deeds and the spread of devotion he guided many across.",
+      "39": "The poet says the Guru remained in the body for twenty-four years, nine months and one day after receiving the Guruship, and then chose to depart for Sach Khand."
+    },
+    "pa": {
+      "3": "ਉਨ੍ਹਾਂ ਦੇ ਘਰ ਪੁੱਤਰ ਸ੍ਰੀ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਜਨਮੇ, ਜੋ ਆਪਣੇ ਕੁਲ ਦੇ ਚੰਦ ਸਨ। ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੀ ਨਿਰਦੋਸ਼ ਧੀ ਭਾਨੀ ਜੀ ਭੱਲਾ ਕੁਲ ਦਾ ਗਹਿਣਾ ਸਨ।",
+      "7": "ਭਾਨੀ ਜੀ ਦਾ ਵਿਆਹ ਸੋਢੀ ਕੁਲ ਦੇ ਇਸ ਚੰਦ ਨਾਲ ਹੋਇਆ। ਉਹ ਪਿਤਾ ਦੇ ਕੋਲ ਰਹਿਣਾ ਬਹੁਤ ਚਾਹੁੰਦੇ ਸਨ ਅਤੇ ਪ੍ਰਸਿੱਧ ਗੋਇੰਦਵਾਲ ਵਿੱਚ ਦਿਨ ਰਾਤ ਬਿਤਾਏ।",
+      "11": "ਉਨ੍ਹਾਂ ਦੇ ਤਿੰਨ ਪੁੱਤਰ ਹੋਏ। ਸ੍ਰੀ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ, ਸਭ ਤੋਂ ਵੱਡੇ ਪ੍ਰਿਥੀ ਚੰਦ ਅਤੇ ਗੰਭੀਰ, ਧੀਰਜਵਾਨ ਤੇ ਸੋਹਣੇ ਮਹਾਂਦੇਵ ਜੀ।",
+      "15": "ਸ੍ਰੀ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਜਗਤ ਨੂੰ ਪਿਆਰੇ ਸਨ ਅਤੇ ਅਨੇਕ ਗੁਣਾਂ ਨਾਲ ਤਖ਼ਤ ਨੂੰ ਸੋਭਾ ਦਿੱਤੀ। ਕਵੀ ਗੁਰਿਆਈ ਦਾ ਸਮਾਂ ਛੇ ਸਾਲ, ਗਿਆਰਾਂ ਮਹੀਨੇ ਤੇ ਅਠਾਰਾਂ ਦਿਨ ਦੱਸਦਾ ਹੈ।",
+      "19": "ਉਨ੍ਹਾਂ ਦੇ ਗੁਰਗੱਦੀ ਉੱਤੇ ਰਹਿੰਦਿਆਂ ਅਨੇਕ ਸੇਵਕਾਂ ਨੇ ਗਤੀ ਪਾਈ। ਕਥਾ ਦਿਆਲੂ ਗੁਰੂ ਜੀ ਦੀ ਵਿਦਾਈ ਬਿਕ੍ਰਮੀ ੧੬੩੮ ਵਿੱਚ ਭਾਦੋਂ ਸੁਦੀ ਤੀਜ ਦੱਸਦੀ ਹੈ।",
+      "23": "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦੇਹ ਤਿਆਗ ਕੇ ਪਰਮ ਧਾਮ ਗਏ ਅਤੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਇਆ। ਗੁਰਿਆਈ ਸੋਢੀ ਕੁਲ ਵਿੱਚ ਦਸਵੇਂ ਗੁਰੂ ਤੱਕ ਚੱਲੀ।",
+      "27": "ਪੰਜਵੇਂ ਪਾਤਸ਼ਾਹ ਬਿਰਾਜੇ ਤਾਂ ਅੰਮ੍ਰਿਤ ਦਾ ਸਰੋਵਰ ਬਣਾਇਆ ਗਿਆ ਅਤੇ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਬੀੜ ਤਿਆਰ ਹੋਈ। ਇਸ ਨੂੰ ਪੜ੍ਹ ਕੇ ਹਰ ਕੋਈ ਗਤੀ ਪਾ ਸਕਦਾ ਹੈ।",
+      "31": "ਉਨ੍ਹਾਂ ਦਾ ਵਿਆਹ ਮਾਤਾ ਗੰਗਾ ਜੀ ਨਾਲ ਹੋਇਆ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਾਧਵੀ ਦੇ ਸਾਰੇ ਗੁਣ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਕੁਲ ਦੇ ਚੰਦ ਅਤੇ ਵੱਡੇ ਧਨੁਖਧਾਰੀ ਹੋਏ।",
+      "35": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਧੀਰਜਵਾਨ ਅਤੇ ਧਰਮ ਦਾ ਝੰਡਾ ਸਨ। ਉਨ੍ਹਾਂ ਦਾ ਜਸ ਜੋਧੇ ਅਰਜੁਨ ਵਾਂਗ ਸਭ ਥਾਂ ਫੈਲਿਆ। ਉਨ੍ਹਾਂ ਨੇ ਉੱਤਮ ਕਰਤੱਬ ਕਰ ਕੇ ਤੇ ਭਗਤੀ ਫੈਲਾ ਕੇ ਅਨੇਕਾਂ ਨੂੰ ਤਾਰਿਆ।",
+      "39": "ਕਵੀ ਮੁਤਾਬਕ ਗੁਰਿਆਈ ਪਾ ਕੇ ਗੁਰੂ ਜੀ ਚੌਵੀ ਸਾਲ, ਨੌਂ ਮਹੀਨੇ ਤੇ ਇੱਕ ਦਿਨ ਦੇਹ ਵਿੱਚ ਰਹੇ। ਫਿਰ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਸੱਚਖੰਡ ਨੂੰ ਗਏ।"
+    }
+  },
+  "36": {
+    "en": {
+      "3": "In Bikrami 1663, on the fourth waxing day of Jeth, the Guru departed for the heavenly abode.",
+      "5": "Here ends Ansu 7 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of the Guru’s succession."
+    },
+    "pa": {
+      "3": "ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੬੬੩ ਵਿੱਚ ਜੇਠ ਸੁਦੀ ਚੌਥ ਨੂੰ ਗੁਰੂ ਜੀ ਪਰਮ ਧਾਮ ਨੂੰ ਗਏ।",
+      "5": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਸੱਤਵਾਂ ਅੰਸੂ, ‘ਗੁਰੂ ਪਰਨਾਲੀ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "37": {
+    "en": {
+      "3": "Guru Hargobind Sahib Ji then received the Guruship and held both spiritual and temporal authority. Born in Wadali, he was strong and tall.",
+      "7": "He married three virtuous women, Damodari, Marwahi and Nanaki. The poet finds much joy in remembering them.",
+      "11": "They bore five sons. The eldest was Baba Gurditta Ji, followed by Suraj Mal, Ani Rai and Atal Rai. Their hearts held knowledge of the Divine.",
+      "15": "The fifth son was Tegh Bahadur Ji, whom his father seated near him with honour. Lion-like Guru Hargobind Sahib Ji took up his sword and struck down enemy troops.",
+      "19": "He set his servants’ affairs right and spread his renown in the world. The poet gives his time on the Guru’s seat as thirty-one years, ten months and six days.",
+      "23": "On Chet Sudi 5, Bikrami 1695, the compassionate Guru departed for Sach Khand, having seated Guru Har Rai Sahib Ji on the throne.",
+      "27": "Baba Gurditta Ji married the peerless Neti. They had two sons, Har Rai and Dhir Mal.",
+      "31": "The grandson received the Guruship from his grandfather and stood as a pillar of spiritual and worldly life. Guru Har Rai Sahib Ji was born at Kiratpur.",
+      "35": "He blessed many servants, raising paupers to the dignity of kings. The poet names eight wives, beginning with Kishan Kuir and Kot Kalyani.",
+      "39": "The other names are Tokhi, Anokhi, Ram Kuir and Ladiki, with Prem Kumari seventh and Chand Kuir eighth."
+    },
+    "pa": {
+      "3": "ਫਿਰ ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਗੁਰੂ ਹੋਏ ਅਤੇ ਪੀਰੀ ਤੇ ਮੀਰੀ ਦੋਵੇਂ ਧਾਰੀਆਂ। ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ ਵਡਾਲੀ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ ਅਤੇ ਉਹ ਵੱਡੇ ਬਲਵਾਨ ਤੇ ਉੱਚੇ ਕੱਦ ਵਾਲੇ ਸਨ।",
+      "7": "ਉਨ੍ਹਾਂ ਦੀਆਂ ਤਿੰਨ ਸੁਸ਼ੀਲ ਮਹਿਲਾਂ ਮਾਤਾ ਦਮੋਦਰੀ, ਮਾਤਾ ਮਰਵਾਹੀ ਤੇ ਮਾਤਾ ਨਾਨਕੀ ਜੀ ਸਨ। ਕਵੀ ਉਨ੍ਹਾਂ ਨੂੰ ਸਿਮਰ ਕੇ ਬਹੁਤ ਆਨੰਦ ਮਾਣਦਾ ਹੈ।",
+      "11": "ਉਨ੍ਹਾਂ ਤੋਂ ਪੰਜ ਪੁੱਤਰ ਹੋਏ। ਸਭ ਤੋਂ ਵੱਡੇ ਬਾਬਾ ਗੁਰਦਿੱਤਾ, ਫਿਰ ਸੂਰਜ ਮਲ, ਅਨੀ ਰਾਇ ਅਤੇ ਅਟਲ ਰਾਇ। ਉਨ੍ਹਾਂ ਸਭ ਦੇ ਮਨ ਵਿੱਚ ਬ੍ਰਹਮ-ਗਿਆਨ ਸੀ।",
+      "15": "ਪੰਜਵੇਂ ਪੁੱਤਰ ਸ੍ਰੀ ਤੇਗ ਬਹਾਦਰ ਜੀ ਸਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਿਤਾ ਜੀ ਆਦਰ ਨਾਲ ਕੋਲ ਬਿਠਾਉਂਦੇ। ਸ਼ੇਰ ਵਰਗੇ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਤਲਵਾਰ ਫੜ ਕੇ ਵੈਰੀ ਸਿਪਾਹੀਆਂ ਨੂੰ ਮਾਰਿਆ।",
+      "19": "ਉਨ੍ਹਾਂ ਆਪਣੇ ਸੇਵਕਾਂ ਦੇ ਕੰਮ ਸਵਾਰੇ ਅਤੇ ਜਗਤ ਵਿੱਚ ਕੀਰਤੀ ਫੈਲਾਈ। ਕਵੀ ਗੁਰਿਆਈ ਦਾ ਸਮਾਂ ਇਕੱਤੀ ਸਾਲ, ਦਸ ਮਹੀਨੇ ਤੇ ਛੇ ਦਿਨ ਦੱਸਦਾ ਹੈ।",
+      "23": "ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੬੯੫ ਵਿੱਚ ਚੇਤ ਸੁਦੀ ਪੰਚਮੀ ਨੂੰ ਕਿਰਪਾਲੂ ਗੁਰੂ ਜੀ ਸੱਚਖੰਡ ਗਏ ਅਤੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਸਾਹਿਬ ਜੀ ਨੂੰ ਤਖ਼ਤ ਉੱਤੇ ਬਿਠਾਇਆ।",
+      "27": "ਬਾਬਾ ਗੁਰਦਿੱਤਾ ਜੀ ਦਾ ਵਿਆਹ ਸੋਹਣੇ ਗੁਣਾਂ ਵਾਲੇ ਨੇਤੀ ਜੀ ਨਾਲ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਦੋ ਪੁੱਤਰ ਹਰਿ ਰਾਇ ਅਤੇ ਧੀਰ ਮਲ ਹੋਏ।",
+      "31": "ਪੋਤਰੇ ਨੂੰ ਦਾਦਾ ਜੀ ਤੋਂ ਗੁਰਿਆਈ ਮਿਲੀ ਅਤੇ ਉਹ ਦੀਨ ਤੇ ਦੁਨੀਆ ਦਾ ਭਾਰ ਚੁੱਕਣ ਵਾਲੇ ਥੰਮ੍ਹ ਬਣੇ। ਗੁਰੂ ਹਰਿ ਰਾਇ ਸਾਹਿਬ ਜੀ ਦਾ ਜਨਮ ਕੀਰਤਪੁਰ ਵਿੱਚ ਹੋਇਆ ਸੀ।",
+      "35": "ਉਨ੍ਹਾਂ ਕਈ ਸੇਵਕਾਂ ਉੱਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਕੀਤੀ ਅਤੇ ਕੰਗਾਲਾਂ ਨੂੰ ਰਾਜੇ ਬਣਾ ਦਿੱਤਾ। ਕਵੀ ਅੱਠ ਮਹਿਲਾਂ ਦੇ ਨਾਮ ਦੱਸਦਾ ਹੈ, ਪਹਿਲਾਂ ਕਿਸ਼ਨ ਕੁਇਰ ਤੇ ਕੋਟ ਕੱਲਿਆਣੀ।",
+      "39": "ਅਗਲੇ ਨਾਮ ਤੋਖੀ, ਅਨੋਖੀ, ਰਾਮ ਕੁਇਰ ਤੇ ਲਾਡੀਕੀ ਹਨ। ਸੱਤਵੇਂ ਪ੍ਰੇਮ ਕੁਮਾਰੀ ਅਤੇ ਅੱਠਵੇਂ ਚੰਦ ਕੁਇਰ ਜੀ ਹਨ।"
+    }
+  },
+  "38": {
+    "en": {
+      "3": "Guru Har Rai Sahib Ji had two sons, Ram Rai and Har Krishan. Both were born and raised in the pleasant town of Kiratpur.",
+      "7": "The poet counts twenty-three years, six months and fourteen days on the Guru’s seat. Guru Har Rai Sahib Ji burned away his servants’ sorrows.",
+      "11": "On the ninth day of the waning moon in Katak, Bikrami 1718, Guru Har Krishan Sahib Ji was seated on the Guru’s throne while still a young child.",
+      "15": "He went to Delhi on an occasion the poet will recount, and there the treasure of compassion left his body. He held the Guruship for two years, five months and nineteen days.",
+      "17": "It was Chet Sudi 14 in Bikrami 1721 when the Guru, an ocean of discernment, was about to depart.",
+      "21": "A watch and six ghari into the night, Guru Ji merged with the Divine. He said ‘Baba is in Bakala,’ pointing to Guru Tegh Bahadur Sahib Ji.",
+      "25": "He entrusted the Guruship to Guru Tegh Bahadur Sahib Ji, who brought comfort to the Sikhs when seated on the throne. He was Guru Hargobind Sahib Ji’s son and the moon of the Sodhi lineage.",
+      "29": "His mother was Mata Nanaki Ji and he was born in the city of the sacred pool, Amritsar. He married Mata Gujri Ji, who shone with the radiance of spiritual discipline.",
+      "33": "Their courageous son embodied both deg, the cauldron of charity, and tegh, the sword. Wearing the plume, he defeated the hostile forces of the Turk rulers and hill chiefs who opposed him.",
+      "37": "Thus Guru Tegh Bahadur Sahib Ji delivered many servants and held the Guruship for ten years, seven months and twenty-one days.",
+      "39": "When the time came to leave his body, the Guru placed the responsibility for the deed on the emperor."
+    },
+    "pa": {
+      "3": "ਗੁਰੂ ਹਰਿ ਰਾਇ ਸਾਹਿਬ ਜੀ ਦੇ ਦੋ ਪੁੱਤਰ ਰਾਮ ਰਾਇ ਤੇ ਹਰਿ ਕ੍ਰਿਸ਼ਨ ਹੋਏ। ਦੋਵੇਂ ਸੁਖਦਾਈ ਕੀਰਤਪੁਰ ਵਿੱਚ ਜਨਮੇ ਤੇ ਪਲੇ।",
+      "7": "ਕਵੀ ਗੁਰਗੱਦੀ ਦਾ ਸਮਾਂ ਤੇਈ ਸਾਲ, ਛੇ ਮਹੀਨੇ ਅਤੇ ਚੌਦਾਂ ਦਿਨ ਦੱਸਦਾ ਹੈ। ਗੁਰੂ ਹਰਿ ਰਾਇ ਸਾਹਿਬ ਜੀ ਨੇ ਸੇਵਕਾਂ ਦੇ ਦੁੱਖ ਸਾੜ ਦਿੱਤੇ।",
+      "11": "ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੭੧੮ ਵਿੱਚ ਕੱਤਕ ਵਦੀ ਨੌਮੀ ਨੂੰ ਸ੍ਰੀ ਗੁਰੂ ਹਰਿ ਕ੍ਰਿਸ਼ਨ ਸਾਹਿਬ ਜੀ ਬਾਲ ਉਮਰ ਵਿੱਚ ਗੁਰਿਆਈ ਦੇ ਤਖ਼ਤ ਉੱਤੇ ਬਿਰਾਜੇ।",
+      "15": "ਕਿਸੇ ਕਾਰਨ ਉਹ ਦਿੱਲੀ ਗਏ ਅਤੇ ਉੱਥੇ ਕਿਰਪਾ ਦੇ ਨਿਧਾਨ ਨੇ ਦੇਹ ਤਿਆਗੀ। ਉਨ੍ਹਾਂ ਦੋ ਸਾਲ, ਪੰਜ ਮਹੀਨੇ ਅਤੇ ਉੱਨੀ ਦਿਨ ਗੁਰਿਆਈ ਕੀਤੀ।",
+      "17": "ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੭੨੧ ਵਿੱਚ ਚੇਤ ਸੁਦੀ ਚੌਦਸ ਨੂੰ ਬਿਬੇਕ ਦੇ ਸਮੁੰਦਰ ਗੁਰੂ ਜੀ ਦੀ ਵਿਦਾਈ ਦਾ ਸਮਾਂ ਸੀ।",
+      "21": "ਰਾਤ ਦਾ ਇੱਕ ਪਹਿਰ ਅਤੇ ਛੇ ਘੜੀਆਂ ਬੀਤਣ ਤੇ ਗੁਰੂ ਜੀ ਜੋਤੀ ਜੋਤਿ ਸਮਾਏ। ਉਨ੍ਹਾਂ ‘ਬਾਬਾ ਬਕਾਲੇ’ ਆਖ ਕੇ ਸਤਿਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਸਾਹਿਬ ਜੀ ਵੱਲ ਸੰਕੇਤ ਕੀਤਾ।",
+      "25": "ਉਨ੍ਹਾਂ ਗੁਰਿਆਈ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਸਾਹਿਬ ਜੀ ਨੂੰ ਸੌਂਪੀ। ਤਖ਼ਤ ਉੱਤੇ ਬਿਰਾਜ ਕੇ ਗੁਰੂ ਜੀ ਨੇ ਸਿੱਖਾਂ ਨੂੰ ਸੁਖ ਦਿੱਤਾ। ਉਹ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਪੁੱਤਰ ਤੇ ਸੋਢੀ ਕੁਲ ਦੇ ਅਕਾਸ਼ ਦਾ ਚੰਦ ਸਨ।",
+      "29": "ਉਨ੍ਹਾਂ ਦੀ ਮਾਤਾ ਨਾਨਕੀ ਜੀ ਸਨ ਅਤੇ ਜਨਮ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਦਾ ਵਿਆਹ ਮਾਤਾ ਗੁਜਰੀ ਜੀ ਨਾਲ ਹੋਇਆ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਤਪ ਦਾ ਤੇਜ ਚਮਕਦਾ ਸੀ।",
+      "33": "ਉਨ੍ਹਾਂ ਦੇ ਵੱਡੇ ਸੂਰਮੇ ਪੁੱਤਰ ਦੇਗ ਤੇ ਤੇਗ ਦੋਹਾਂ ਵਿੱਚ ਪੂਰੇ ਸਨ। ਉਨ੍ਹਾਂ ਕਲਗੀ ਧਾਰ ਕੇ ਵੈਰੀ ਹਰਾਏ ਅਤੇ ਸਾਹਮਣੇ ਅੜੇ ਤੁਰਕ ਤੇ ਪਹਾੜੀ ਦਲਾਂ ਨੂੰ ਮਾਰਿਆ।",
+      "37": "ਇਸ ਤਰ੍ਹਾਂ ਸ੍ਰੀ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਸਾਹਿਬ ਜੀ ਨੇ ਅਨੇਕ ਸੇਵਕਾਂ ਦਾ ਉਧਾਰ ਕੀਤਾ। ਦਸ ਸਾਲ, ਸੱਤ ਮਹੀਨੇ ਅਤੇ ਇੱਕੀ ਦਿਨ ਗੁਰਿਆਈ ਕੀਤੀ।",
+      "39": "ਜਦੋਂ ਦੇਹ ਤਿਆਗਣ ਦਾ ਸਮਾਂ ਆਇਆ, ਗੁਰੂ ਜੀ ਨੇ ਇਸ ਕਰਮ ਦਾ ਦੋਸ਼ ਬਾਦਸ਼ਾਹ ਦੇ ਸਿਰ ਲਾਇਆ।"
+    }
+  },
+  "39": {
+    "en": {
+      "1": "To preserve the honour of the Hindus, Guru Tegh Bahadur Sahib Ji gave his head as a gift.",
+      "5": "The poet dates the event to Bikrami 1732, the fifth waxing day of Maghar, a Thursday, at two watches and one ghari into the day.",
+      "9": "In Delhi the sovereign True Guru Tegh Bahadur Sahib Ji made this act known, shed his body and went to the heavenly abode. The gods cried out in praise.",
+      "13": "Turmoil and confusion swept the world and fear struck the rulers’ people. Men and women lamented and reproached the emperor.",
+      "17": "From that day, discerning people understood the might of the Turk rulers to be undone. The poet says Aurangzeb left Delhi and stayed outside in fear.",
+      "21": "The poet says he did not return to dwell in the city and lost all he had. Having wronged the True Guru, the ruler forfeited his splendour.",
+      "25": "In his pride, Ravana carried off Sita by deceit and force, wronging Rama and bringing ruin on his own people.",
+      "29": "The imperial rule had stood for generations, its command honoured everywhere and its splendour like Indra’s. The poet attributes its ruin to hostility toward the Guru.",
+      "33": "After Guru Tegh Bahadur Sahib Ji, Guru Gobind Singh Ji became Guru. Born to Mata Gujri Ji, he spent his childhood playing in Patna.",
+      "37": "When he grew, he came to the region of Madra, where people rejoiced to see him. The poet names Ajito Ji first among his three wives.",
+      "39": "Three mighty sons were born to her. The poet likens them to three fires taking bodily form."
+    },
+    "pa": {
+      "1": "ਹਿੰਦੂਆਂ ਦੀ ਇੱਜ਼ਤ ਰੱਖਣ ਲਈ ਸ੍ਰੀ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਸਾਹਿਬ ਜੀ ਨੇ ਆਪਣਾ ਸੀਸ ਦਾਨ ਕਰ ਦਿੱਤਾ।",
+      "5": "ਕਵੀ ਇਹ ਸਮਾਂ ਬਿਕ੍ਰਮੀ ਸੰਮਤ ੧੭੩੨ ਵਿੱਚ ਮੱਘਰ ਸੁਦੀ ਪੰਚਮੀ, ਵੀਰਵਾਰ ਨੂੰ ਦਿਨ ਦੇ ਦੋ ਪਹਿਰ ਤੇ ਇੱਕ ਘੜੀ ਬੀਤਣ ਤੇ ਦੱਸਦਾ ਹੈ।",
+      "9": "ਦਿੱਲੀ ਵਿੱਚ ਸਤਿਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਪਾਤਸ਼ਾਹ ਜੀ ਨੇ ਇਹ ਕਰਤੱਬ ਵਿਖਾਇਆ, ਦੇਹ ਛੱਡ ਕੇ ਪਰਮ ਧਾਮ ਗਏ ਅਤੇ ਦੇਵਤਿਆਂ ਨੇ ਜੈ ਜੈ ਆਖੀ।",
+      "13": "ਜਗਤ ਵਿੱਚ ਹਫੜਾ-ਦਫੜੀ ਪਈ ਅਤੇ ਹਾਕਮਾਂ ਦੇ ਲੋਕਾਂ ਵਿੱਚ ਡਰ ਫੈਲ ਗਿਆ। ਨਰ ਨਾਰੀ ਹਾਇ ਹਾਇ ਕਰਦੇ ਅਤੇ ਬਾਦਸ਼ਾਹ ਨੂੰ ਫਿਟਕਾਰ ਪਾਉਂਦੇ ਸਨ।",
+      "17": "ਉਸ ਦਿਨ ਤੋਂ ਸੂਝਵਾਨ ਲੋਕਾਂ ਨੇ ਸਮਝਿਆ ਕਿ ਤੁਰਕ ਰਾਜ ਦਾ ਤੇਜ ਮਾਰਿਆ ਗਿਆ। ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਔਰੰਗਜ਼ੇਬ ਡਰ ਕਾਰਨ ਦਿੱਲੀ ਛੱਡ ਕੇ ਬਾਹਰ ਰਹਿਣ ਲੱਗਾ।",
+      "21": "ਕਵੀ ਅਨੁਸਾਰ ਉਹ ਮੁੜ ਨਗਰ ਵਿੱਚ ਰਹਿਣ ਨਾ ਆਇਆ ਅਤੇ ਆਪਣਾ ਸਭ ਕੁਝ ਗੁਆ ਬੈਠਾ। ਸਤਿਗੁਰੂ ਨਾਲ ਅਪਰਾਧ ਕਰ ਕੇ ਹਾਕਮ ਦਾ ਤੇਜ ਜਾਂਦਾ ਰਿਹਾ।",
+      "25": "ਜਿਵੇਂ ਰਾਵਣ ਹੰਕਾਰ ਵਿੱਚ ਛਲ ਤੇ ਬਲ ਨਾਲ ਸੀਤਾ ਨੂੰ ਹਰ ਲਿਆਇਆ, ਰਾਮ ਨਾਲ ਅਪਰਾਧ ਕੀਤਾ ਅਤੇ ਆਪਣੇ ਸਾਰੇ ਸਮਾਜ ਦਾ ਨਾਸ ਕਰਾ ਬੈਠਾ।",
+      "29": "ਬਾਦਸ਼ਾਹੀ ਕਈ ਪੁਸ਼ਤਾਂ ਤੋਂ ਚੱਲੀ ਸੀ, ਉਸ ਦੀ ਦੁਹਾਈ ਹਰ ਥਾਂ ਫਿਰਦੀ ਤੇ ਠਾਠ ਇੰਦਰ ਵਰਗਾ ਸੀ। ਕਵੀ ਇਸ ਦੇ ਨਾਸ ਦਾ ਕਾਰਨ ਗੁਰੂ ਨਾਲ ਵੈਰ ਦੱਸਦਾ ਹੈ।",
+      "33": "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਸਾਹਿਬ ਜੀ ਤੋਂ ਪਿੱਛੋਂ ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਗੁਰੂ ਹੋਏ। ਮਾਤਾ ਗੁਜਰੀ ਜੀ ਤੋਂ ਜਨਮ ਲੈ ਕੇ ਉਨ੍ਹਾਂ ਪਟਨਾ ਵਿੱਚ ਬਾਲ ਖੇਡਾਂ ਕੀਤੀਆਂ।",
+      "37": "ਵੱਡੇ ਹੋ ਕੇ ਉਹ ਮੱਦ੍ਰ ਦੇਸ਼ ਆਏ ਅਤੇ ਲੋਕ ਉਨ੍ਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਪ੍ਰਸੰਨ ਹੋਏ। ਕਵੀ ਤਿੰਨ ਮਹਿਲਾਂ ਵਿੱਚੋਂ ਪਹਿਲਾਂ ਅਜੀਤੋ ਜੀ ਦਾ ਨਾਮ ਦੱਸਦਾ ਹੈ।",
+      "39": "ਉਨ੍ਹਾਂ ਤੋਂ ਤਿੰਨ ਬਲਵਾਨ ਪੁੱਤਰ ਹੋਏ। ਕਵੀ ਉਨ੍ਹਾਂ ਨੂੰ ਤਿੰਨ ਅੱਗਾਂ ਦੇਹ ਧਾਰ ਕੇ ਆਈਆਂ ਵਾਂਗ ਦੱਸਦਾ ਹੈ।"
+    }
+  },
+  "40": {
+    "en": {
+      "1": "The other wife was Sundari Ji, a treasure of good judgement, faithfulness and dharma.",
+      "5": "Her son Ajit Singh struck down many foes and fell on the battlefield. The third wife was Mata Sahib Devi Ji, whose sons were the countless members of the Khalsa.",
+      "9": "The Tenth Sovereign fought the forces of the Turk rulers with resolve, engaged in many contests and overcame his enemies by valour.",
+      "13": "He founded the Khalsa Panth, uprooted the Turk rulers’ power and brought the light of dharma into the world for thirty-two years and eleven months.",
+      "17": "He granted liberation to many Sikhs, and those taking refuge were saved from sorrow. The poet gives the date as Thursday, Katak Sudi 5, Bikrami 1765.",
+      "21": "With a watch and a quarter of the night remaining, Guru Ji reached Sach Khand. At the sacred place called Abchal Nagar a radiant shrine arose.",
+      "25": "After Guru Har Rai Sahib Ji received the Guruship, Aurangzeb took Delhi, became emperor and greatly increased his royal power.",
+      "29": "The poet says he wronged many, tormented holy people and showed hostility to the Guru’s house. He suffered for his own misdeeds.",
+      "33": "The Singhs were greatly pleased, joined their hands and asked Bhai Ji to recount the whole history of the nine Gurus, which he knew so well.",
+      "37": "‘Let us hear the story from the beginning and understand what the Gurus did. Tell the episodes in the order in which they happened.’",
+      "39": "Hearing the Khalsa’s request, Bhai Gurbakhsh Singh Ji agreed in his heart."
+    },
+    "pa": {
+      "1": "ਦੂਜੀ ਮਾਤਾ ਸੁੰਦਰੀ ਜੀ ਸਨ ਜੋ ਸੁਮੱਤ, ਪਤੀ ਪ੍ਰਤੀ ਨਿਸ਼ਠਾ ਅਤੇ ਧਰਮ ਦੇ ਖ਼ਜ਼ਾਨੇ ਸਨ।",
+      "5": "ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਅਜੀਤ ਸਿੰਘ ਜੀ ਨੇ ਕਈ ਵੈਰੀ ਮਾਰੇ ਅਤੇ ਰਣ ਵਿੱਚ ਸ਼ਹੀਦ ਹੋਏ। ਤੀਜੇ ਮਾਤਾ ਸਾਹਿਬ ਦੇਵੀ ਜੀ ਸਨ, ਜਿਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਅਣਗਿਣਤ ਖ਼ਾਲਸਾ ਸਨ।",
+      "9": "ਦਸਵੇਂ ਪਾਤਸ਼ਾਹ ਨੇ ਉਤਸ਼ਾਹ ਨਾਲ ਤੁਰਕ ਹਾਕਮਾਂ ਦੀਆਂ ਫ਼ੌਜਾਂ ਨਾਲ ਰਣ ਕੀਤੇ, ਅਨੇਕ ਪ੍ਰਕਾਰ ਦੇ ਅਖਾੜੇ ਲਾਏ ਅਤੇ ਪੁਰਸ਼ਾਰਥ ਨਾਲ ਵੈਰੀ ਹਰਾਏ।",
+      "13": "ਉਨ੍ਹਾਂ ਖ਼ਾਲਸਾ ਪੰਥ ਸਾਜਿਆ, ਤੁਰਕ ਹਾਕਮਾਂ ਦੇ ਤੇਜ ਦੀਆਂ ਜੜ੍ਹਾਂ ਪੁੱਟੀਆਂ ਅਤੇ ਬੱਤੀ ਸਾਲ ਤੇ ਗਿਆਰਾਂ ਮਹੀਨੇ ਜਗਤ ਵਿੱਚ ਧਰਮ ਦਾ ਚਾਨਣ ਕੀਤਾ।",
+      "17": "ਉਨ੍ਹਾਂ ਅਨੇਕ ਸਿੱਖਾਂ ਨੂੰ ਗਤੀ ਬਖ਼ਸ਼ੀ ਅਤੇ ਸ਼ਰਨ ਆਏ ਦੁੱਖਾਂ ਤੋਂ ਬਚੇ। ਕਵੀ ਤਾਰੀਖ਼ ਬਿਕ੍ਰਮੀ ੧੭੬੫ ਵਿੱਚ ਕੱਤਕ ਸੁਦੀ ਪੰਚਮੀ, ਵੀਰਵਾਰ ਦੱਸਦਾ ਹੈ।",
+      "21": "ਰਾਤ ਦਾ ਸਵਾ ਪਹਿਰ ਰਹਿੰਦਿਆਂ ਗੁਰੂ ਜੀ ਸੱਚਖੰਡ ਪਹੁੰਚੇ। ਅਬਿਚਲ ਨਗਰ ਨਾਂ ਦੇ ਪਵਿੱਤਰ ਥਾਂ ਉੱਤੇ ਵੱਡੀ ਜੋਤ ਵਾਲਾ ਦੇਹੁਰਾ ਬਣਿਆ।",
+      "25": "ਗੁਰੂ ਹਰਿ ਰਾਇ ਸਾਹਿਬ ਜੀ ਦੇ ਗੁਰਿਆਈ ਪਾਉਣ ਤੋਂ ਪਿੱਛੋਂ ਔਰੰਗਜ਼ੇਬ ਨੇ ਦਿੱਲੀ ਹਾਸਲ ਕੀਤੀ, ਬਾਦਸ਼ਾਹ ਬਣਿਆ ਅਤੇ ਰਾਜ ਦਾ ਜ਼ੋਰ ਬਹੁਤ ਵਧਾਇਆ।",
+      "29": "ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਉਸ ਨੇ ਬਹੁਤਿਆਂ ਨਾਲ ਅਪਰਾਧ ਕੀਤਾ, ਸਾਧਾਂ ਨੂੰ ਦੁੱਖ ਦਿੱਤੇ ਅਤੇ ਗੁਰੂ ਘਰ ਨਾਲ ਵੈਰ ਕਮਾਇਆ। ਉਹ ਆਪਣੇ ਕੁਕਰਮਾਂ ਕਰਕੇ ਦੁਖੀ ਹੋਇਆ।",
+      "33": "ਸਾਰੇ ਸਿੰਘ ਬਹੁਤ ਪ੍ਰਸੰਨ ਹੋਏ ਅਤੇ ਹੱਥ ਜੋੜ ਕੇ ਆਖਿਆ ਕਿ ਨੌਂ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਸਾਰੀ ਕਥਾ ਦੱਸੋ। ਭਾਈ ਜੀ, ਤੁਸੀਂ ਇਹ ਸਾਰਾ ਬਿਰਤਾਂਤ ਜਾਣਦੇ ਹੋ।",
+      "37": "‘ਪਹਿਲਾਂ ਤੋਂ ਇਹ ਸਾਰੀ ਕਥਾ ਸੁਣੀਏ ਅਤੇ ਗੁਰੂ ਜੀ ਦੇ ਕਰਤੱਬ ਸਮਝੀਏ। ਜਿਵੇਂ ਜਿਵੇਂ ਪ੍ਰਸੰਗ ਵਾਪਰੇ, ਉਵੇਂ ਸੁਣਾਓ।’",
+      "39": "ਖ਼ਾਲਸੇ ਦੀ ਇਹ ਬੇਨਤੀ ਸੁਣ ਕੇ ਭਾਈ ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ ਜੀ ਨੇ ਮਨ ਵਿੱਚ ਮੰਨ ਲਈ।"
+    }
+  },
+  "41": {
+    "en": {
+      "1": "He began recounting the history of the nine True Gurus as it had happened.",
+      "3": "The Khalsa listened to the Guru’s praise. The poet says that the wishes of those who read, hear and reflect on it are fulfilled.",
+      "5": "Here ends Ansu 8 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of the succession of the Gurus."
+    },
+    "pa": {
+      "1": "ਉਹ ਨੌਂ ਸਤਿਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਕਥਾ ਜਿਵੇਂ ਜਿਵੇਂ ਵਾਪਰੀ ਸੀ, ਤਿਵੇਂ ਕਹਿਣ ਲੱਗੇ।",
+      "3": "ਖ਼ਾਲਸਾ ਕੰਨਾਂ ਨਾਲ ਗੁਰੂ ਦਾ ਜਸ ਸੁਣਨ ਲੱਗਾ। ਕਵੀ ਆਖਦਾ ਹੈ ਕਿ ਇਸ ਨੂੰ ਪੜ੍ਹਨ, ਸੁਣਨ ਅਤੇ ਮਨ ਵਿੱਚ ਵਿਚਾਰਨ ਵਾਲਿਆਂ ਦੀਆਂ ਕਾਮਨਾਵਾਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।",
+      "5": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਅੱਠਵਾਂ ਅੰਸੂ, ‘ਗੁਰ ਪਰਨਾਲੀ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "42": {
+    "en": {
+      "1": "One form of the blissful Supreme pervades the ten Gurus. With both hands joined, the poet bows to their lotus feet, which grant liberation.",
+      "9": "When Guru Angad Dev Ji received the Guruship from Guru Nanak Sahib Ji and was sent away, he fixed the Guru’s image in his heart. Overwhelmed at parting, he prostrated himself, put dust to his face and shed tears of deep love.",
+      "17": "Parting felt like the soul leaving the body. He bore the anguish in silence, unable to speak before the Guru. Taking obedience as his duty, he departed at once for Khadur.",
+      "25": "He thought of the Guru’s compassionate form, kindness to the humble and recognition of a servant’s labour. The Guru wished to depart for the heavenly abode and had exalted him and sent him away. Bound by his words, he had to bear the pain of parting.",
+      "33": "Guru Angad Dev Ji entered Khadur and withdrew to his quarters in silence. Bhairai Ji saw him and asked where Guru Nanak Sahib Ji was and why he sat so sorrowfully in the little room.",
+      "39": "He said nothing, sighed deeply and shed tears, longing to meet the Guru. Seeing him in this state, she understood that Guru Nanak Sahib Ji had not remained in this world."
+    },
+    "pa": {
+      "1": "ਦਸਾਂ ਗੁਰੂ ਸਾਹਿਬਾਨ ਵਿੱਚ ਆਨੰਦ ਸਰੂਪ ਪਾਰਬ੍ਰਹਮ ਦਾ ਇੱਕੋ ਰੂਪ ਹੈ। ਕਵੀ ਦੋਵੇਂ ਹੱਥ ਜੋੜ ਕੇ ਮੁਕਤੀ ਦੇਣ ਵਾਲੇ ਉਨ੍ਹਾਂ ਦੇ ਕਮਲਾਂ ਵਰਗੇ ਚਰਨਾਂ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹੈ।",
+      "9": "ਪੂਰਨ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਤੋਂ ਗੁਰਿਆਈ ਤੇ ਵਿਦਾਈ ਮਿਲੀ ਤਾਂ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਗੁਰੂ ਜੀ ਦਾ ਸਰੂਪ ਹਿਰਦੇ ਵਿੱਚ ਟਿਕਾਇਆ। ਵਿਛੋੜੇ ਵਿੱਚ ਬੇਬਸ ਹੋ ਕੇ ਅਸ਼ਟਾਂਗ ਨਮਸਕਾਰ ਕੀਤੀ, ਮੁਖ ਨੂੰ ਚਰਨ-ਧੂੜ ਲਾਈ ਅਤੇ ਡੂੰਘੇ ਪ੍ਰੇਮ ਵਿੱਚ ਅੱਥਰੂ ਵਹਾਏ।",
+      "17": "ਉਨ੍ਹਾਂ ਨੂੰ ਇਉਂ ਜਾਪਿਆ ਜਿਵੇਂ ਜੀਵ ਦੇਹ ਤੋਂ ਵਿਛੜ ਗਿਆ ਹੋਵੇ। ਉਹ ਗੁਰੂ ਜੀ ਅੱਗੇ ਬੋਲ ਨਾ ਸਕੇ ਤੇ ਦੁੱਖ ਚੁੱਪ ਕਰ ਕੇ ਸਹਾਰਿਆ। ਹੁਕਮ ਮੰਨਣਾ ਧਰਮ ਜਾਣ ਕੇ ਤੁਰੰਤ ਖਡੂਰ ਦੇ ਰਾਹ ਪਏ।",
+      "25": "ਉਹ ਗੁਰੂ ਜੀ ਦੇ ਕਿਰਪਾਲੂ ਸਰੂਪ ਨੂੰ ਯਾਦ ਕਰਦੇ ਜੋ ਦੀਨਾਂ ਉੱਤੇ ਦਇਆ ਕਰਦੇ, ਸੇਵਕ ਦੀ ਘਾਲ ਪਛਾਣਦੇ ਅਤੇ ਪ੍ਰੇਮ ਨਾਲ ਵੱਸ ਹੁੰਦੇ ਹਨ। ਗੁਰੂ ਜੀ ਪਰਮ ਧਾਮ ਜਾਣਾ ਚਾਹੁੰਦੇ ਹਨ ਅਤੇ ਮੈਨੂੰ ਵਡਿਆਈ ਦੇ ਕੇ ਵੱਖ ਕੀਤਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਬਚਨ ਵਿੱਚ ਬੱਝਾ ਮੈਂ ਵਿਛੋੜਾ ਸਹਾਰਦਾ ਹਾਂ।",
+      "33": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਖਡੂਰ ਆ ਕੇ ਆਪਣੇ ਥਾਂ ਚੁੱਪ ਕਰ ਕੇ ਕੋਠੜੀ ਵਿੱਚ ਬੈਠ ਗਏ ਅਤੇ ਕਿਸੇ ਨੂੰ ਨਾ ਮਿਲੇ। ਮਾਈ ਭਿਰਾਈ ਜੀ ਨੇ ਵੇਖ ਕੇ ਪੁੱਛਿਆ ਕਿ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਕਿੱਥੇ ਹਨ ਅਤੇ ਤੁਸੀਂ ਉਦਾਸ ਹੋ ਕੇ ਕੋਠੜੀ ਵਿੱਚ ਕਿਉਂ ਬੈਠੇ ਹੋ?",
+      "39": "ਉਹ ਕੁਝ ਨਾ ਬੋਲੇ, ਲੰਮਾ ਸਾਹ ਲਿਆ ਅਤੇ ਗੁਰੂ ਜੀ ਨੂੰ ਮਿਲਣ ਦੀ ਤਾਂਘ ਵਿੱਚ ਅੱਥਰੂ ਵਹਾਏ। ਇਹ ਹਾਲ ਵੇਖ ਮਾਈ ਭਿਰਾਈ ਜੀ ਸਮਝ ਗਏ ਕਿ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਇਸ ਲੋਕ ਵਿੱਚ ਨਹੀਂ ਰਹੇ।"
+    }
+  },
+  "43": {
+    "en": {
+      "1": "She understood that Guru Nanak Sahib Ji had returned to the heavenly abode and that the sorrow of separation had overcome Guru Angad Dev Ji.",
+      "9": "Bhairai Ji asked whether Guru Nanak Sahib Ji had departed. Guru Angad Dev Ji answered that nothing pleased him, sights and sounds pained him, and his heart wished to sit continually in solitude.",
+      "17": "‘A ripe blister hurts worse when struck. So do ordinary affairs, sights, speech and sounds torment me. Wall up the door and tell nobody. Do me the kindness of letting me sit unseen inside.’",
+      "25": "Bhairai Ji asked him to stay in solitude without walling in the door and risking trouble. He fell silent, closed both eyes and sat in meditation like Shiva.",
+      "33": "Seeing his resolve, Bhairai Ji walled up the door and plastered it smooth with mud until no one could make it out. In this way the Guru remained unseen for six months.",
+      "39": "Baba Buddha Ji and the other Sikhs gathered. Deprived of the Guru’s darshan, they wandered sorrowful and recalled what Guru Nanak Sahib Ji had repeatedly told them."
+    },
+    "pa": {
+      "1": "ਮਾਈ ਜੀ ਨੇ ਜਾਣ ਲਿਆ ਕਿ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਆਪਣੇ ਪਰਮ ਧਾਮ ਗਏ ਹਨ ਅਤੇ ਵਿਛੋੜੇ ਦੇ ਦੁੱਖ ਨੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੂੰ ਘੇਰ ਲਿਆ ਹੈ।",
+      "9": "ਭਿਰਾਈ ਜੀ ਨੇ ਫਿਰ ਪੁੱਛਿਆ ਕਿ ਕੀ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਪਰਲੋਕ ਗਏ ਹਨ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਆਖਿਆ ਕਿ ਮੈਨੂੰ ਕੁਝ ਨਹੀਂ ਭਾਉਂਦਾ, ਵੇਖਣ ਸੁਣਨ ਤੋਂ ਮਨ ਦੁਖਦਾ ਹੈ ਅਤੇ ਮੈਂ ਸਦਾ ਇਕਾਂਤ ਵਿੱਚ ਬੈਠਣਾ ਚਾਹੁੰਦਾ ਹਾਂ।",
+      "17": "‘ਪੱਕੇ ਫੋੜੇ ਨੂੰ ਸੱਟ ਲੱਗੇ ਤਾਂ ਦਰਦ ਵਧਦਾ ਹੈ। ਇਵੇਂ ਦੁਨਿਆਵੀ ਵਿਹਾਰ, ਵੇਖਣਾ, ਬੋਲਣਾ ਤੇ ਸੁਣਨਾ ਮੈਨੂੰ ਵਿਆਕੁਲ ਕਰਦੇ ਹਨ। ਕੋਠੜੀ ਦਾ ਦਰ ਚਿਣ ਦਿਓ ਤੇ ਕਿਸੇ ਨੂੰ ਨਾ ਦੱਸੋ। ਇਹ ਉਪਕਾਰ ਕਰੋ ਕਿ ਮੈਂ ਅੰਦਰ ਕਿਸੇ ਨੂੰ ਦਿੱਸੇ ਬਿਨਾਂ ਬੈਠਾ ਰਹਾਂ।’",
+      "25": "ਭਿਰਾਈ ਜੀ ਨੇ ਕਿਹਾ ਕਿ ਇੱਥੇ ਇਕਾਂਤ ਵਿੱਚ ਟਿਕੋ ਪਰ ਦਰ ਕਿਉਂ ਚਿਣਵਾਉਂਦੇ ਹੋ? ਇਹ ਔਖ ਪੈਦਾ ਕਰੇਗਾ। ਗੁਰੂ ਜੀ ਚੁੱਪ ਹੋ ਗਏ ਅਤੇ ਦੋਵੇਂ ਅੱਖਾਂ ਮੀਟ ਕੇ ਸ਼ਿਵ ਵਾਂਗ ਧਿਆਨ ਵਿੱਚ ਬੈਠੇ ਰਹੇ।",
+      "33": "ਗੁਰੂ ਜੀ ਦਾ ਰੁਖ ਜਾਣ ਕੇ ਭਿਰਾਈ ਜੀ ਨੇ ਦਰ ਚਿਣ ਕੇ ਬੰਦ ਕਰ ਦਿੱਤਾ ਅਤੇ ਮਿੱਟੀ ਨਾਲ ਲਿੱਪ ਕੇ ਇਕਸਾਰ ਕੀਤਾ। ਕਿਸੇ ਨੂੰ ਦਰ ਦਾ ਪਤਾ ਨਾ ਲੱਗਦਾ ਸੀ। ਇਉਂ ਗੁਰੂ ਜੀ ਛੇ ਮਹੀਨੇ ਅਲੋਪ ਰਹੇ।",
+      "39": "ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਤੇ ਹੋਰ ਗੁਰੂ-ਸਿੱਖ ਇਕੱਠੇ ਹੋਏ। ਦਰਸ਼ਨਾਂ ਬਿਨਾਂ ਉਹ ਮੁਰਝਾਏ ਹਿਰਦੇ ਨਾਲ ਭਟਕਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਵਿਚਾਰਿਆ ਕਿ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਆਪ ਕਈ ਵਾਰੀ ਆਖ ਗਏ ਸਨ।"
+    }
+  },
+  "44": {
+    "en": {
+      "1": "‘See my own form in Angad’s person. There is no difference between us. We have become one.’",
+      "9": "‘Whoever wishes to serve me should serve Guru Angad with love.’ Baba Buddha Ji asked the Sikhs to find the Guru, since Guru Nanak had established him in his own place. They searched several villages, eager for darshan.",
+      "11": "They concluded that he would be near Bhairai Ji in Khadur, since they had heard nothing of him elsewhere.",
+      "19": "Baba Buddha Ji and the other Sikhs went to Khadur, met Mai Bhairai Ji, bowed at her feet and asked where they could have Guru Angad Dev Ji’s blessed darshan.",
+      "27": "Bhairai Ji listened and remained silent as the Sikhs sat in the house. Suspecting that the Guru was somewhere there, they joined their hands again and asked her to tell them where.",
+      "35": "She feared to speak against the Guru’s wish. Baba Buddha Ji looked around, examined the room and recognised a sealed doorway where the Guru could be sitting.",
+      "39": "Concluding together that he must be inside, Baba Buddha Ji bowed and introduced himself in a humble plea."
+    },
+    "pa": {
+      "1": "‘ਅੰਗਦ ਦੀ ਦੇਹ ਵਿੱਚ ਮੇਰਾ ਹੀ ਸਰੂਪ ਵੇਖੋ। ਸਾਡੇ ਵਿੱਚ ਭੇਦ ਨਹੀਂ, ਇੱਕੋ ਸਰੂਪ ਹੈ।’",
+      "9": "‘ਜੋ ਮੇਰੀ ਸੇਵਾ ਕਰਨੀ ਚਾਹੁੰਦਾ ਹੈ ਉਹ ਪ੍ਰੇਮ ਨਾਲ ਗੁਰੂ ਅੰਗਦ ਦੀ ਸੇਵਾ ਕਰੇ।’ ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਕਿਹਾ ਕਿ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਆਪ ਉਨ੍ਹਾਂ ਨੂੰ ਆਪਣੀ ਥਾਂ ਥਾਪ ਗਏ ਹਨ, ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਲੱਭੋ। ਪ੍ਰੇਮ ਭਰੀ ਤਾਂਘ ਵਿੱਚ ਸਿੱਖ ਕਈ ਪਿੰਡ ਫਿਰੇ।",
+      "11": "ਸਭ ਨੇ ਵਿਚਾਰ ਕੀਤਾ ਕਿ ਗੁਰੂ ਜੀ ਖਡੂਰ ਪਿੰਡ ਵਿੱਚ ਮਾਈ ਭਿਰਾਈ ਜੀ ਕੋਲ ਹੋਣਗੇ। ਹੋਰ ਕਿਤੇ ਉਨ੍ਹਾਂ ਦੀ ਖ਼ਬਰ ਨਹੀਂ ਸੀ ਸੁਣੀ।",
+      "19": "ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਅਤੇ ਹੋਰ ਸਿੱਖ ਖਡੂਰ ਪਹੁੰਚੇ। ਮਾਈ ਭਿਰਾਈ ਜੀ ਦੇ ਪੈਰੀਂ ਪੈ ਕੇ ਹੱਥ ਜੋੜ ਪੁੱਛਿਆ ਕਿ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਕਿੱਥੇ ਹਨ, ਤਾਂ ਜੋ ਪਵਿੱਤਰ ਦਰਸ਼ਨ ਪਾ ਕੇ ਉਨ੍ਹਾਂ ਦਾ ਆਉਣਾ ਸਫਲ ਹੋਵੇ।",
+      "27": "ਭਿਰਾਈ ਜੀ ਨੇ ਸਾਰਿਆਂ ਦੀ ਸੁਣੀ ਤੇ ਚੁੱਪ ਬੈਠੇ ਰਹੇ। ਘਰ ਵਿੱਚ ਬੈਠੇ ਸਿੱਖ ਸਮਝ ਗਏ ਕਿ ਗੁਰੂ ਅੰਗਦ ਜੀ ਇੱਥੇ ਕਿਤੇ ਹਨ। ਉਨ੍ਹਾਂ ਫਿਰ ਹੱਥ ਜੋੜ ਮਾਈ ਜੀ ਨੂੰ ਥਾਂ ਦੱਸਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ।",
+      "35": "ਮਾਈ ਜੀ ਗੁਰੂ ਜੀ ਦੀ ਮਨਾਹੀ ਦੇ ਵਿਰੁੱਧ ਦੱਸਣ ਤੋਂ ਡਰਦੇ ਰਹੇ। ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਚੁਫੇਰੇ ਕੋਠੜੀ ਵੇਖੀ ਅਤੇ ਪਛਾਣ ਲਿਆ ਕਿ ਇਹ ਦਰ ਚਿਣਿਆ ਹੋਇਆ ਹੈ ਤੇ ਗੁਰੂ ਜੀ ਇੱਥੇ ਬਿਰਾਜੇ ਹੋ ਸਕਦੇ ਹਨ।",
+      "39": "ਸਭ ਨੇ ਮਿਲ ਕੇ ਨਿਰਣਾ ਕੀਤਾ ਕਿ ਗੁਰੂ ਜੀ ਜ਼ਰੂਰ ਕੋਠੜੀ ਵਿੱਚ ਹਨ। ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਨਮਸਕਾਰ ਕੀਤੀ ਅਤੇ ਬੇਨਤੀ ਨਾਲ ਆਖਿਆ ਕਿ ਬੁੱਢਾ ਤੁਹਾਡੇ ਕੋਲ ਆਇਆ ਹੈ।"
+    }
+  },
+  "45": {
+    "en": {
+      "3": "‘Guru Nanak Sahib Ji blessed me to recognise him wherever he would be and to remain in his company. Whatever form he took, he would never be hidden from me.’",
+      "11": "‘Since you withdrew, the congregation has been restless for a sight of you. Where should they turn? We searched everywhere. Please come out so your Sikhs may see and serve you with joy.’",
+      "19": "Baba Buddha Ji cleared the masonry with his own hands and opened the door. The Guru sat in profound absorption, like Shiva on Mount Kailash, his senses still in the One. Everyone stood with joined hands and bowed in joy.",
+      "27": "As the Guru remained absorbed, Baba Buddha Ji asked Mai Bhairai Ji to appeal to his kindness. All begged him to come out, take the throne and grant the darshan that burns away impurities.",
+      "35": "‘Guru Nanak Sahib Ji entrusted you with the Guru’s seat to deliver the servants. Instruct your Sikhs, teach the heedless to remember Naam and bring joy among the rows of the congregation.’",
+      "39": "Hearing the servants’ plea, the Guru came outside. Though pale and thin, he brought them great joy by granting darshan."
+    },
+    "pa": {
+      "3": "‘ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਨੇ ਮੈਨੂੰ ਵਰ ਦਿੱਤਾ ਸੀ ਕਿ ਉਹ ਜਿੱਥੇ ਹੋਣ, ਮੈਂ ਉੱਥੇ ਪਛਾਣ ਲਵਾਂ ਅਤੇ ਸਦਾ ਉਨ੍ਹਾਂ ਦੀ ਸੰਗਤ ਕਰਾਂ। ਉਹ ਜਿਹੜਾ ਵੀ ਰੂਪ ਧਾਰਨ, ਮੈਥੋਂ ਗੁਪਤ ਨਹੀਂ ਰਹਿਣਗੇ।’",
+      "11": "‘ਤੁਸੀਂ ਅਲੋਪ ਹੋਏ ਤਾਂ ਦਰਸ਼ਨਾਂ ਬਿਨਾਂ ਸੰਗਤ ਬਹੁਤ ਵਿਆਕੁਲ ਹੋਈ। ਉਹ ਕਿੱਥੇ ਜਾਵੇ? ਅਸੀਂ ਹਰ ਥਾਂ ਲੱਭਿਆ। ਬਾਹਰ ਆ ਕੇ ਦਰਸ਼ਨ ਦਿਓ ਤਾਂ ਸਿੱਖ ਆਨੰਦ ਨਾਲ ਸੇਵਾ ਕਰਨ।’",
+      "19": "ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਆਪਣੇ ਹੱਥਾਂ ਨਾਲ ਚਿਣਿਆ ਦਰ ਉਖਾੜ ਕੇ ਖੋਲ੍ਹਿਆ। ਗੁਰੂ ਜੀ ਕੈਲਾਸ ਉੱਤੇ ਸ਼ਿਵ ਵਾਂਗ ਡੂੰਘੀ ਸਮਾਧੀ ਵਿੱਚ ਬੈਠੇ ਸਨ। ਬਿਰਤੀ ਸ਼ਾਂਤ ਤੇ ਇੰਦਰੀਆਂ ਅਡੋਲ, ਇੱਕ ਸਰੂਪ ਵਿੱਚ ਲੀਨ ਸਨ। ਸਭ ਹੱਥ ਜੋੜ ਪ੍ਰਸੰਨ ਹੋ ਕੇ ਨਮਸਕਾਰ ਕਰਨ ਲੱਗੇ।",
+      "27": "ਗੁਰੂ ਜੀ ਦੀ ਸਮਾਧੀ ਨਾ ਟੁੱਟੀ। ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਮਾਈ ਭਿਰਾਈ ਜੀ ਨੂੰ ਆਖਿਆ ਕਿ ਤੁਸੀਂ ਕਹੋ, ਦੀਨ ਦਿਆਲ ਗੁਰੂ ਜੀ ਬਾਹਰ ਆਉਣ। ਸਭ ਨੇ ਹੱਥ ਜੋੜ ਬੇਨਤੀ ਕੀਤੀ ਕਿ ਸਿੰਘਾਸਨ ਉੱਤੇ ਬਿਰਾਜੋ ਤੇ ਮੈਲ ਸਾੜਨ ਵਾਲੇ ਦਰਸ਼ਨ ਦਿਓ।",
+      "35": "‘ਸੇਵਕਾਂ ਦੇ ਉਧਾਰ ਲਈ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਨੇ ਤੁਹਾਨੂੰ ਗੁਰਗੱਦੀ ਦਿੱਤੀ ਹੈ। ਸਿੱਖਾਂ ਨੂੰ ਪਰਮਾਰਥ ਦਾ ਉਪਦੇਸ਼ ਦਿਓ, ਅਵੇਸਲਿਆਂ ਨੂੰ ਨਾਮ ਜਪਾਓ ਅਤੇ ਸੰਗਤ ਦੀ ਪੰਗਤ ਵਿੱਚ ਬਿਰਾਜ ਕੇ ਖ਼ੁਸ਼ੀ ਦਿਓ।’",
+      "39": "ਸੇਵਕਾਂ ਦੀ ਬੇਨਤੀ ਸੁਣ ਕੇ ਗੁਰੂ ਜੀ ਬਾਹਰ ਆਏ। ਰੰਗ ਪੀਲਾ ਤੇ ਅੰਗ ਦੁਬਲੇ ਸਨ, ਪਰ ਦਰਸ਼ਨ ਦੇ ਕੇ ਉਨ੍ਹਾਂ ਨੇ ਸਭ ਦੇ ਮਨ ਵਿੱਚ ਉਮੰਗ ਭਰ ਦਿੱਤੀ।"
+    }
+  },
+  "46": {
+    "en": {
+      "3": "He saw the servants who had gathered around Guru Nanak Sahib Ji. A tide of love rose in his heart and he composed and uttered a salok.",
+      "11": "The Guru spoke of the Divine in all and sat among the Sikhs, delighting them with darshan. He consoled them, told them to remember Satnam, stayed there and ate. The servants tended the feet of the Guru, who was free of ego.",
+      "19": "Guru Nanak Sahib Ji’s Sikhs came on learning that Guru Angad Dev Ji had received the Guruship. They saw the same radiant light, as one performer may captivate all by appearing in many guises.",
+      "27": "As the second month passed, the radiant Guru sat on the chariot of Guruship, driving out attachment’s darkness and putting the thieves of sin to flight. Sikh lotuses bloom, owl-like detractors shrink, and wisdom rises in hearts in every direction.",
+      "35": "As a sovereign sets aside one robe and enters court dressed in another, the Guru took a second form. The Sikhs rejoiced in seeing the same Guru, while detractors were put to shame.",
+      "39": "Light shone from light, as one torch kindles another. Neither is diminished nor increased, and both shine with equal brilliance."
+    },
+    "pa": {
+      "3": "ਉਨ੍ਹਾਂ ਨੇ ਉਹ ਸੇਵਕ ਵੇਖੇ ਜੋ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਕੋਲ ਇਕੱਠੇ ਹੁੰਦੇ ਸਨ। ਹਿਰਦੇ ਵਿੱਚ ਪ੍ਰੇਮ ਦੀ ਲਹਿਰ ਉੱਠੀ ਤਾਂ ਉਨ੍ਹਾਂ ਇੱਕ ਸ਼ਲੋਕ ਰਚ ਕੇ ਉਚਾਰਿਆ।",
+      "11": "ਗੁਰੂ ਜੀ ਨੇ ਸਭ ਵਿੱਚ ਵੱਸਦੇ ਪ੍ਰਭੂ ਬਾਰੇ ਬਚਨ ਕੀਤੇ ਤੇ ਸੰਗਤ ਵਿੱਚ ਬੈਠ ਕੇ ਦਰਸ਼ਨਾਂ ਨਾਲ ਸਿੱਖ ਪ੍ਰਸੰਨ ਕੀਤੇ। ਉਨ੍ਹਾਂ ਧੀਰਜ ਦਿੱਤਾ, ਸਤਿਨਾਮ ਭਜਣ ਨੂੰ ਆਖਿਆ, ਉੱਥੇ ਟਿਕੇ ਤੇ ਭੋਜਨ ਛਕਿਆ। ਹਉਮੈ ਤੋਂ ਰਹਿਤ ਗੁਰੂ ਜੀ ਦੇ ਚਰਨਾਂ ਦੀ ਸੇਵਾ ਹੋਣ ਲੱਗੀ।",
+      "19": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੇ ਸਿੱਖ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੂੰ ਗੁਰਿਆਈ ਮਿਲਣ ਦੀ ਖ਼ਬਰ ਸੁਣ ਕੇ ਆਏ। ਉਨ੍ਹਾਂ ਦੇ ਮੁਖ ਉੱਤੇ ਉਹੀ ਜੋਤਿ ਦਿਸਦੀ ਸੀ, ਜਿਵੇਂ ਇੱਕ ਨਟ ਕਈ ਭੇਸ ਧਾਰ ਕੇ ਸਭ ਨੂੰ ਮੋਹ ਲੈਂਦਾ ਹੈ।",
+      "27": "ਦੂਜਾ ਮਹੀਨਾ ਬੀਤਿਆਂ ਗੁਰੂ-ਸੂਰਜ ਆਪਣੇ ਸਰੂਪ ਵਿੱਚ ਗੁਰਿਆਈ ਦੇ ਰਥ ਉੱਤੇ ਬਿਰਾਜਦੇ ਹਨ। ਉਹ ਮੋਹ ਦਾ ਹਨੇਰਾ ਮਿਟਾਉਂਦੇ ਹਨ ਅਤੇ ਪਾਪਾਂ ਦੇ ਚੋਰ ਭਜਾ ਦਿੰਦੇ ਹਨ। ਸਿੱਖਾਂ ਦੇ ਕਮਲ ਖਿੜਦੇ, ਉੱਲੂ-ਰੂਪ ਨਿੰਦਕ ਲੱਜਿਤ ਹੁੰਦੇ ਅਤੇ ਚਾਰੇ ਪਾਸੇ ਹਿਰਦਿਆਂ ਵਿੱਚ ਗਿਆਨ ਜਾਗਦਾ ਹੈ।",
+      "35": "ਜਿਵੇਂ ਚੱਕਰਵਰਤੀ ਰਾਜਾ ਪਹਿਲੀ ਪੁਸ਼ਾਕ ਲਾਹ ਕੇ ਨਵੀਂ ਪਹਿਨ ਰਾਜ ਸਭਾ ਵਿੱਚ ਆਉਂਦਾ ਹੈ, ਤਿਵੇਂ ਗੁਰੂ ਜੀ ਦੂਜਾ ਸਰੂਪ ਧਾਰ ਕੇ ਬਿਰਾਜੇ। ਸਿੱਖਾਂ ਨੇ ਇੱਕੋ ਗੁਰੂ ਜਾਣ ਕੇ ਸੁਖ ਪਾਇਆ ਅਤੇ ਨਿੰਦਕ ਲੱਜਿਤ ਰਹੇ।",
+      "39": "ਜੋਤਿ ਤੋਂ ਜੋਤਿ ਪ੍ਰਗਟ ਹੋਈ, ਜਿਵੇਂ ਇੱਕ ਮਸ਼ਾਲ ਨਾਲ ਦੂਜੀ ਬਲਦੀ ਹੈ। ਕਿਸੇ ਵਿੱਚ ਘਾਟਾ ਵਾਧਾ ਨਹੀਂ ਹੁੰਦਾ ਤੇ ਦੋਵੇਂ ਦਾ ਪ੍ਰਕਾਸ਼ ਇਕਸਾਰ ਹੈ।"
+    }
+  },
+  "47": {
+    "en": {
+      "3": "Those whose good fortune had awakened came to hear the teaching. Guru Angad Dev Ji kept contemplating Guru Nanak Sahib Ji’s gracious form.",
+      "7": "He spoke daily with Baba Buddha Ji and asked who knew the True Guru’s great deeds from birth onward and could recount them fully.",
+      "11": "Baba Buddha Ji gladly named one man, Bala, a Jat living in Talwandi who had seen the Guru’s deeds during his travels throughout the world.",
+      "15": "Bala had constantly accompanied the True Guru. When he came for darshan, the Guru could hear from him the whole account of the Divine deeds.",
+      "19": "While they were considering this, Bala arrived and recounted the Guru’s history. The poet had already related this material in chaupai verses.",
+      "23": "Guru Angad Dev Ji heard how Baba Nanak Ji had performed those deeds. His love remained fixed on the True Guru day and night as he remembered him morning and evening.",
+      "27": "Having heard the full Janamsakhi, Guru Ji found some relief from the sorrow of separation. Fortunate Sikhs served him and listened to his sweet words.",
+      "31": "Guru Angad Dev Ji spoke little and formed no attachment. He remained in a childlike state, free of the least elation or grief.",
+      "33": "Here ends Ansu 9 of Raas 1 of Sri Gur Pratap Suraj Granth, the account of Guru Angad Dev Ji’s emergence."
+    },
+    "pa": {
+      "3": "ਜਿਨ੍ਹਾਂ ਦੇ ਭਾਗ ਜਾਗੇ ਸਨ, ਉਹ ਉਪਦੇਸ਼ ਸੁਣਨ ਆਏ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨਿੱਤ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੇ ਕਿਰਪਾਲੂ ਸਰੂਪ ਨੂੰ ਚਿਤਾਰਦੇ ਰਹੇ।",
+      "7": "ਉਹ ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨਾਲ ਨਿੱਤ ਵਿਚਾਰ ਕਰਦੇ ਅਤੇ ਪੁੱਛਦੇ ਕਿ ਸਤਿਗੁਰੂ ਜੀ ਦੇ ਜਨਮ ਤੋਂ ਹੁਣ ਤੱਕ ਦੇ ਚਰਿੱਤਰ ਕੌਣ ਜਾਣਦਾ ਹੈ ਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੁਣਾ ਸਕਦਾ ਹੈ।",
+      "11": "ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਪ੍ਰਸੰਨ ਹੋ ਕੇ ਦੱਸਿਆ ਕਿ ਤਲਵੰਡੀ ਵਿੱਚ ਬਾਲਾ ਜੱਟ ਵੱਸਦਾ ਹੈ, ਜਿਸ ਨੇ ਸੰਸਾਰ ਦੀਆਂ ਯਾਤਰਾਵਾਂ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦੇ ਚਰਿੱਤਰ ਵੇਖੇ ਹਨ।",
+      "15": "ਬਾਲਾ ਸਦਾ ਸਤਿਗੁਰੂ ਜੀ ਦੇ ਨਾਲ ਰਿਹਾ। ਜਦੋਂ ਉਹ ਤੁਹਾਡੇ ਦਰਸ਼ਨ ਕਰਨ ਆਵੇ, ਉਸ ਤੋਂ ਗੁਰੂ ਜੀ ਦੇ ਸਾਰੇ ਚਰਿੱਤਰਾਂ ਦਾ ਬਿਰਤਾਂਤ ਸੁਣੋ।",
+      "19": "ਇਹ ਵਿਚਾਰ ਹੁੰਦੇ ਬਾਲਾ ਆਇਆ ਅਤੇ ਉਸ ਨੇ ਗੁਰੂ ਜੀ ਦੀ ਪੂਰੀ ਕਥਾ ਸੁਣਾਈ। ਕਵੀ ਇਹ ਪਹਿਲਾਂ ਹੀ ਚੌਪਈ ਛੰਦਾਂ ਵਿੱਚ ਬਿਆਨ ਕਰ ਚੁੱਕਾ ਹੈ।",
+      "23": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਬਾਬਾ ਨਾਨਕ ਜੀ ਦੇ ਸਾਰੇ ਪ੍ਰਸੰਗ ਜਿਵੇਂ ਵਾਪਰੇ, ਤਿਵੇਂ ਸੁਣੇ। ਦਿਨ ਰਾਤ ਉਨ੍ਹਾਂ ਨਾਲ ਪ੍ਰੇਮ ਲੱਗਾ ਰਹਿੰਦਾ ਤੇ ਸਵੇਰੇ ਸ਼ਾਮ ਸਤਿਗੁਰੂ ਨੂੰ ਸਿਮਰਦੇ ਸਨ।",
+      "27": "ਸਾਰੀ ਜਨਮਸਾਖੀ ਸੁਣ ਕੇ ਗੁਰੂ ਜੀ ਨੇ ਵਿਛੋੜੇ ਵਿੱਚ ਕੁਝ ਧੀਰਜ ਪਾਇਆ। ਵੱਡੇ ਭਾਗਾਂ ਵਾਲੇ ਸਿੱਖ ਸੇਵਾ ਕਰਦੇ ਤੇ ਰਸ ਭਰੀ ਬਾਣੀ ਸੁਣਦੇ ਸਨ।",
+      "31": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਥੋੜ੍ਹਾ ਬੋਲਦੇ ਤੇ ਮੋਹ ਨਾ ਪਾਉਂਦੇ। ਉਹ ਬਾਲਕ ਵਰਗੀ ਅਵਸਥਾ ਵਿੱਚ ਰਹਿੰਦੇ, ਜਿੱਥੇ ਹਰਖ ਤੇ ਸੋਗ ਰਤਾ ਵੀ ਨਹੀਂ ਸੀ।",
+      "33": "ਇੱਥੇ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਦਾ ਨੌਵਾਂ ਅੰਸੂ, ‘ਸ੍ਰੀ ਅੰਗਦ ਪ੍ਰਗਟ ਹੋਣ ਦਾ ਪ੍ਰਸੰਗ’, ਸਮਾਪਤ ਹੋਇਆ।"
+    }
+  },
+  "48": {
+    "en": {
+      "3": "This was the True Guru’s daily practice and teaching. Those Sikhs who listened and repeated it crossed the ocean of worldly existence.",
+      "7": "He woke with a watch of night remaining, left his bed, attended to bodily needs, washed his feet and cleaned his teeth.",
+      "11": "He washed his lotus-like face and bathed in cool water, then rested in his own steadfast bliss, absorbed in meditation without a trace of distracting thought.",
+      "15": "At dawn as the sun rose, his beautiful lotus eyes opened. Those who received his first glance found relief from their illness or sorrow.",
+      "19": "Those afflicted by mental distress, bodily illness or other troubles knew the hour and came to stand before him. His glance brought comfort to those in pain.",
+      "23": "This became widely known. Many came at dawn and, their troubles gone, returned home, spreading the Guru’s praise wherever they went.",
+      "27": "Then the rabab players sang kirtan, delighting the congregation. The Guru remained seated on the throne, giving the whole Sikh congregation darshan.",
+      "31": "He always spoke generously of Guru Nanak Sahib Ji, recounting his many holy and wondrous deeds throughout the world.",
+      "35": "There was no discussion of everyday worldly affairs. The cooks prepared the meal with a rich variety of flavours.",
+      "39": "When a cook came with word that the meal was ready, the compassionate Guru rose and went with him, taking all his companions, Sikhs and servants along."
+    },
+    "pa": {
+      "3": "ਸਤਿਗੁਰੂ ਜੀ ਦੀ ਨਿੱਤ ਦੀ ਰਹੁ-ਰੀਤ ਤੇ ਉਪਦੇਸ਼ ਇਸ ਤਰ੍ਹਾਂ ਸਨ। ਇਸ ਨੂੰ ਸੁਣਨ ਅਤੇ ਉਚਾਰਨ ਵਾਲੇ ਸਿੱਖ ਭਵਸਾਗਰ ਤੋਂ ਪਾਰ ਹੁੰਦੇ ਹਨ।",
+      "7": "ਰਾਤ ਦਾ ਇੱਕ ਪਹਿਰ ਰਹਿੰਦਿਆਂ ਗੁਰੂ ਜੀ ਜਾਗ ਪੈਂਦੇ, ਸੇਜ ਛੱਡਦੇ, ਇਸ਼ਨਾਨ ਦੀ ਤਿਆਰੀ ਕਰਦਿਆਂ ਸੌਚ ਜਾਂਦੇ, ਪੈਰ ਧੋਂਦੇ ਤੇ ਦਾਤਣ ਕਰਦੇ।",
+      "11": "ਫਿਰ ਕਮਲ ਵਰਗਾ ਮੁਖ ਧੋਂਦੇ ਅਤੇ ਠੰਢੇ ਪਾਣੀ ਨਾਲ ਇਸ਼ਨਾਨ ਕਰਦੇ। ਆਪਣੇ ਆਨੰਦ ਵਿੱਚ ਅਡੋਲ ਹੋ ਕੇ ਨਿਰਵਿਕਲਪ ਸਮਾਧੀ ਵਿੱਚ ਟਿਕ ਜਾਂਦੇ।",
+      "15": "ਸਵੇਰੇ ਸੂਰਜ ਚੜ੍ਹਦਾ ਤਾਂ ਉਨ੍ਹਾਂ ਦੇ ਸੁੰਦਰ ਕਮਲ ਵਰਗੇ ਨੈਣ ਖੁੱਲ੍ਹਦੇ। ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਪਹਿਲੀ ਨਜ਼ਰ ਪੈਂਦੀ, ਉਨ੍ਹਾਂ ਦੇ ਰੋਗ ਜਾਂ ਦੁੱਖ ਦੂਰ ਹੁੰਦੇ ਸਨ।",
+      "19": "ਮਾਨਸਿਕ ਦੁੱਖ, ਸਰੀਰਕ ਰੋਗ ਜਾਂ ਹੋਰ ਬਿਪਤਾ ਵਾਲੇ ਵੇਲਾ ਜਾਣ ਕੇ ਸਾਹਮਣੇ ਆ ਖੜ੍ਹਦੇ। ਪੀੜ ਨਾਲ ਵਿਆਕੁਲ ਹੋਏ ਲੋਕ ਉਨ੍ਹਾਂ ਦੀ ਨਜ਼ਰ ਪੈਂਦਿਆਂ ਸੁਖ ਪਾਉਂਦੇ।",
+      "23": "ਇਹ ਗੱਲ ਜਗਤ ਵਿੱਚ ਫੈਲ ਗਈ। ਅਨੇਕ ਲੋਕ ਸਵੇਰੇ ਆ ਖੜ੍ਹਦੇ, ਸੰਕਟ ਮਿਟਾ ਕੇ ਘਰ ਜਾਂਦੇ ਅਤੇ ਥਾਂ-ਥਾਂ ਗੁਰੂ ਜੀ ਦਾ ਜਸ ਫੈਲਾਉਂਦੇ।",
+      "27": "ਫਿਰ ਰਬਾਬੀ ਕੀਰਤਨ ਗਾਉਂਦੇ ਅਤੇ ਸੰਗਤ ਸੁਣ ਕੇ ਪ੍ਰਸੰਨ ਹੁੰਦੀ। ਗੁਰੂ ਜੀ ਸਿੰਘਾਸਨ ਉੱਤੇ ਬੈਠੇ ਰਹਿੰਦੇ ਤੇ ਸਾਰੀ ਸਿੱਖ ਸੰਗਤ ਦਰਸ਼ਨ ਕਰਦੀ।",
+      "31": "ਗੁਰੂ ਜੀ ਸਦਾ ਖੁੱਲ੍ਹੇ ਦਿਲ ਨਾਲ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੀ ਚਰਚਾ ਕਰਦੇ ਅਤੇ ਜਗਤ ਵਿੱਚ ਵਾਪਰੇ ਉਨ੍ਹਾਂ ਦੇ ਬਹੁਤ ਪਵਿੱਤਰ ਤੇ ਅਚਰਜ ਕਰਤੱਬ ਸੁਣਾਉਂਦੇ।",
+      "35": "ਦੁਨਿਆਵੀ ਕੰਮਾਂ ਬਾਰੇ ਹੋਰ ਚਰਚਾ ਨਾ ਹੁੰਦੀ। ਰਸੋਈਏ ਕਈ ਰਸਾਂ ਵਾਲਾ ਸੁਆਦਲਾ ਭੋਜਨ ਤਿਆਰ ਕਰਦੇ।",
+      "39": "ਜਦੋਂ ਰਸੋਈਆ ਆ ਕੇ ਦੱਸਦਾ ਕਿ ਗੁਰੂ ਜੀ, ਭੋਜਨ ਤਿਆਰ ਹੈ, ਕਿਰਪਾਲੂ ਗੁਰੂ ਜੀ ਉੱਠ ਕੇ ਉਸ ਨਾਲ ਜਾਂਦੇ ਅਤੇ ਸਾਰੇ ਸਾਥੀ, ਸਿੱਖ ਤੇ ਸੇਵਕ ਨਾਲ ਲੈਂਦੇ।"
+    }
+  },
+  "49": {
+    "en": {
+      "3": "People of all four social orders sat together as equals, pauper and ruler alike. The vessels were earthenware, and people ate from leaves.",
+      "7": "Those who ate apart in the kitchen would not go near the Guru. He sat in the common row and ate, serving the same food to everyone.",
+      "11": "Rice pudding was prepared in the kitchen and everyone received a portion of the blessed food. Then they rinsed and drank water, and the Guru rose.",
+      "15": "He called the village children, who were unburdened by elation or sorrow, and happily played games with them.",
+      "19": "He spent the third watch this way, then summoned wrestlers. Many met in the wrestling ground and matched their strength against one another.",
+      "23": "The Guru called out directions for them to wrestle, some winning and others losing. With one watch of day remaining, he left the ground.",
+      "27": "He took his seat in the assembly, like Shiva among the sages. Sikhs gathered on all sides and rabab players sang beautiful ragas.",
+      "31": "The servants spoke and listened with love, which dispelled their vices. At dusk the Guru withdrew to solitude and rested in his own true nature.",
+      "35": "He sat alone for a watch and then rested on his bed. This was his daily and nightly routine, and he taught the Sikhs to remember Satnam.",
+      "39": "He allowed no talk of worldly dealings in his presence. The Sikhs did not dwell there on their various joys and sorrows."
+    },
+    "pa": {
+      "3": "ਚਾਰੇ ਵਰਣਾਂ ਦੇ ਲੋਕ ਉੱਥੇ ਇੱਕੋ ਜਿਹੇ ਬੈਠਦੇ, ਗ਼ਰੀਬ ਤੇ ਰਾਜਾ ਬਰਾਬਰ ਸਨ। ਸਾਰੇ ਭਾਂਡੇ ਮਿੱਟੀ ਦੇ ਸਨ ਅਤੇ ਲੋਕ ਪੱਤਲਾਂ ਉੱਤੇ ਭੋਜਨ ਛਕਦੇ ਸਨ।",
+      "7": "ਜਿਹੜਾ ਚੌਂਕੇ ਵਿੱਚ ਵੱਖਰਾ ਖਾਂਦਾ, ਉਹ ਗੁਰੂ ਜੀ ਦੇ ਨੇੜੇ ਨਾ ਜਾਂਦਾ। ਗੁਰੂ ਜੀ ਸਾਂਝੀ ਪੰਗਤ ਵਿੱਚ ਬੈਠ ਕੇ ਛਕਦੇ ਅਤੇ ਸਭ ਨੂੰ ਇੱਕੋ ਜਿਹਾ ਭੋਜਨ ਛਕਾਉਂਦੇ।",
+      "11": "ਰਸੋਈ ਵਿੱਚ ਖੀਰ ਬਣਦੀ ਅਤੇ ਸਾਰੇ ਪ੍ਰਸ਼ਾਦ ਦਾ ਹਿੱਸਾ ਛਕਦੇ। ਫਿਰ ਚੁਲੀ ਕਰਦੇ, ਪਾਣੀ ਪੀਂਦੇ ਤੇ ਗੁਰੂ ਜੀ ਉੱਠਦੇ।",
+      "15": "ਉਹ ਪਿੰਡ ਦੇ ਬਾਲਕਾਂ ਨੂੰ ਬੁਲਾਉਂਦੇ ਜਿਨ੍ਹਾਂ ਨੂੰ ਹਰਖ ਤੇ ਸੋਗ ਦੀ ਚਿੰਤਾ ਨਹੀਂ ਸੀ। ਉਨ੍ਹਾਂ ਨਾਲ ਰਲ ਕੇ ਖੇਡਦੇ ਤੇ ਬੱਚਿਆਂ ਦੇ ਮੇਲ ਵਿੱਚ ਖ਼ੁਸ਼ ਹੁੰਦੇ।",
+      "19": "ਇਸ ਤਰ੍ਹਾਂ ਤੀਜਾ ਪਹਿਰ ਬਿਤਾ ਕੇ ਗੁਰੂ ਜੀ ਪਹਿਲਵਾਨਾਂ ਨੂੰ ਸੱਦਦੇ। ਬਹੁਤੇ ਅਖਾੜੇ ਵਿੱਚ ਉਤਰਦੇ ਅਤੇ ਜ਼ੋਰ ਲਾ ਕੇ ਆਪਸ ਵਿੱਚ ਘੁਲਦੇ।",
+      "23": "ਗੁਰੂ ਜੀ ਆਖ ਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਘੁਲਾਉਂਦੇ। ਕੁਸ਼ਤੀ ਵਿੱਚ ਕੋਈ ਜਿੱਤਦਾ ਤੇ ਕੋਈ ਹਾਰਦਾ। ਜਦੋਂ ਦਿਨ ਦਾ ਇੱਕ ਪਹਿਰ ਰਹਿੰਦਾ ਤਾਂ ਗੁਰੂ ਜੀ ਉਹ ਥਾਂ ਛੱਡਦੇ।",
+      "27": "ਉਹ ਸਭਾ ਵਿੱਚ ਸੋਹਣੇ ਆਸਨ ਉੱਤੇ ਇਉਂ ਬੈਠਦੇ ਜਿਵੇਂ ਮੁਨੀਆਂ ਵਿੱਚ ਸ਼ਿਵ। ਚੁਫੇਰੇ ਸਿੱਖ ਇਕੱਠੇ ਹੁੰਦੇ ਤੇ ਰਬਾਬੀ ਸੁੰਦਰ ਰਾਗ ਗਾਉਂਦੇ।",
+      "31": "ਸਾਰੇ ਸੇਵਕ ਪ੍ਰੇਮ ਨਾਲ ਕਹਿੰਦੇ ਤੇ ਸੁਣਦੇ, ਜਿਸ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਵਿਕਾਰ ਮਿਟਦੇ। ਸੰਝ ਵੇਲੇ ਗੁਰੂ ਜੀ ਇਕਾਂਤ ਹੋ ਕੇ ਆਪਣੇ ਅਸਲ ਸਰੂਪ ਵਿੱਚ ਲੀਨ ਹੁੰਦੇ।",
+      "35": "ਇੱਕ ਪਹਿਰ ਇਕੱਲੇ ਬੈਠਦੇ, ਫਿਰ ਸੇਜ ਉੱਤੇ ਆਰਾਮ ਕਰਦੇ। ਇਉਂ ਦਿਨ ਰਾਤ ਬਿਤਾਉਂਦੇ ਅਤੇ ਸਿੱਖਾਂ ਨੂੰ ਸਤਿਨਾਮ ਜਪਾਉਂਦੇ ਸਨ।",
+      "39": "ਆਪਣੇ ਕੋਲ ਉਹ ਮਾਇਆ ਦੇ ਲੈਣ-ਦੇਣ ਦੀ ਗੱਲ ਨਹੀਂ ਹੋਣ ਦਿੰਦੇ ਸਨ। ਸਿੱਖ ਉੱਥੇ ਆਪਣੇ ਤਰ੍ਹਾਂ-ਤਰ੍ਹਾਂ ਦੇ ਹਰਖ ਤੇ ਸੋਗ ਦਾ ਬਿਆਨ ਨਾ ਕਰਦੇ।"
+    }
+  },
+  "50": {
+    "en": {
+      "3": "The Guru’s mind remained even, free from attachment and aversion. He saw neither friend nor foe and lived in bliss and love, ever absorbed in Guru Nanak Sahib Ji’s praise.",
+      "7": "One day Gorakh and the other accomplished Siddhs decided to see what manner of person now occupied Guru Nanak Sahib Ji’s seat.",
+      "11": "‘Guru Nanak Sahib Ji was eminently great and prevailed throughout the lands he visited. Neither spiritual nor worldly rulers could stand before him. Yielding, all fell at his feet.’",
+      "15": "With this thought they came into the True Guru’s presence. There were Gorakh, Bharthari, Charpat, Gopichand and Ishar Nath.",
+      "19": "They came to test the True Guru and found conviction that dispelled their doubts. Guru Angad Dev Ji was seated on the throne and they greeted him with ‘Adesh, Adesh.’",
+      "23": "The Guru knew what was in their hearts. He addressed them sweetly and respectfully and gave them good seats. Gorakh and the others were pleased.",
+      "27": "The Siddhs said that eight-limbed yoga is held in great esteem and that without yoga the self cannot become pure. Those who attained greatness before, they said, gained wisdom through yoga.",
+      "31": "‘You have appeared in the age of Kali and graciously occupy the Guru’s seat. Your path does not teach the yogic method. How then do you bring your Sikhs to liberation?’",
+      "35": "‘Without yoga, there is no attainment of powers or realised knowledge. Many wise saints practised yoga and reached the highest state.’",
+      "39": "Understanding their point, Guru Angad Dev Ji replied, ‘This is a different age. Our way is the yoga of devotion, in whose court all spiritual powers stand in attendance.’"
+    },
+    "pa": {
+      "3": "ਗੁਰੂ ਜੀ ਦੀ ਬਿਰਤੀ ਇੱਕ ਰਸ ਸੀ, ਜਿਸ ਵਿੱਚ ਰਾਗ ਤੇ ਦ੍ਵੈਸ਼ ਨਹੀਂ ਸਨ। ਉਨ੍ਹਾਂ ਲਈ ਨਾ ਕੋਈ ਮਿੱਤਰ ਸੀ ਨਾ ਵੈਰੀ। ਉਹ ਸਦਾ ਆਨੰਦ ਤੇ ਪ੍ਰੇਮ ਵਿੱਚ ਰੰਗੇ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੇ ਜਸ ਵਿੱਚ ਜੁੜੇ ਰਹਿੰਦੇ ਸਨ।",
+      "7": "ਇੱਕ ਦਿਨ ਗੋਰਖ ਤੇ ਹੋਰ ਪੂਰੇ ਸਿੱਧਾਂ ਨੇ ਵਿਚਾਰਿਆ ਕਿ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਦੀ ਗੱਦੀ ਉੱਤੇ ਬਿਰਾਜਣ ਵਾਲੇ ਨੂੰ ਜਾ ਕੇ ਵੇਖੀਏ ਕਿ ਉਹ ਕਿਹੋ ਜਿਹੇ ਹਨ।",
+      "11": "‘ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਜੀ ਵੱਡੇ ਮਹਾਨ ਸਨ ਅਤੇ ਸਭ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ ਜਿੱਤ ਪ੍ਰਾਪਤ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਅੱਗੇ ਨਾ ਪੀਰ ਅੜਿਆ ਨਾ ਮੀਰ। ਸਭ ਹਾਰ ਮੰਨ ਕੇ ਉਨ੍ਹਾਂ ਦੇ ਚਰਨੀਂ ਲੱਗੇ।’",
+      "15": "ਇਹ ਵਿਚਾਰ ਕਰ ਕੇ ਸਾਰੇ ਸਤਿਗੁਰੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਆਏ। ਗੋਰਖ, ਭਰਥਰੀ, ਚਰਪਟ, ਗੋਪੀ ਚੰਦ ਅਤੇ ਈਸ਼ਰ ਨਾਥ ਨਾਲ ਸਨ।",
+      "19": "ਉਹ ਸਤਿਗੁਰੂ ਦੀ ਪਰਖ ਕਰਨ ਆਏ। ਉਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਤੀਤ ਹੋਈ ਅਤੇ ਹਿਰਦੇ ਦਾ ਭਰਮ ਦੂਰ ਹੋਇਆ। ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਸਿੰਘਾਸਨ ਉੱਤੇ ਸਨ। ਉਨ੍ਹਾਂ ਆ ਕੇ ‘ਆਦੇਸ਼, ਆਦੇਸ਼’ ਆਖਿਆ।",
+      "23": "ਗੁਰੂ ਜੀ ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਦੀ ਸਾਰੀ ਗੱਲ ਜਾਣਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਆਦਰ ਤੇ ਮਿੱਠੇ ਬਚਨਾਂ ਨਾਲ ਚੰਗੇ ਆਸਨ ਦਿੱਤੇ। ਗੋਰਖ ਆਦਿ ਦੇ ਮਨ ਪ੍ਰਸੰਨ ਹੋਏ।",
+      "27": "ਸਿੱਧਾਂ ਨੇ ਕਿਹਾ ਕਿ ਅਸ਼ਟਾਂਗ ਜੋਗ ਦੀ ਵੱਡੀ ਮਹਿਮਾ ਹੈ ਅਤੇ ਜੋਗ ਬਿਨਾਂ ਆਤਮਾ ਨਿਰਮਲ ਨਹੀਂ ਹੁੰਦੀ। ਉਨ੍ਹਾਂ ਦੇ ਮਤ ਅਨੁਸਾਰ ਪਹਿਲੇ ਮਹਾਨ ਪੁਰਖਾਂ ਨੇ ਜੋਗ ਕਰ ਕੇ ਗਿਆਨ ਪਾਇਆ।",
+      "31": "‘ਤੁਸੀਂ ਕਲਿਜੁਗ ਵਿੱਚ ਅਵਤਾਰ ਧਾਰ ਕੇ ਗੁਰਗੱਦੀ ਉੱਤੇ ਬਿਰਾਜੇ ਹੋ। ਤੁਹਾਡੇ ਪੰਥ ਵਿੱਚ ਜੋਗ ਦੀ ਜੁਗਤ ਨਹੀਂ। ਫਿਰ ਤੁਸੀਂ ਸਿੱਖਾਂ ਦਾ ਉਧਾਰ ਕਿਵੇਂ ਕਰਦੇ ਹੋ?’",
+      "35": "‘ਜੋਗ ਬਿਨਾਂ ਸਿੱਧੀ ਹੱਥ ਨਹੀਂ ਆਉਂਦੀ ਤੇ ਅਨੁਭਵੀ ਗਿਆਨ ਨਹੀਂ ਮਿਲਦਾ। ਜਗਤ ਵਿੱਚ ਕਈ ਗਿਆਨੀ ਸੰਤ ਹੋਏ ਜਿਨ੍ਹਾਂ ਜੋਗ ਸਾਧ ਕੇ ਪਰਮ ਪਦ ਪਾਇਆ।’",
+      "39": "ਉਨ੍ਹਾਂ ਦਾ ਭਾਵ ਸਮਝ ਕੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਆਖਿਆ, ‘ਹੁਣ ਉਹ ਸਮਾਂ ਨਹੀਂ ਹੈ। ਸਾਡਾ ਮਤ ਭਗਤੀ-ਜੋਗ ਹੈ, ਜਿਸ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਸਾਰੀਆਂ ਸਿੱਧੀਆਂ ਹਾਜ਼ਰ ਰਹਿੰਦੀਆਂ ਹਨ।’"
+    }
   }
 }
