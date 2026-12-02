@@ -6,7 +6,7 @@ import { api } from '../lib/api';
 import { readStore, writeStore } from '../lib/storage';
 import { rememberGurbaniSearch, toggleGurbaniFavourite, useGurbaniLibrary } from '../lib/gurbaniLibrary';
 import { DEFAULTS, Tanpura } from '../lib/tanpura';
-import { RECORDING_CREDIT, RECORDINGS } from '../lib/tanpuraRecordings';
+import { recordingFor, SA_SCALES, TUNINGS } from '../lib/tanpuraRecordings';
 import { registerTanpuraControls, setTanpuraPlayer, stopTanpura, useTanpuraPlayer } from '../lib/tanpuraPlayer';
 import { GurbaniLanguageButton, GurbaniLanguageProvider, GurbaniReadingDisplay, GurbaniReadingExtras } from './GurbaniDisplay';
 import GurbaniText from './GurbaniText';
@@ -23,26 +23,24 @@ function savedSettings() {
   const saved = readStore(SETTINGS_KEY, {}) || {};
   const settings = { ...DEFAULTS };
   if (typeof saved.volume === 'number' && saved.volume >= 0 && saved.volume <= 1) settings.volume = saved.volume;
-  if (Object.hasOwn(RECORDINGS, saved.recording)) {
-    settings.recording = saved.recording;
-  } else {
-    const tuning = saved.first === 'ma' ? 'ma' : 'pa';
-    // Choose the nearest recorded Sa to the previous player’s scale and octave.
-    const scale = Number.isInteger(saved.scale) && saved.scale >= 0 && saved.scale < 12 ? saved.scale : 1;
-    const octave = [2, 3, 4].includes(Number(saved.octave)) ? Number(saved.octave) : 3;
-    const pitch = 12 * (octave + 1) + scale >= 54 ? 'bflat' : 'csharp';
-    settings.recording = `${tuning}-${pitch}`;
+  const previousTake = typeof saved.recording === 'string' && /^(pa|ma)-(csharp|bflat)$/.exec(saved.recording);
+  if (previousTake) {
+    settings.tuning = previousTake[1];
+    settings.scale = previousTake[2] === 'bflat' ? 10 : 1;
   }
+  if (Number.isInteger(saved.scale) && saved.scale >= 0 && saved.scale < SA_SCALES.length) settings.scale = saved.scale;
+  if (Object.hasOwn(TUNINGS, saved.tuning)) settings.tuning = saved.tuning;
+  else if (saved.first === 'ma') settings.tuning = 'ma';
   return settings;
 }
 
-function recordingName(id) {
-  const { tuning, sa } = RECORDINGS[id];
-  return `${tuning} · ${sa}`;
+function tuningName({ scale, tuning }) {
+  return `${TUNINGS[tuning]} · ${SA_SCALES[scale].note}3`;
 }
 
 function TanpuraPanel({ settings, change, playing, toggle, busy }) {
-  const current = RECORDINGS[settings.recording];
+  const pitch = SA_SCALES[settings.scale];
+  const current = recordingFor(settings);
   return (
     <section className="tanpura-card glass" aria-labelledby="tanpura-title">
       <div className="tanpura-head">
@@ -57,16 +55,29 @@ function TanpuraPanel({ settings, change, playing, toggle, busy }) {
       </div>
 
       <fieldset className="tanpura-choices">
-        <legend className="tanpura-label">Recording</legend>
-        <div className="tanpura-recordings">
-          {Object.values(RECORDINGS).map(({ id, tuning, sa, hz }) => (
-            <label className="tanpura-choice" key={id}>
-              <input type="radio" name="tanpura-recording" checked={settings.recording === id}
-                onChange={() => change({ recording: id })} />
+        <legend className="tanpura-label">Sa <span>{pitch.note}3 · {pitch.hz.toFixed(1)} Hz</span></legend>
+        <div className="tanpura-scales">
+          {SA_SCALES.map(({ note, harmonium }, scale) => (
+            <label className="tanpura-choice" key={note}>
+              <input type="radio" name="tanpura-scale" value={scale} checked={settings.scale === scale}
+                onChange={() => change({ scale })} />
               <span>
-                <strong>{tuning} · {sa}</strong>
-                <small>Sa ≈ {hz.toFixed(1)} Hz</small>
+                <strong>{note}</strong>
+                <small>{harmonium}</small>
               </span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset className="tanpura-choices">
+        <legend className="tanpura-label">Tuning</legend>
+        <div className="tanpura-tunings">
+          {Object.entries(TUNINGS).map(([id, label]) => (
+            <label className="tanpura-choice" key={id}>
+              <input type="radio" name="tanpura-tuning" value={id} checked={settings.tuning === id}
+                onChange={() => change({ tuning: id })} />
+              <span>{label}</span>
             </label>
           ))}
         </div>
@@ -80,8 +91,8 @@ function TanpuraPanel({ settings, change, playing, toggle, busy }) {
       </label>
 
       <p className="tanpura-credit">
-        <a href={current.sourceUrl} target="_blank" rel="noreferrer">Recording by {RECORDING_CREDIT.author}</a>{' · '}
-        <a href={RECORDING_CREDIT.licenceUrl} target="_blank" rel="noreferrer">CC BY 4.0</a> · Edited for looping and consistent volume.
+        <a href={current.sourceUrl} target="_blank" rel="noreferrer">Recording by {current.author}</a>{' · '}
+        <a href={current.licenceUrl} target="_blank" rel="noreferrer">{current.licence}</a> · Edited for looping, pitch, and volume.
       </p>
     </section>
   );
@@ -251,7 +262,7 @@ function ShabadReader({ settings, playing, toggle, busy }) {
         <button type="button" className={`tanpura-mini-play${playing ? ' on' : ''}`} onClick={toggle} disabled={busy} aria-label={playing ? 'Stop tanpura' : 'Play tanpura'}>
           {busy ? <Loader2 size={15} className="spin" /> : playing ? <Square size={13} fill="currentColor" /> : <Play size={15} fill="currentColor" />}
         </button>
-        <span className="tanpura-mini-name">Tanpura · {recordingName(settings.recording)}{playing && <i className="tanpura-dot" />}</span>
+        <span className="tanpura-mini-name">Tanpura · {tuningName(settings)}{playing && <i className="tanpura-dot" />}</span>
         <div className="tanpura-mini-tools">
           <button type="button" className="icon-btn" aria-label="Smaller text" disabled={sizeIndex === 0} onClick={() => size(sizeIndex - 1)}><Minus size={15} /></button>
           <span aria-live="polite">{TEXT_SIZES[sizeIndex]}%</span>
@@ -298,8 +309,8 @@ export default function TeamTanpura() {
   }, [tanpura]);
 
   useEffect(() => {
-    setTanpuraPlayer({ label: recordingName(settings.recording) });
-  }, [settings.recording]);
+    setTanpuraPlayer({ label: tuningName(settings) });
+  }, [settings.scale, settings.tuning]);
 
   const change = (next) => {
     const merged = { ...settings, ...next };
@@ -308,7 +319,7 @@ export default function TeamTanpura() {
     setError('');
     tanpura.update(next).catch((failure) => {
       stopTanpura();
-      setError(failure.message || 'Could not switch the tanpura recording.');
+      setError(failure.message || 'Could not change the tanpura tuning.');
     });
   };
 

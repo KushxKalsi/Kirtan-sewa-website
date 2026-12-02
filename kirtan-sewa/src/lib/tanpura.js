@@ -1,8 +1,12 @@
-import { RECORDINGS } from './tanpuraRecordings.js';
+import { recordingFor } from './tanpuraRecordings.js';
 
-export const DEFAULTS = { recording: 'pa-csharp', volume: 0.68 };
+export const DEFAULTS = { scale: 1, tuning: 'pa', volume: 0.55 };
 
-const FADE_TIME = 0.18;
+const FADE_TIME = 0.24;
+
+function sameTuning(previous, next) {
+  return previous.scale === next.scale && previous.tuning === next.tuning;
+}
 
 export class Tanpura {
   constructor(settings = DEFAULTS) {
@@ -17,9 +21,9 @@ export class Tanpura {
     };
   }
 
-  prepare(id = this.settings.recording) {
+  prepare({ id, file } = recordingFor(this.settings)) {
     if (!this.files.has(id)) {
-      const download = fetch(RECORDINGS[id].file).then((response) => {
+      const download = fetch(file).then((response) => {
         if (!response.ok) throw new Error(`Could not load the tanpura recording (${response.status}).`);
         return response.arrayBuffer();
       });
@@ -29,9 +33,10 @@ export class Tanpura {
     return this.files.get(id);
   }
 
-  decode(id) {
+  decode(recording) {
+    const { id } = recording;
     if (!this.buffers.has(id)) {
-      const decoded = this.prepare(id).then((data) => this.ctx.decodeAudioData(data.slice(0)));
+      const decoded = this.prepare(recording).then((data) => this.ctx.decodeAudioData(data.slice(0)));
       decoded.catch(() => {
         this.buffers.delete(id);
         this.files.delete(id);
@@ -51,27 +56,37 @@ export class Tanpura {
       // The audio session API is optional.
     }
     this.ctx = new AudioContext({ latencyHint: 'playback' });
+    // Roll off room rumble below the lowest Sa and soften the brightest attacks.
+    this.input = this.ctx.createBiquadFilter();
+    this.input.type = 'highpass';
+    this.input.frequency.value = 40;
+    this.input.Q.value = -3;
+    const tone = this.ctx.createBiquadFilter();
+    tone.type = 'highshelf';
+    tone.frequency.value = 2600;
+    tone.gain.value = -3;
     this.volume = this.ctx.createGain();
     this.volume.gain.value = this.settings.volume;
-    this.volume.connect(this.ctx.destination);
+    this.input.connect(tone).connect(this.volume).connect(this.ctx.destination);
   }
 
-  begin(id, buffer) {
+  begin(settings, buffer, rate) {
     const now = this.ctx.currentTime;
     const source = this.ctx.createBufferSource();
     const gain = this.ctx.createGain();
     source.buffer = buffer;
     source.loop = true;
+    source.playbackRate.value = rate;
     gain.gain.setValueAtTime(0, now);
     gain.gain.linearRampToValueAtTime(1, now + FADE_TIME);
-    source.connect(gain).connect(this.volume);
+    source.connect(gain).connect(this.input);
     source.onended = () => {
       source.disconnect();
       gain.disconnect();
     };
     source.start(now);
     this.fadeOut(now);
-    this.active = { id, source, gain };
+    this.active = { settings, source, gain };
   }
 
   fadeOut(now) {
@@ -95,18 +110,19 @@ export class Tanpura {
     this.setup();
     if (this.ctx.state !== 'running') await this.ctx.resume();
     while (run === this.run) {
-      const id = this.settings.recording;
+      const settings = this.settings;
+      const recording = recordingFor(settings);
       let buffer;
       try {
-        buffer = await this.decode(id);
+        buffer = await this.decode(recording);
       } catch (error) {
         if (run !== this.run) return false;
-        if (id !== this.settings.recording) continue;
+        if (!sameTuning(settings, this.settings)) continue;
         throw error;
       }
       if (run !== this.run) return false;
-      if (id !== this.settings.recording) continue;
-      this.begin(id, buffer);
+      if (!sameTuning(settings, this.settings)) continue;
+      this.begin(settings, buffer, recording.rate);
       this.playing = true;
       document.addEventListener('visibilitychange', this.onVisibility);
       this.keepAwake();
@@ -125,21 +141,22 @@ export class Tanpura {
   }
 
   async update(next) {
-    const previous = this.settings.recording;
-    this.settings = { ...this.settings, ...next };
+    const previous = this.settings;
+    const settings = { ...previous, ...next };
+    this.settings = settings;
     if (this.ctx && 'volume' in next) this.volume.gain.setTargetAtTime(next.volume, this.ctx.currentTime, 0.04);
-    const id = this.settings.recording;
-    if (id === previous) return;
+    if (sameTuning(previous, settings)) return;
     const edit = ++this.edit;
     if (!this.playing) {
       this.prepare().catch(() => {});
       return;
     }
-    if (this.active?.id === id) return;
+    if (this.active && sameTuning(this.active.settings, settings)) return;
     const run = this.run;
+    const recording = recordingFor(settings);
     try {
-      const buffer = await this.decode(id);
-      if (edit === this.edit && run === this.run) this.begin(id, buffer);
+      const buffer = await this.decode(recording);
+      if (edit === this.edit && run === this.run) this.begin(settings, buffer, recording.rate);
     } catch (error) {
       if (edit === this.edit && run === this.run) throw error;
     }
