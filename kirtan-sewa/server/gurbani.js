@@ -6,7 +6,7 @@ import { promisify } from 'node:util';
 import { createGunzip, gunzip } from 'node:zlib';
 import { SURAJ_PARKASH_VOLUMES } from '../shared/surajParkash.js';
 
-const CORPORA = { sggs: 'shabados-4.8.7-sggs', dasam: 'shabados-4.8.7-dasam' };
+const CORPORA = { sggs: 'shabados-4.8.7-sggs', dasam: 'shabados-4.8.7-dasam', vaaran: 'shabados-4.8.7-vaaran' };
 const versions = Object.values(CORPORA);
 const bookByVersion = new Map(Object.entries(CORPORA).map(([book, version]) => [version, book]));
 const PAATHS = 'shabados-4.8.7-paaths-vaaran';
@@ -229,9 +229,9 @@ export function createGurbaniStore(pool) {
         previousVolumeLastPanna: previousVolume && books[previousVolume.id].pages.length,
       };
     },
-    async search(query, page, book = 'sggs') {
+    async search(query, page, book = 'sggs', { includeVaaran = true } = {}) {
       const local = await prepare();
-      const sourceVersions = book === 'all' ? versions : [CORPORA[book]];
+      const sourceVersions = book === 'all' ? versions.filter((version) => includeVaaran || version !== CORPORA.vaaran) : [CORPORA[book]];
       return pool ? postgresSearch(pool, query, page, sourceVersions) : localSearch(local.lines, query, page, sourceVersions);
     },
     async shabad(id, book = 'sggs') {

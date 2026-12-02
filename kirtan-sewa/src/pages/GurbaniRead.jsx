@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { BookOpen, ChevronDown, List } from 'lucide-react';
-import { ASA_DI_VAAR_PAATH_ID, GURBANI_READING_BOOKS, GURBANI_DISPLAY, SARBLOH_TRANSLATION_LANGUAGES, SARBLOH_TRANSLITERATION_SCRIPTS, gurbaniAngPath, isGurbaniReadingPage, isVaaranPaath } from '../../shared/gurbani';
+import { ASA_DI_VAAR_PAATH_ID, GURBANI_READING_BOOKS, GURBANI_DISPLAY, SARBLOH_TRANSLATION_LANGUAGES, SARBLOH_TRANSLITERATION_SCRIPTS, VAARAN_BOOK, gurbaniAngPath, isGurbaniReadingPage, isVaaranPaath } from '../../shared/gurbani';
 import { SURAJ_PARKASH_VOLUMES, SURAJ_TRANSLATION_LANGUAGES, surajParkashPath } from '../../shared/surajParkash';
 import { api } from '../lib/api';
 import { GurbaniReadingDisplay, GurbaniReadingExtras, useGurbaniLanguages } from '../components/GurbaniDisplay';
@@ -14,10 +14,7 @@ const READ_BACK = { to: '/gurbani/read', label: 'Back to Read' };
 const SURAJ_PARKASH_TITLE = 'Suraj Parkash Granth';
 const SURAJ_PARKASH_GURMUKHI = 'ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ';
 const SARBLOH_READING_LANGUAGES = [...SARBLOH_TRANSLATION_LANGUAGES, ...SARBLOH_TRANSLITERATION_SCRIPTS];
-const VAARAN_TITLE = 'Vaaran Bhai Gurdas Ji';
-const VAARAN_GURMUKHI = 'ਵਾਰਾਂ ਭਾਈ ਗੁਰਦਾਸ ਜੀ';
 const VAARAN_PATH = '/gurbani/read/paath/vaaran';
-const VAARAN_LANGUAGES = ['pa', 'en', 'roman', 'deva', 'shah'];
 
 function useReading(load) {
   const [response, setResponse] = useState(null);
@@ -156,7 +153,7 @@ export function GurbaniRead() {
             {paaths.filter(({ id }) => !isVaaranPaath(id)).map(({ id, ...paath }) => (
               <PaathLink key={id} to={paathPath(id)} {...paath} />
             ))}
-            {paaths.some(({ id }) => isVaaranPaath(id)) && <PaathLink to={VAARAN_PATH} title={VAARAN_TITLE} gurmukhi={VAARAN_GURMUKHI} />}
+            {paaths.some(({ id }) => isVaaranPaath(id)) && <PaathLink to={VAARAN_PATH} title={VAARAN_BOOK.title} gurmukhi={VAARAN_BOOK.gurmukhi} />}
           </ul>
         )}
       </section>
@@ -166,7 +163,7 @@ export function GurbaniRead() {
 
 export function GurbaniVaaran() {
   const { response, retry } = useReading(api.gurbaniPaaths);
-  return <GurbaniPage title={VAARAN_TITLE} gurmukhi={VAARAN_GURMUKHI} back={READ_BACK} availableLanguages={VAARAN_LANGUAGES}>
+  return <GurbaniPage title={VAARAN_BOOK.title} gurmukhi={VAARAN_BOOK.gurmukhi} back={READ_BACK} availableLanguages={VAARAN_BOOK.languages}>
     <ReadingStatus response={response} retry={retry} message="Loading vaars…" />
     {response?.data && <ul className="gurbani-paath-list">
       {response.data.paaths.filter(({ id }) => isVaaranPaath(id)).map(({ id, ...paath }) => (
@@ -291,13 +288,13 @@ function PannaReading({ label, data, loadEdition, availableLanguages, dandaPause
 export function GurbaniPaath() {
   const { id } = useParams();
   const vaaran = isVaaranPaath(Number(id));
-  const availableLanguages = vaaran ? VAARAN_LANGUAGES : undefined;
+  const availableLanguages = vaaran ? VAARAN_BOOK.languages : undefined;
   const navigate = useNavigate();
   const load = useCallback((signal) => api.gurbaniPaath(id, signal), [id]);
   const { response, retry } = useReading(load);
   const paath = response?.data;
   return (
-    <GurbaniPage title={paath?.title || 'Paath'} gurmukhi={paath?.gurmukhi} subtitle={vaaran ? VAARAN_TITLE : undefined}
+    <GurbaniPage title={paath?.title || 'Paath'} gurmukhi={paath?.gurmukhi} subtitle={vaaran ? VAARAN_BOOK.title : undefined}
       back={vaaran ? { to: VAARAN_PATH, label: 'Back to Vaaran' } : READ_BACK} adjustableText availableLanguages={availableLanguages}>
       <ReadingStatus response={response} retry={retry} message="Loading paath…" />
       {paath && (

@@ -36,7 +36,7 @@ async function request(path, { method = 'GET', body, token, device, signal } = {
 
 export const api = {
   site: () => request('/public'),
-  searchGurbani: (q, page, signal) => request(`/gurbani/search?${new URLSearchParams({ q, page, book: 'all', v: 2 })}`, { signal }),
+  searchGurbani: (q, page, signal) => request(`/gurbani/search?${new URLSearchParams({ q, page, book: 'all', v: 3 })}`, { signal }),
   gurbaniShabad: (id, book, signal) => request(`/gurbani/shabads/${encodeURIComponent(id)}?${new URLSearchParams({ book })}`, { signal }),
   gurbaniPaaths: (signal) => request('/gurbani/paaths?v=2', { signal }),
   gurbaniPaath: (id, signal) => request(`/gurbani/paaths/${encodeURIComponent(id)}?chapters=2&reading=1`, { signal }),

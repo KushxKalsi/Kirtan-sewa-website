@@ -3,6 +3,14 @@ export const GURBANI_BOOKS = {
   dasam: { title: 'Sri Dasam Granth', gurmukhi: 'ਸ੍ਰੀ ਦਸਮ ਗ੍ਰੰਥ', pageLabel: 'Panna', lastAng: 1428, route: 'dasam' },
 };
 
+export const VAARAN_BOOK = {
+  title: 'Vaaran Bhai Gurdas Ji',
+  gurmukhi: 'ਵਾਰਾਂ ਭਾਈ ਗੁਰਦਾਸ ਜੀ',
+  pageLabel: 'Vaar',
+  languages: ['pa', 'en', 'roman', 'deva', 'shah'],
+};
+export const GURBANI_SHABAD_BOOKS = { ...GURBANI_BOOKS, vaaran: VAARAN_BOOK };
+
 export const GURBANI_READING_BOOKS = {
   ...GURBANI_BOOKS,
   sarbloh: {
@@ -35,8 +43,8 @@ export function isVaaranPaath(id) {
   return Number.isInteger(id) && id > VAARAN_PAATH_ID_OFFSET && id <= VAARAN_PAATH_ID_OFFSET + VAARAN_COUNT;
 }
 
-function isGurbaniBook(book) {
-  return typeof book === 'string' && Object.hasOwn(GURBANI_BOOKS, book);
+export function isGurbaniShabadBook(book) {
+  return typeof book === 'string' && Object.hasOwn(GURBANI_SHABAD_BOOKS, book);
 }
 
 export function isGurbaniReadingPage(book, ang) {
@@ -45,7 +53,7 @@ export function isGurbaniReadingPage(book, ang) {
 }
 
 export function isGurbaniShabadLine(book, shabadId, lineId) {
-  return isGurbaniBook(book)
+  return isGurbaniShabadBook(book)
     && typeof shabadId === 'string' && /^[a-z0-9]{3}$/i.test(shabadId)
     && typeof lineId === 'string' && /^[a-z0-9]{4}$/i.test(lineId);
 }

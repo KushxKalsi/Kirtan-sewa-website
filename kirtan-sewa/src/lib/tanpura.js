@@ -1,11 +1,12 @@
 import { recordingFor } from './tanpuraRecordings.js';
 
-export const DEFAULTS = { scale: 1, tuning: 'pa', volume: 0.55 };
+export const DEFAULTS = { scale: 1, tuning: 'pa', recordingSet: 'youtube', volume: 0.45 };
 
 const FADE_TIME = 0.24;
+const DECODED_RECORDING_LIMIT = 6;
 
-function sameTuning(previous, next) {
-  return previous.scale === next.scale && previous.tuning === next.tuning;
+function sameRecording(previous, next) {
+  return previous.scale === next.scale && previous.tuning === next.tuning && previous.recordingSet === next.recordingSet;
 }
 
 export class Tanpura {
@@ -35,15 +36,21 @@ export class Tanpura {
 
   decode(recording) {
     const { id } = recording;
-    if (!this.buffers.has(id)) {
-      const decoded = this.prepare(recording).then((data) => this.ctx.decodeAudioData(data.slice(0)));
-      decoded.catch(() => {
-        this.buffers.delete(id);
-        this.files.delete(id);
-      });
-      this.buffers.set(id, decoded);
+    const cached = this.buffers.get(id);
+    if (cached) {
+      this.buffers.delete(id);
+      this.buffers.set(id, cached);
+      return cached;
     }
-    return this.buffers.get(id);
+    const decoded = this.prepare(recording).then((data) => this.ctx.decodeAudioData(data.slice(0)));
+    this.buffers.set(id, decoded);
+    if (this.buffers.size > DECODED_RECORDING_LIMIT) this.buffers.delete(this.buffers.keys().next().value);
+    decoded.catch(() => {
+      if (this.buffers.get(id) !== decoded) return;
+      this.buffers.delete(id);
+      this.files.delete(id);
+    });
+    return decoded;
   }
 
   setup() {
@@ -63,8 +70,8 @@ export class Tanpura {
     this.input.Q.value = -3;
     const tone = this.ctx.createBiquadFilter();
     tone.type = 'highshelf';
-    tone.frequency.value = 2600;
-    tone.gain.value = -3;
+    tone.frequency.value = 2200;
+    tone.gain.value = -6;
     this.volume = this.ctx.createGain();
     this.volume.gain.value = this.settings.volume;
     this.input.connect(tone).connect(this.volume).connect(this.ctx.destination);
@@ -117,11 +124,11 @@ export class Tanpura {
         buffer = await this.decode(recording);
       } catch (error) {
         if (run !== this.run) return false;
-        if (!sameTuning(settings, this.settings)) continue;
+        if (!sameRecording(settings, this.settings)) continue;
         throw error;
       }
       if (run !== this.run) return false;
-      if (!sameTuning(settings, this.settings)) continue;
+      if (!sameRecording(settings, this.settings)) continue;
       this.begin(settings, buffer, recording.rate);
       this.playing = true;
       document.addEventListener('visibilitychange', this.onVisibility);
@@ -145,13 +152,13 @@ export class Tanpura {
     const settings = { ...previous, ...next };
     this.settings = settings;
     if (this.ctx && 'volume' in next) this.volume.gain.setTargetAtTime(next.volume, this.ctx.currentTime, 0.04);
-    if (sameTuning(previous, settings)) return;
+    if (sameRecording(previous, settings)) return;
     const edit = ++this.edit;
     if (!this.playing) {
       this.prepare().catch(() => {});
       return;
     }
-    if (this.active && sameTuning(this.active.settings, settings)) return;
+    if (this.active && sameRecording(this.active.settings, settings)) return;
     const run = this.run;
     const recording = recordingFor(settings);
     try {

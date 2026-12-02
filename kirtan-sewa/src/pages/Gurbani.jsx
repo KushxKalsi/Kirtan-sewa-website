@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link, Navigate, Route, Routes, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import { BookOpen, ChevronDown, Delete, Folder, Keyboard, Search, Star } from 'lucide-react';
-import { GURBANI_BOOKS } from '../../shared/gurbani';
+import { GURBANI_SHABAD_BOOKS, isGurbaniShabadBook } from '../../shared/gurbani';
 import { api } from '../lib/api';
 import { clearGurbaniHistory, rememberGurbaniSearch, toggleGurbaniFavourite, useGurbaniLibrary } from '../lib/gurbaniLibrary';
 import GurbaniShabadLink from '../components/GurbaniShabadLink';
@@ -360,7 +360,10 @@ function GurbaniShabad() {
   const [attempt, setAttempt] = useState(0);
   const { favourites } = useGurbaniLibrary();
   const lineId = params.get('line');
-  const book = params.get('book') === 'dasam' ? 'dasam' : 'sggs';
+  const requestedBook = params.get('book');
+  const book = isGurbaniShabadBook(requestedBook) ? requestedBook : 'sggs';
+  const { title, pageLabel, languages } = GURBANI_SHABAD_BOOKS[book];
+  const passage = book === 'vaaran' ? 'Pauri' : 'Shabad';
   const back = new URLSearchParams(params);
   back.delete('line');
   back.delete('book');
@@ -389,8 +392,8 @@ function GurbaniShabad() {
   const saved = favourites.some((line) => line.shabadId === id);
 
   return (
-    <GurbaniPage title="Shabad" adjustableText
-      subtitle={lines && `${GURBANI_BOOKS[book].title} · ${GURBANI_BOOKS[book].pageLabel} ${firstAng}${firstAng === lastAng ? '' : `–${lastAng}`}`}
+    <GurbaniPage title={passage} adjustableText availableLanguages={languages}
+      subtitle={lines && `${title} · ${pageLabel} ${firstAng}${firstAng === lastAng ? '' : `–${lastAng}`}`}
       back={backLink}>
       {favouriteLine && (
         <div className="gurbani-reader-actions">
@@ -398,13 +401,13 @@ function GurbaniShabad() {
           <FavouriteButton line={favouriteLine} saved={saved} showLabel />
         </div>
       )}
-      {!response && <p role="status">Loading shabad…</p>}
+      {!response && <p role="status">Loading {passage.toLowerCase()}…</p>}
       {response?.error && (
         <p role="alert">{response.error} {!response.missing && <button className="gurbani-text-button" type="button" onClick={() => { setResponse(null); setAttempt((count) => count + 1); }}>Try again</button>}</p>
       )}
       {lines && (
-        <GurbaniReadingDisplay ids={lines.map(({ id }) => id)} hasRoman>
-          <article className="gurbani-shabad" aria-label="Full shabad">
+        <GurbaniReadingDisplay ids={lines.map(({ id }) => id)} hasRoman availableLanguages={languages}>
+          <article className="gurbani-shabad" aria-label={`Full ${passage.toLowerCase()}`}>
             {lines.map((line) => (
               <div className={`gurbani-shabad-line${lineId === line.id ? ' gurbani-matched-line' : ''}`} key={line.id}>
                 <p lang="pa-Guru" className="gurmukhi gurbani-verse"><GurbaniText text={line.text} /></p>

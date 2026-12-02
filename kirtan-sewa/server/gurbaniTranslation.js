@@ -66,6 +66,8 @@ export function isGurbaniDraftComplete({ groups }, entries) {
 
 export async function loadGurbaniDraft(request) {
   const { key, opening, openingKind } = request;
+  const bundled = opening && { entries: opening, kind: openingKind, partial: !isGurbaniDraftComplete(request, opening) };
+  if (bundled?.kind === 'reading' && !bundled.partial) return bundled;
   for (const cacheKey of [`${key}-batch`, key]) {
     const stored = await kv.get(cacheKey);
     if (stored) {
@@ -73,7 +75,7 @@ export async function loadGurbaniDraft(request) {
       return { entries, kind: 'draft', partial: !isGurbaniDraftComplete(request, entries) };
     }
   }
-  return opening && { entries: opening, kind: openingKind, partial: !isGurbaniDraftComplete(request, opening) };
+  return bundled;
 }
 
 export async function saveGurbaniDraft({ key }, entries, { batch = false } = {}) {

@@ -9,7 +9,7 @@ import { gurbaniQuery } from './gurbani.js';
 import { sarblohPunjabiSource, sarblohTranslation } from './gurbaniTranslation.js';
 import { surajPublishedTranslation, surajTranslation } from './surajTranslation.js';
 import { SURAJ_TRANSLATION_LANGUAGES } from '../shared/surajParkash.js';
-import { GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, SARBLOH_TRANSLATION_LANGUAGES, SARBLOH_TRANSLITERATION_SCRIPTS, isGurbaniReadingPage, isGurbaniShabadLine } from '../shared/gurbani.js';
+import { GURBANI_BOOKS, GURBANI_READING_BOOKS, GURBANI_DISPLAY, GURBANI_DISPLAY_LIMIT, SARBLOH_TRANSLATION_LANGUAGES, SARBLOH_TRANSLITERATION_SCRIPTS, isGurbaniReadingPage, isGurbaniShabadBook, isGurbaniShabadLine } from '../shared/gurbani.js';
 import { initPush, pushPublicKey, addSubscription, notifyPhone, addAdminSubscription, removeAdminSubscription, adminDeviceCount, notifyAdmins, addPublicSubscription, notifyEveryone, everyoneCount } from './push.js';
 import { GURPURAB_KINDS, isMonthly, topUpMonthlyDays } from './gurpurabs.js';
 import { applyJantriDates, editJantriDay, refreshJantri } from './jantri.js';
@@ -908,8 +908,9 @@ app.get('/api/gurbani/search', async (req, res) => {
   const query = gurbaniQuery(q);
   if (!query) fail(400, 'Enter Gurbani in Gurmukhi or Romanized Punjabi.');
   if (typeof page !== 'string' || !/^[1-9][0-9]{0,2}$/.test(page)) fail(400, 'Invalid search page.');
-  if (typeof book !== 'string' || (book !== 'all' && !Object.hasOwn(GURBANI_BOOKS, book))) fail(400, 'Choose a valid book.');
-  const results = await gurbani.search(query, Number(page), book);
+  if (book !== 'all' && !isGurbaniShabadBook(book)) fail(400, 'Choose a valid book.');
+  // Older app builds use v=2 and only know how to open SGGS and Dasam results.
+  const results = await gurbani.search(query, Number(page), book, { includeVaaran: req.query.v !== '2' });
   res.set('Cache-Control', 'public, max-age=300');
   res.json(results);
 });
@@ -917,7 +918,7 @@ app.get('/api/gurbani/search', async (req, res) => {
 app.get('/api/gurbani/shabads/:id', async (req, res) => {
   const { book = 'sggs' } = req.query;
   if (!/^[a-z0-9]{3}$/i.test(req.params.id)) fail(404, 'Shabad not found.');
-  if (typeof book !== 'string' || !Object.hasOwn(GURBANI_BOOKS, book)) fail(404, 'Book not found.');
+  if (!isGurbaniShabadBook(book)) fail(404, 'Book not found.');
   const shabad = await gurbani.shabad(req.params.id, book);
   if (!shabad) fail(404, 'Shabad not found.');
   res.set('Cache-Control', 'public, max-age=86400');

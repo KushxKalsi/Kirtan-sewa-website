@@ -79,16 +79,16 @@
   text-transform: none;
 }
 .tanpura-scales,
-.tanpura-tunings {
+.tanpura-options {
   display: grid;
   gap: 8px;
 }
 .tanpura-scales {
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
-.tanpura-tunings {
+.tanpura-options {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  max-width: 200px;
+  max-width: 280px;
   font-weight: 600;
 }
 .tanpura-choice {

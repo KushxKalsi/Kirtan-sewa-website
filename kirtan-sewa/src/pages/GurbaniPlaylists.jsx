@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useId, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { FolderPlus, Pencil, Trash2 } from 'lucide-react';
-import { GURBANI_READING_BOOKS, gurbaniAngPath, isGurbaniReadingPage, isGurbaniShabadLine } from '../../shared/gurbani';
+import { GURBANI_READING_BOOKS, GURBANI_SHABAD_BOOKS, gurbaniAngPath, isGurbaniReadingPage, isGurbaniShabadLine } from '../../shared/gurbani';
 import { useAuth } from '../components/AuthContext';
 import { GurbaniReadingDisplay } from '../components/GurbaniDisplay';
 import GurbaniShabadLink from '../components/GurbaniShabadLink';
@@ -185,7 +185,8 @@ export function SaveAngButton({ book, ang }) {
 
 export function SaveShabadButton({ line, query, compact = false }) {
   const { book = 'sggs', shabadId, id } = line;
-  return <SavePlaylistButton entry={{ book, shabadId, id }} label="Save shabad to playlist" query={query} compact={compact} />;
+  const passage = book === 'vaaran' ? 'pauri' : 'shabad';
+  return <SavePlaylistButton entry={{ book, shabadId, id }} label={`Save ${passage} to playlist`} query={query} compact={compact} />;
 }
 
 export function GurbaniPlaylistProvider({ children }) {
@@ -195,8 +196,8 @@ export function GurbaniPlaylistProvider({ children }) {
   const [target, setTarget] = useState(null);
   const toast = useToast();
   const entry = target?.entry || pendingEntry(new URLSearchParams(search).get('save'));
-  const bookInfo = entry && GURBANI_READING_BOOKS[entry.book];
-  const saveLabel = entry?.shabadId ? 'shabad' : bookInfo?.pageLabel || 'page';
+  const bookInfo = entry && (entry.shabadId ? GURBANI_SHABAD_BOOKS : GURBANI_READING_BOOKS)[entry.book];
+  const saveLabel = entry?.shabadId ? (entry.book === 'vaaran' ? 'pauri' : 'shabad') : bookInfo?.pageLabel || 'page';
 
   const close = useCallback(() => {
     setTarget(null);

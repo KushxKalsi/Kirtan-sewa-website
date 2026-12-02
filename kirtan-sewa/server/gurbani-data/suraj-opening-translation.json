@@ -1,30 +1,50 @@
 {
-  "en": {
-    "0": "The first Raas begins.",
-    "1": "There is one Creator, known by the grace of the True Guru.",
-    "3": "Here begins the first Raas of Sri Gur Pratap Suraj Granth.",
-    "5": "Unchanging through past, present and future, the One sustains the whole web of the world. Whoever beholds the Timeless Creator is freed from the snare of time and death.",
-    "7": "Earth, sun, fire, the lord of death and wind all stand in awe of the One. Know in your heart that the Divine remains established in its own nature.",
-    "9": "The One’s mystery cannot be grasped. When one meets the One, delusion falls away. One attains union through righteous deeds and devotion.",
-    "11": "By the sun’s light the world appears. Yet ignorance makes a rope seem like a snake. The light of understanding dispels that mistaken notion and the darkness behind it.",
-    "13": "The world has five aspects. Being, awareness and bliss are joined by name and form. The saints let go of name and form in their hearts and cultivate the other three.",
-    "17": "The poet bows to Speech, whose face bears a sandalwood mark. Neither the moon nor a lotus compares with her beauty. Even the gods praise her, and her words bring joy to the world.",
-    "25": "Speech is a boat across the sea of obstacles and protects the poet’s honour. She gives comfort and refuge, moving with a dignity no elephant can equal. With lotus in hand and doe-like eyes, she surpasses even Rati in beauty and carries the poet across.",
-    "33": "Guru Nanak’s gracious words scatter vices like startled birds. For those who have yet to know the Creator within, he sings the Creator’s praise. Pretence fades like stars at sunrise. The poet sees the Creator in Guru Nanak, who carries his servants across like a boat.",
-    "39": "Guru Angad’s teaching frees the way ahead, and joy comes when it settles in the heart. The son of Bhai Pheru is exalted, with eyes lovelier than lotuses. As the sun dispels darkness, he removes every trace of vice."
+  "1": {
+    "en": {
+      "0": "The first Raas begins.",
+      "1": "There is one Creator, known by the grace of the True Guru.",
+      "3": "Here begins the first Raas of Sri Gur Pratap Suraj Granth.",
+      "5": "Unchanging through past, present and future, the One sustains the whole web of the world. Whoever beholds the Timeless Creator is freed from the snare of time and death.",
+      "7": "Earth, sun, fire, the lord of death and wind all stand in awe of the One. Know in your heart that the Divine remains established in its own nature.",
+      "9": "The One’s mystery cannot be grasped. When one meets the One, delusion falls away. One attains union through righteous deeds and devotion.",
+      "11": "By the sun’s light the world appears. Yet ignorance makes a rope seem like a snake. The light of understanding dispels that mistaken notion and the darkness behind it.",
+      "13": "The world has five aspects. Being, awareness and bliss are joined by name and form. The saints let go of name and form in their hearts and cultivate the other three.",
+      "17": "The poet bows to Speech, whose face bears a sandalwood mark. Neither the moon nor a lotus compares with her beauty. Even the gods praise her, and her words bring joy to the world.",
+      "25": "Speech is a boat across the sea of obstacles and protects the poet’s honour. She gives comfort and refuge, moving with a dignity no elephant can equal. With lotus in hand and doe-like eyes, she surpasses even Rati in beauty and carries the poet across.",
+      "33": "Guru Nanak’s gracious words scatter vices like startled birds. For those who have yet to know the Creator within, he sings the Creator’s praise. Pretence fades like stars at sunrise. The poet sees the Creator in Guru Nanak, who carries his servants across like a boat.",
+      "39": "Guru Angad’s teaching frees the way ahead, and joy comes when it settles in the heart. The son of Bhai Pheru is exalted, with eyes lovelier than lotuses. As the sun dispels darkness, he removes every trace of vice."
+    },
+    "pa": {
+      "0": "ਪਹਿਲੀ ਰਾਸਿ ਆਰੰਭ ਹੁੰਦੀ ਹੈ।",
+      "1": "ਇੱਕੋ ਸਿਰਜਣਹਾਰ ਹੈ, ਜਿਸ ਦੀ ਪਛਾਣ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਹੁੰਦੀ ਹੈ।",
+      "3": "ਇੱਥੋਂ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਆਰੰਭ ਹੁੰਦੀ ਹੈ।",
+      "5": "ਅਤੀਤ, ਵਰਤਮਾਨ ਅਤੇ ਭਵਿੱਖ ਵਿੱਚ ਅਡੋਲ ਰਹਿਣ ਵਾਲਾ ਪਰਮਾਤਮਾ ਸਾਰੇ ਜਗਤ ਦਾ ਆਸਰਾ ਹੈ। ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਪਛਾਣਨ ਵਾਲਾ ਕਾਲ ਦੀ ਫਾਹੀ ਤੋਂ ਛੁੱਟ ਜਾਂਦਾ ਹੈ।",
+      "7": "ਧਰਤੀ, ਸੂਰਜ, ਅੱਗ, ਜਮ ਅਤੇ ਹਵਾ ਸਭ ਉਸ ਦੇ ਹੁਕਮ ਵਿੱਚ ਹਨ। ਹਿਰਦੇ ਵਿੱਚ ਜਾਣੋ ਕਿ ਪਰਮਾਤਮਾ ਆਪਣੇ ਸਰੂਪ ਵਿੱਚ ਅਡੋਲ ਰਹਿੰਦਾ ਹੈ।",
+      "9": "ਪਰਮਾਤਮਾ ਦਾ ਭੇਤ ਸਮਝ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਉਸ ਨਾਲ ਮਿਲਾਪ ਹੋਣ ਤੇ ਭਰਮ ਮਿਟ ਜਾਂਦਾ ਹੈ। ਧਰਮ ਦੇ ਕਰਮਾਂ ਅਤੇ ਭਗਤੀ ਨਾਲ ਉਸ ਨਾਲ ਏਕਤਾ ਦੀ ਪ੍ਰਾਪਤੀ ਹੁੰਦੀ ਹੈ।",
+      "11": "ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਨਾਲ ਜਗਤ ਦਿਸਦਾ ਹੈ। ਅਗਿਆਨ ਕਰਕੇ ਰੱਸੀ ਵੀ ਸੱਪ ਜਾਪ ਸਕਦੀ ਹੈ। ਗਿਆਨ ਦੀ ਰੌਸ਼ਨੀ ਇਹ ਭੁਲੇਖਾ ਅਤੇ ਉਸ ਦਾ ਹਨੇਰਾ ਦੂਰ ਕਰ ਦਿੰਦੀ ਹੈ।",
+      "13": "ਜਗਤ ਦੇ ਪੰਜ ਪੱਖ ਹਨ। ਸਤਿ, ਚੇਤਨਾ ਅਤੇ ਆਨੰਦ ਨਾਲ ਨਾਮ ਤੇ ਰੂਪ ਵੀ ਹਨ। ਸੰਤ ਆਪਣੇ ਹਿਰਦੇ ਵਿੱਚੋਂ ਨਾਮ ਤੇ ਰੂਪ ਦਾ ਮੋਹ ਹਟਾ ਕੇ ਪਹਿਲੇ ਤਿੰਨਾਂ ਨੂੰ ਸੰਭਾਲਦੇ ਹਨ।",
+      "17": "ਕਵੀ ਬਾਣੀ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹੈ। ਉਸ ਦੇ ਮੱਥੇ ਉੱਤੇ ਚੰਦਨ ਦਾ ਤਿਲਕ ਹੈ। ਚੰਦ ਤੇ ਕਮਲ ਵੀ ਉਸ ਦੀ ਸੁੰਦਰਤਾ ਦੀ ਬਰਾਬਰੀ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਦੇਵਤੇ ਉਸ ਦੀ ਵਡਿਆਈ ਕਰਦੇ ਹਨ ਅਤੇ ਉਸ ਦੀ ਬਾਣੀ ਜਗਤ ਨੂੰ ਖੁਸ਼ੀ ਦਿੰਦੀ ਹੈ।",
+      "25": "ਬਾਣੀ ਰੁਕਾਵਟਾਂ ਦੇ ਸਮੁੰਦਰ ਵਿੱਚ ਬੇੜੀ ਵਾਂਗ ਹੈ ਅਤੇ ਕਵੀ ਦੀ ਇੱਜ਼ਤ ਦੀ ਰਾਖੀ ਕਰਦੀ ਹੈ। ਉਹ ਆਪਣੀ ਸ਼ਰਨ ਆਇਆਂ ਨੂੰ ਸੁਖ ਦਿੰਦੀ ਹੈ ਅਤੇ ਉਸ ਦੀ ਚਾਲ ਹਾਥੀ ਦੀ ਚਾਲ ਤੋਂ ਵੀ ਗੰਭੀਰ ਹੈ। ਹੱਥ ਵਿੱਚ ਕਮਲ ਅਤੇ ਹਿਰਨੀ ਵਰਗੀਆਂ ਅੱਖਾਂ ਵਾਲੀ ਬਾਣੀ ਸੁੰਦਰਤਾ ਵਿੱਚ ਰਤੀ ਤੋਂ ਵੀ ਅੱਗੇ ਹੈ ਅਤੇ ਕਵੀ ਨੂੰ ਪਾਰ ਲੰਘਾਉਂਦੀ ਹੈ।",
+      "33": "ਗੁਰੂ ਨਾਨਕ ਦੇ ਮਿੱਠੇ ਬਚਨ ਵਿਕਾਰਾਂ ਨੂੰ ਪੰਛੀਆਂ ਵਾਂਗ ਉਡਾ ਦਿੰਦੇ ਹਨ। ਜਿਨ੍ਹਾਂ ਨੇ ਕਰਤਾਰ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਨਹੀਂ ਪਛਾਣਿਆ, ਉਨ੍ਹਾਂ ਦੇ ਭਲੇ ਲਈ ਗੁਰੂ ਜੀ ਕਰਤਾਰ ਦੀ ਸਿਫ਼ਤ ਕਰਦੇ ਹਨ। ਜਿਵੇਂ ਸੂਰਜ ਚੜ੍ਹਨ ਨਾਲ ਤਾਰੇ ਛਿਪ ਜਾਂਦੇ ਹਨ, ਤਿਵੇਂ ਪਖੰਡ ਦੂਰ ਹੁੰਦਾ ਹੈ। ਕਵੀ ਗੁਰੂ ਨਾਨਕ ਵਿੱਚ ਕਰਤਾਰ ਦਾ ਰੂਪ ਵੇਖਦਾ ਹੈ, ਜੋ ਸੇਵਕਾਂ ਨੂੰ ਬੇੜੀ ਵਾਂਗ ਪਾਰ ਲੰਘਾਉਂਦੇ ਹਨ।",
+      "39": "ਗੁਰੂ ਅੰਗਦ ਦਾ ਉਪਦੇਸ਼ ਰਾਹ ਦੀਆਂ ਰੁਕਾਵਟਾਂ ਦੂਰ ਕਰਦਾ ਹੈ। ਇਹ ਉਪਦੇਸ਼ ਹਿਰਦੇ ਵਿੱਚ ਵੱਸੇ ਤਾਂ ਆਨੰਦ ਮਿਲਦਾ ਹੈ। ਭਾਈ ਫੇਰੂ ਦੇ ਸੁਪੁੱਤਰ ਉੱਚੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਨੈਣ ਕਮਲਾਂ ਤੋਂ ਵੀ ਸੋਹਣੇ ਹਨ। ਜਿਵੇਂ ਸੂਰਜ ਹਨੇਰਾ ਦੂਰ ਕਰਦਾ ਹੈ, ਤਿਵੇਂ ਗੁਰੂ ਜੀ ਵਿਕਾਰਾਂ ਦਾ ਨਾਮੋ-ਨਿਸ਼ਾਨ ਮਿਟਾ ਦਿੰਦੇ ਹਨ।"
+    }
   },
-  "pa": {
-    "0": "ਪਹਿਲੀ ਰਾਸਿ ਆਰੰਭ ਹੁੰਦੀ ਹੈ।",
-    "1": "ਇੱਕੋ ਸਿਰਜਣਹਾਰ ਹੈ, ਜਿਸ ਦੀ ਪਛਾਣ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਹੁੰਦੀ ਹੈ।",
-    "3": "ਇੱਥੋਂ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ ਦੀ ਪਹਿਲੀ ਰਾਸਿ ਆਰੰਭ ਹੁੰਦੀ ਹੈ।",
-    "5": "ਅਤੀਤ, ਵਰਤਮਾਨ ਅਤੇ ਭਵਿੱਖ ਵਿੱਚ ਅਡੋਲ ਰਹਿਣ ਵਾਲਾ ਪਰਮਾਤਮਾ ਸਾਰੇ ਜਗਤ ਦਾ ਆਸਰਾ ਹੈ। ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਪਛਾਣਨ ਵਾਲਾ ਕਾਲ ਦੀ ਫਾਹੀ ਤੋਂ ਛੁੱਟ ਜਾਂਦਾ ਹੈ।",
-    "7": "ਧਰਤੀ, ਸੂਰਜ, ਅੱਗ, ਜਮ ਅਤੇ ਹਵਾ ਸਭ ਉਸ ਦੇ ਹੁਕਮ ਵਿੱਚ ਹਨ। ਹਿਰਦੇ ਵਿੱਚ ਜਾਣੋ ਕਿ ਪਰਮਾਤਮਾ ਆਪਣੇ ਸਰੂਪ ਵਿੱਚ ਅਡੋਲ ਰਹਿੰਦਾ ਹੈ।",
-    "9": "ਪਰਮਾਤਮਾ ਦਾ ਭੇਤ ਸਮਝ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਉਸ ਨਾਲ ਮਿਲਾਪ ਹੋਣ ਤੇ ਭਰਮ ਮਿਟ ਜਾਂਦਾ ਹੈ। ਧਰਮ ਦੇ ਕਰਮਾਂ ਅਤੇ ਭਗਤੀ ਨਾਲ ਉਸ ਨਾਲ ਏਕਤਾ ਦੀ ਪ੍ਰਾਪਤੀ ਹੁੰਦੀ ਹੈ।",
-    "11": "ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਨਾਲ ਜਗਤ ਦਿਸਦਾ ਹੈ। ਅਗਿਆਨ ਕਰਕੇ ਰੱਸੀ ਵੀ ਸੱਪ ਜਾਪ ਸਕਦੀ ਹੈ। ਗਿਆਨ ਦੀ ਰੌਸ਼ਨੀ ਇਹ ਭੁਲੇਖਾ ਅਤੇ ਉਸ ਦਾ ਹਨੇਰਾ ਦੂਰ ਕਰ ਦਿੰਦੀ ਹੈ।",
-    "13": "ਜਗਤ ਦੇ ਪੰਜ ਪੱਖ ਹਨ। ਸਤਿ, ਚੇਤਨਾ ਅਤੇ ਆਨੰਦ ਨਾਲ ਨਾਮ ਤੇ ਰੂਪ ਵੀ ਹਨ। ਸੰਤ ਆਪਣੇ ਹਿਰਦੇ ਵਿੱਚੋਂ ਨਾਮ ਤੇ ਰੂਪ ਦਾ ਮੋਹ ਹਟਾ ਕੇ ਪਹਿਲੇ ਤਿੰਨਾਂ ਨੂੰ ਸੰਭਾਲਦੇ ਹਨ।",
-    "17": "ਕਵੀ ਬਾਣੀ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹੈ। ਉਸ ਦੇ ਮੱਥੇ ਉੱਤੇ ਚੰਦਨ ਦਾ ਤਿਲਕ ਹੈ। ਚੰਦ ਤੇ ਕਮਲ ਵੀ ਉਸ ਦੀ ਸੁੰਦਰਤਾ ਦੀ ਬਰਾਬਰੀ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਦੇਵਤੇ ਉਸ ਦੀ ਵਡਿਆਈ ਕਰਦੇ ਹਨ ਅਤੇ ਉਸ ਦੀ ਬਾਣੀ ਜਗਤ ਨੂੰ ਖੁਸ਼ੀ ਦਿੰਦੀ ਹੈ।",
-    "25": "ਬਾਣੀ ਰੁਕਾਵਟਾਂ ਦੇ ਸਮੁੰਦਰ ਵਿੱਚ ਬੇੜੀ ਵਾਂਗ ਹੈ ਅਤੇ ਕਵੀ ਦੀ ਇੱਜ਼ਤ ਦੀ ਰਾਖੀ ਕਰਦੀ ਹੈ। ਉਹ ਆਪਣੀ ਸ਼ਰਨ ਆਇਆਂ ਨੂੰ ਸੁਖ ਦਿੰਦੀ ਹੈ ਅਤੇ ਉਸ ਦੀ ਚਾਲ ਹਾਥੀ ਦੀ ਚਾਲ ਤੋਂ ਵੀ ਗੰਭੀਰ ਹੈ। ਹੱਥ ਵਿੱਚ ਕਮਲ ਅਤੇ ਹਿਰਨੀ ਵਰਗੀਆਂ ਅੱਖਾਂ ਵਾਲੀ ਬਾਣੀ ਸੁੰਦਰਤਾ ਵਿੱਚ ਰਤੀ ਤੋਂ ਵੀ ਅੱਗੇ ਹੈ ਅਤੇ ਕਵੀ ਨੂੰ ਪਾਰ ਲੰਘਾਉਂਦੀ ਹੈ।",
-    "33": "ਗੁਰੂ ਨਾਨਕ ਦੇ ਮਿੱਠੇ ਬਚਨ ਵਿਕਾਰਾਂ ਨੂੰ ਪੰਛੀਆਂ ਵਾਂਗ ਉਡਾ ਦਿੰਦੇ ਹਨ। ਜਿਨ੍ਹਾਂ ਨੇ ਕਰਤਾਰ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਨਹੀਂ ਪਛਾਣਿਆ, ਉਨ੍ਹਾਂ ਦੇ ਭਲੇ ਲਈ ਗੁਰੂ ਜੀ ਕਰਤਾਰ ਦੀ ਸਿਫ਼ਤ ਕਰਦੇ ਹਨ। ਜਿਵੇਂ ਸੂਰਜ ਚੜ੍ਹਨ ਨਾਲ ਤਾਰੇ ਛਿਪ ਜਾਂਦੇ ਹਨ, ਤਿਵੇਂ ਪਖੰਡ ਦੂਰ ਹੁੰਦਾ ਹੈ। ਕਵੀ ਗੁਰੂ ਨਾਨਕ ਵਿੱਚ ਕਰਤਾਰ ਦਾ ਰੂਪ ਵੇਖਦਾ ਹੈ, ਜੋ ਸੇਵਕਾਂ ਨੂੰ ਬੇੜੀ ਵਾਂਗ ਪਾਰ ਲੰਘਾਉਂਦੇ ਹਨ।",
-    "39": "ਗੁਰੂ ਅੰਗਦ ਦਾ ਉਪਦੇਸ਼ ਰਾਹ ਦੀਆਂ ਰੁਕਾਵਟਾਂ ਦੂਰ ਕਰਦਾ ਹੈ। ਇਹ ਉਪਦੇਸ਼ ਹਿਰਦੇ ਵਿੱਚ ਵੱਸੇ ਤਾਂ ਆਨੰਦ ਮਿਲਦਾ ਹੈ। ਭਾਈ ਫੇਰੂ ਦੇ ਸੁਪੁੱਤਰ ਉੱਚੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਨੈਣ ਕਮਲਾਂ ਤੋਂ ਵੀ ਸੋਹਣੇ ਹਨ। ਜਿਵੇਂ ਸੂਰਜ ਹਨੇਰਾ ਦੂਰ ਕਰਦਾ ਹੈ, ਤਿਵੇਂ ਗੁਰੂ ਜੀ ਵਿਕਾਰਾਂ ਦਾ ਨਾਮੋ-ਨਿਸ਼ਾਨ ਮਿਟਾ ਦਿੰਦੇ ਹਨ।"
+  "2": {
+    "en": {
+      "1": "Always bow to Guru Angad Dev Ji, radiant as the moon. Remember him, the source of bliss and the giver of liberation.",
+      "13": "With the Guru as their pure support, the gods overcome their enemies in battle. Shiva meditates on him daily, and sages gain wisdom by holding him in their hearts. Guru Amar Das Ji teaches people on earth to remember the One who dwells equally in all. Those who take refuge with the Guru find freedom as their suffering and faults are burned away. He graciously shows them the way to liberation through remembrance of the Divine in the heart, and breaks the bonds of birth and death. Hail, hail, hail to Guru Amar Das Ji.",
+      "21": "Guru Ram Das Ji clears away obstacles and grave sins. Like the sun, he lights the heart with knowledge of the self. He makes the Divine dwell in the hearts of his servants. Brahma meditates on the Guru, and Shiva worships him. The poet recalls how Rama, born in the solar dynasty, went with an army of monkeys and defeated Ravana. Guru Ram Das Ji, the son of Bhai Har Das Ji, defeats attachment as a mighty lion brings down a deer.",
+      "29": "Guru Arjan Dev Ji hears his servants' pleas and grants them gifts. His words pierce attachment like the warrior Arjuna's arrows. Santokh Singh sings the Guru's radiant praise, which has spread everywhere like the fame of the wish-granting tree. Even those who had been his enemies found liberation when they became his servants. He swept away obstructions as Krishna, dark as a raincloud, once uprooted the twin arjuna trees. In such a form you shine, Guru Arjan Dev Ji. Who can measure how far your light extends?",
+      "37": "The poet likens Guru Hargobind Sahib Ji to a lion who came to protect the earth, recalling how Vishnu in the form of Varaha rescued it from the demons that harmed the gods. Whoever remembers the Guru's beautiful form gains knowledge of the truth and a discerning mind. The Guru, who delights in battle, takes up the spear, and his detractors are left in distress. Brave and compassionate, Guru Hargobind Sahib Ji dispels the darkness of his foes like the sun.",
+      "39": "The sight of Guru Har Rai Sahib Ji's eyes clears away anxiety. Whoever looks upon him with loving attention is freed from the poison of worldly desires."
+    },
+    "pa": {
+      "1": "ਚੰਦ ਵਰਗੇ ਤੇਜਸਵੀ ਸ੍ਰੀ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੂੰ ਸਦਾ ਨਮਸਕਾਰ ਕਰੋ। ਆਨੰਦ ਦੇ ਸੋਮੇ ਅਤੇ ਮੁਕਤੀ ਬਖ਼ਸ਼ਣ ਵਾਲੇ ਗੁਰੂ ਜੀ ਦਾ ਸਿਮਰਨ ਕਰੋ।",
+      "13": "ਗੁਰੂ ਜੀ ਦਾ ਨਿਰਮਲ ਆਸਰਾ ਲੈ ਕੇ ਦੇਵਤੇ ਜੰਗ ਵਿੱਚ ਵੈਰੀਆਂ ਨੂੰ ਹਰਾ ਕੇ ਜਿੱਤ ਪ੍ਰਾਪਤ ਕਰਦੇ ਹਨ। ਸ਼ਿਵ ਜੀ ਨਿੱਤ ਉਨ੍ਹਾਂ ਦਾ ਧਿਆਨ ਧਰਦੇ ਹਨ ਅਤੇ ਮੁਨੀ ਉਨ੍ਹਾਂ ਨੂੰ ਹਿਰਦੇ ਵਿੱਚ ਵਸਾ ਕੇ ਗਿਆਨ ਪਾਉਂਦੇ ਹਨ। ਸ੍ਰੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਧਰਤੀ ਉੱਤੇ ਉਸ ਪਰਮਾਤਮਾ ਦੇ ਭਜਨ ਦਾ ਉਪਦੇਸ਼ ਦਿੰਦੇ ਹਨ ਜੋ ਸਭਨਾਂ ਵਿੱਚ ਇਕਸਾਰ ਵੱਸਦਾ ਹੈ। ਜੋ ਸੇਵਕ ਗੁਰੂ ਜੀ ਦੀ ਸ਼ਰਨ ਆਉਂਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਦੇ ਦੁੱਖ ਤੇ ਦੋਸ਼ ਸੜ ਜਾਂਦੇ ਹਨ ਅਤੇ ਉਹ ਮੁਕਤੀ ਪਾ ਲੈਂਦੇ ਹਨ। ਗੁਰੂ ਜੀ ਪ੍ਰਸੰਨ ਹੋ ਕੇ ਮੁਕਤੀ ਦਾ ਰਾਹ ਦਿਖਾਉਂਦੇ ਹਨ ਕਿ ਹਿਰਦੇ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਸਿਮਰੋ। ਉਹ ਜਨਮ-ਮਰਨ ਦਾ ਬੰਧਨ ਕੱਟ ਦਿੰਦੇ ਹਨ। ਸ੍ਰੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੀ ਜੈ ਹੋਵੇ, ਜੈ ਹੋਵੇ, ਜੈ ਹੋਵੇ।",
+      "21": "ਸ੍ਰੀ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਵੱਡੇ ਪਾਪ ਅਤੇ ਵਿਘਨ ਦੂਰ ਕਰਦੇ ਹਨ। ਜਿਵੇਂ ਸੂਰਜ ਚਾਨਣ ਕਰਦਾ ਹੈ, ਤਿਵੇਂ ਉਹ ਹਿਰਦੇ ਵਿੱਚ ਆਤਮ-ਗਿਆਨ ਜਗਾਉਂਦੇ ਹਨ। ਉਹ ਆਪਣੇ ਸੇਵਕਾਂ ਦੇ ਹਿਰਦੇ ਵਿੱਚ ਵਾਹਿਗੁਰੂ ਨੂੰ ਵਸਾ ਦਿੰਦੇ ਹਨ। ਕਮਲ ਦੇ ਆਸਨ ਵਾਲੇ ਬ੍ਰਹਮਾ ਗੁਰੂ ਜੀ ਦਾ ਧਿਆਨ ਧਰਦੇ ਹਨ ਅਤੇ ਸ਼ਿਵ ਜੀ ਉਨ੍ਹਾਂ ਨੂੰ ਭਜਦੇ ਹਨ। ਕਵੀ ਸੂਰਜਵੰਸ਼ ਵਿੱਚ ਅਵਤਾਰ ਲੈਣ ਵਾਲੇ ਰਾਮ ਦੀ ਮਿਸਾਲ ਦਿੰਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੇ ਬਾਂਦਰਾਂ ਦੀ ਸੈਨਾ ਨਾਲ ਰਾਵਣ ਨੂੰ ਮਾਰਿਆ ਸੀ। ਭਾਈ ਹਰਿ ਦਾਸ ਜੀ ਦੇ ਪੁੱਤਰ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਮੋਹ ਰੂਪੀ ਹਿਰਨ ਨੂੰ ਬੱਬਰ ਸ਼ੇਰ ਵਾਂਗ ਮਾਰ ਦਿੰਦੇ ਹਨ।",
+      "29": "ਸ੍ਰੀ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਆਪਣੇ ਸੇਵਕਾਂ ਦੀਆਂ ਬੇਨਤੀਆਂ ਸੁਣ ਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਦਾਤਾਂ ਦਿੰਦੇ ਹਨ। ਮੋਹ ਨੂੰ ਚੀਰ ਦੇਣ ਵਾਲੇ ਉਨ੍ਹਾਂ ਦੇ ਬਚਨ ਯੋਧੇ ਅਰਜੁਨ ਦੇ ਤੀਰਾਂ ਵਰਗੇ ਹਨ। ਕਵੀ ਸੰਤੋਖ ਸਿੰਘ ਉਨ੍ਹਾਂ ਦਾ ਉੱਜਲਾ ਜਸ ਗਾਉਂਦਾ ਹੈ, ਜਿਸ ਦੀ ਸੋਭਾ ਮਨੋਕਾਮਨਾਵਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲੇ ਕਲਪ-ਬਿਰਖ ਵਾਂਗ ਹਰ ਥਾਂ ਫੈਲੀ ਹੋਈ ਹੈ। ਜਿਹੜੇ ਵੈਰੀ ਵੀ ਗੁਰੂ ਜੀ ਦੇ ਸੇਵਕ ਬਣ ਗਏ, ਉਨ੍ਹਾਂ ਨੂੰ ਮੁਕਤੀ ਮਿਲੀ। ਜਿਵੇਂ ਕਾਲੇ ਬੱਦਲ ਵਰਗੇ ਸਾਂਵਲੇ ਕ੍ਰਿਸ਼ਨ ਨੇ ਜੁੜਵੇਂ ਅਰਜੁਨ-ਰੁੱਖ ਉਖਾੜੇ ਸਨ, ਤਿਵੇਂ ਗੁਰੂ ਜੀ ਨੇ ਅਟਕਾਂ ਦੂਰ ਕਰ ਦਿੱਤੀਆਂ। ਹੇ ਗੁਰੂ ਅਰਜਨ ਜੀ, ਤੁਸੀਂ ਅਜਿਹਾ ਸਰੂਪ ਧਾਰ ਕੇ ਜਗਤ ਵਿੱਚ ਪ੍ਰਗਟ ਹੋਏ ਹੋ। ਤੁਹਾਡੇ ਪ੍ਰਕਾਸ਼ ਦਾ ਪਸਾਰਾ ਕੌਣ ਮਾਪ ਸਕਦਾ ਹੈ?",
+      "37": "ਜਿਵੇਂ ਵਿਸ਼ਨੂੰ ਨੇ ਵਰਾਹ ਰੂਪ ਧਾਰ ਕੇ ਦੇਵਤਿਆਂ ਨੂੰ ਸਤਾਉਣ ਵਾਲੇ ਦੈਂਤਾਂ ਤੋਂ ਧਰਤੀ ਛੁਡਾਈ, ਤਿਵੇਂ ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਸ਼ੇਰ ਵਰਗੇ ਸੂਰਮੇ ਬਣ ਕੇ ਧਰਤੀ ਦੀ ਰਾਖੀ ਲਈ ਆਏ। ਜੋ ਉਨ੍ਹਾਂ ਦੇ ਸੁੰਦਰ ਸਰੂਪ ਨੂੰ ਸਿਮਰਦਾ ਹੈ, ਉਸ ਦੇ ਹਿਰਦੇ ਵਿੱਚ ਤੱਤ-ਗਿਆਨ ਜਾਗਦਾ ਹੈ ਅਤੇ ਉਸ ਦੀ ਮੱਤ ਸੂਝਵਾਨ ਹੋ ਜਾਂਦੀ ਹੈ। ਰਣ ਨਾਲ ਪਿਆਰ ਕਰਨ ਵਾਲੇ ਗੁਰੂ ਜੀ ਜਦੋਂ ਹੱਥ ਵਿੱਚ ਬਰਛਾ ਫੜਦੇ ਹਨ ਤਾਂ ਨਿੰਦਕ ਦੁਖੀ ਹੋ ਕੇ ਝੂਰਦੇ ਹਨ। ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਮਹਾਨ ਸੂਰਮੇ ਅਤੇ ਦਿਆਲੂ ਹਨ। ਉਹ ਵੈਰੀਆਂ ਰੂਪੀ ਹਨੇਰੇ ਨੂੰ ਸੂਰਜ ਵਾਂਗ ਦੂਰ ਕਰਦੇ ਹਨ।",
+      "39": "ਸ੍ਰੀ ਗੁਰੂ ਹਰਿ ਰਾਇ ਸਾਹਿਬ ਜੀ ਦੇ ਨੈਣਾਂ ਦੇ ਦਰਸ਼ਨ ਮਨ ਦੀ ਚਿੰਤਾ ਦੂਰ ਕਰ ਦਿੰਦੇ ਹਨ। ਜੋ ਉਨ੍ਹਾਂ ਨੂੰ ਪਿਆਰ ਅਤੇ ਸ਼ਰਧਾ ਨਾਲ ਤੱਕਦਾ ਹੈ, ਉਹ ਵਿਸ਼ੇ-ਵਿਕਾਰਾਂ ਦੇ ਜ਼ਹਿਰ ਤੋਂ ਛੁੱਟ ਜਾਂਦਾ ਹੈ।"
+    }
   }
 }

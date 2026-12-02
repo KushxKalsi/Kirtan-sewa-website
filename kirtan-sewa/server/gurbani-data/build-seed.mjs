@@ -184,6 +184,9 @@ function exportVaaran() {
 
 const books = { sggs: exportBook('sggs', 1, 60555, 5549), dasam: exportBook('dasam', 2, 67758, 5470) };
 const vaaran = exportVaaran();
+writeSeed('vaaran', vaaran.flatMap(({ id, rows }) => rows.map((line) => [
+  line.id, line.shabad_id, id - VAARAN_PAATH_ID_OFFSET, toUnicode(line.gurmukhi), line.transliteration?.trim() ?? '',
+])));
 exportReadingDisplay(vaaran.map(({ sectionId }) => sectionId));
 db.close();
 const readings = [...paaths.values(), ...vaaran].map(({ id, title, gurmukhi, rows }) => ({

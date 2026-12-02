@@ -32,9 +32,10 @@ export function surajPublishedTranslation(volume, chapter, language) {
 }
 
 export function surajDraftRequest({ volume, panna, language, lines }) {
+  const entries = volume === 'raas-1' ? opening[panna]?.[language] : undefined;
   return gurbaniDraftRequest({
     edition: `suraj-translation-v1-${volume}`, work: "Kavi Santokh Singh's Suraj Parkash Granth",
-    panna, language, lines, opening: volume === 'raas-1' && panna === 1 ? opening[language] : undefined, openingKind: 'reading',
+    panna, language, lines, opening: entries, openingKind: 'reading',
   });
 }
 

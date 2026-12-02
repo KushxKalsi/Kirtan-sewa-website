@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, BookOpen, Loader2, Minus, Play, Plus, Search, Square, Star } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { GURBANI_BOOKS } from '../../shared/gurbani';
+import { GURBANI_SHABAD_BOOKS, isGurbaniShabadBook } from '../../shared/gurbani';
 import { api } from '../lib/api';
 import { readStore, writeStore } from '../lib/storage';
 import { rememberGurbaniSearch, toggleGurbaniFavourite, useGurbaniLibrary } from '../lib/gurbaniLibrary';
 import { DEFAULTS, Tanpura } from '../lib/tanpura';
-import { recordingFor, SA_SCALES, TUNINGS } from '../lib/tanpuraRecordings';
+import { RECORDING_SETS, recordingFor, SA_SCALES, TUNINGS } from '../lib/tanpuraRecordings';
 import { registerTanpuraControls, setTanpuraPlayer, stopTanpura, useTanpuraPlayer } from '../lib/tanpuraPlayer';
 import { GurbaniLanguageButton, GurbaniLanguageProvider, GurbaniReadingDisplay, GurbaniReadingExtras } from './GurbaniDisplay';
 import GurbaniText from './GurbaniText';
@@ -31,11 +31,29 @@ function savedSettings() {
   if (Number.isInteger(saved.scale) && saved.scale >= 0 && saved.scale < SA_SCALES.length) settings.scale = saved.scale;
   if (Object.hasOwn(TUNINGS, saved.tuning)) settings.tuning = saved.tuning;
   else if (saved.first === 'ma') settings.tuning = 'ma';
+  if (Object.hasOwn(RECORDING_SETS, saved.recordingSet)) settings.recordingSet = saved.recordingSet;
   return settings;
 }
 
 function tuningName({ scale, tuning }) {
   return `${TUNINGS[tuning]} · ${SA_SCALES[scale].note}3`;
+}
+
+function TanpuraOptions({ label, name, options, selected, onChange }) {
+  return (
+    <fieldset className="tanpura-choices">
+      <legend className="tanpura-label">{label}</legend>
+      <div className="tanpura-options">
+        {Object.entries(options).map(([id, text]) => (
+          <label className="tanpura-choice" key={id}>
+            <input type="radio" name={name} value={id} checked={selected === id}
+              onChange={() => onChange(id)} />
+            <span>{text}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  );
 }
 
 function TanpuraPanel({ settings, change, playing, toggle, busy }) {
@@ -70,18 +88,10 @@ function TanpuraPanel({ settings, change, playing, toggle, busy }) {
         </div>
       </fieldset>
 
-      <fieldset className="tanpura-choices">
-        <legend className="tanpura-label">Tuning</legend>
-        <div className="tanpura-tunings">
-          {Object.entries(TUNINGS).map(([id, label]) => (
-            <label className="tanpura-choice" key={id}>
-              <input type="radio" name="tanpura-tuning" value={id} checked={settings.tuning === id}
-                onChange={() => change({ tuning: id })} />
-              <span>{label}</span>
-            </label>
-          ))}
-        </div>
-      </fieldset>
+      <TanpuraOptions label="Tuning" name="tanpura-tuning" options={TUNINGS} selected={settings.tuning}
+        onChange={(tuning) => change({ tuning })} />
+      <TanpuraOptions label="Recording" name="tanpura-recording-set" options={RECORDING_SETS} selected={settings.recordingSet}
+        onChange={(recordingSet) => change({ recordingSet })} />
 
       <label className="tanpura-volume">
         <span>Volume <em>{Math.round(settings.volume * 100)}%</em></span>
@@ -91,7 +101,9 @@ function TanpuraPanel({ settings, change, playing, toggle, busy }) {
       </label>
 
       <p className="tanpura-credit">
-        <a href={current.sourceUrl} target="_blank" rel="noreferrer">Recording by {current.author}</a>{' · '}
+        <a href={current.sourceUrl} target="_blank" rel="noreferrer">
+          {current.title ? `“${current.title}” by ${current.author}` : `Recording by ${current.author}`}
+        </a>{' · '}
         <a href={current.licenceUrl} target="_blank" rel="noreferrer">{current.licence}</a> · Edited for looping, pitch, and volume.
       </p>
     </section>
@@ -105,16 +117,20 @@ function ShabadList({ lines, onOpen }) {
   return (
     <GurbaniReadingDisplay ids={visible.map(({ id }) => id)} hasRoman>
       <ul className="gurbani-result-list tanpura-results">
-        {visible.map((line) => (
-          <li key={line.shabadId + line.id}>
-            <button type="button" className="gurbani-result" onClick={() => onOpen(line)}>
-              <span className="gurbani-result-ang">{line.book === 'dasam' ? 'Sri Dasam Granth · Panna' : 'Ang'} {line.ang}</span>
-              <span lang="pa-Guru" className="gurmukhi gurbani-verse"><GurbaniText text={line.text} /></span>
-              {line.roman && <span className="gurbani-roman" lang="pa-Latn"><GurbaniText text={line.roman} /></span>}
-              <GurbaniReadingExtras id={line.id} roman={line.roman} romanShown />
-            </button>
-          </li>
-        ))}
+        {visible.map((line) => {
+          const book = isGurbaniShabadBook(line.book) ? line.book : 'sggs';
+          const { title, pageLabel } = GURBANI_SHABAD_BOOKS[book];
+          return (
+            <li key={line.shabadId + line.id}>
+              <button type="button" className="gurbani-result" onClick={() => onOpen(line)}>
+                <span className="gurbani-result-ang">{book !== 'sggs' && `${title} · `}{pageLabel} {line.ang}</span>
+                <span lang="pa-Guru" className="gurmukhi gurbani-verse"><GurbaniText text={line.text} /></span>
+                {line.roman && <span className="gurbani-roman" lang="pa-Latn"><GurbaniText text={line.roman} /></span>}
+                <GurbaniReadingExtras id={line.id} roman={line.roman} romanShown />
+              </button>
+            </li>
+          );
+        })}
       </ul>
     </GurbaniReadingDisplay>
   );
@@ -196,7 +212,9 @@ function ShabadView({ line, onBack }) {
   const { favourites } = useGurbaniLibrary();
   const [response, setResponse] = useState(null);
   const [attempt, setAttempt] = useState(0);
-  const book = line.book === 'dasam' ? 'dasam' : 'sggs';
+  const book = isGurbaniShabadBook(line.book) ? line.book : 'sggs';
+  const { title, pageLabel, languages } = GURBANI_SHABAD_BOOKS[book];
+  const passage = book === 'vaaran' ? 'Pauri' : 'Shabad';
   const saved = favourites.some((x) => x.shabadId === line.shabadId);
 
   useEffect(() => {
@@ -217,19 +235,19 @@ function ShabadView({ line, onBack }) {
     <div className="tanpura-shabad">
       <div className="tanpura-shabad-bar">
         <button type="button" className="btn btn-ghost btn-sm" onClick={onBack}><ArrowLeft size={16} /> Back</button>
-        {lines && <span className="muted">{GURBANI_BOOKS[book].title} · {GURBANI_BOOKS[book].pageLabel} {firstAng}{firstAng === lastAng ? '' : `–${lastAng}`}</span>}
+        {lines && <span className="muted">{title} · {pageLabel} {firstAng}{firstAng === lastAng ? '' : `–${lastAng}`}</span>}
         <button type="button" className="icon-btn gurbani-favourite-toggle" data-saved={saved} aria-label={saved ? 'Remove from favourites' : 'Add to favourites'}
           onClick={() => toggleGurbaniFavourite(line)}>
           <Star size={18} fill={saved ? 'currentColor' : 'none'} />
         </button>
       </div>
-      {!response && <p role="status" className="muted">Loading shabad…</p>}
+      {!response && <p role="status" className="muted">Loading {passage.toLowerCase()}…</p>}
       {response?.error && (
         <p role="alert">{response.error} {!response.missing && <button className="gurbani-text-button" type="button" onClick={() => setAttempt((n) => n + 1)}>Try again</button>}</p>
       )}
       {lines && (
-        <GurbaniReadingDisplay ids={lines.map(({ id }) => id)} hasRoman>
-          <article className="gurbani-shabad" aria-label="Shabad">
+        <GurbaniReadingDisplay ids={lines.map(({ id }) => id)} hasRoman availableLanguages={languages}>
+          <article className="gurbani-shabad" aria-label={passage}>
             {lines.map((l) => (
               <div key={l.id} className={`gurbani-shabad-line${l.id === line.id ? ' gurbani-matched-line' : ''}`}>
                 <p lang="pa-Guru" className="gurmukhi gurbani-verse"><GurbaniText text={l.text} /></p>
@@ -267,7 +285,7 @@ function ShabadReader({ settings, playing, toggle, busy }) {
           <button type="button" className="icon-btn" aria-label="Smaller text" disabled={sizeIndex === 0} onClick={() => size(sizeIndex - 1)}><Minus size={15} /></button>
           <span aria-live="polite">{TEXT_SIZES[sizeIndex]}%</span>
           <button type="button" className="icon-btn" aria-label="Bigger text" disabled={sizeIndex === TEXT_SIZES.length - 1} onClick={() => size(sizeIndex + 1)}><Plus size={15} /></button>
-          <GurbaniLanguageButton />
+          <GurbaniLanguageButton availableLanguages={GURBANI_SHABAD_BOOKS[open?.book]?.languages} />
         </div>
       </div>
       <h3 id="tanpura-reader-title"><BookOpen size={18} /> Read a shabad</h3>
